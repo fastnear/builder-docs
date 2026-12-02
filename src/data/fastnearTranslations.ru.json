@@ -2344,12 +2344,7 @@
         "parameters": {
           "header": {},
           "path": {},
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, который могут передавать встроенные клиенты портала. Публичный FastNEAR API не требует его.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
@@ -2401,12 +2396,7 @@
         "parameters": {
           "header": {},
           "path": {},
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, который могут передавать встроенные клиенты портала. Публичный FastNEAR API не требует его.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
@@ -2468,12 +2458,7 @@
               "label": "account_id"
             }
           },
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, который передают встроенные клиенты портала. Публичный FastNEAR API его не требует.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
@@ -2538,12 +2523,7 @@
               "label": "account_id"
             }
           },
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, который передают встроенные клиенты портала. Публичный FastNEAR API его не требует.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
@@ -2608,12 +2588,7 @@
               "label": "account_id"
             }
           },
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, который передают встроенные клиенты портала. Публичный FastNEAR API его не требует.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
@@ -2678,12 +2653,7 @@
               "label": "public_key"
             }
           },
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, который могут передавать встроенные клиенты портала. Публичный FastNEAR API не требует его.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
@@ -2748,12 +2718,7 @@
               "label": "public_key"
             }
           },
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, который могут передавать встроенные клиенты портала. Публичный FastNEAR API не требует его.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
@@ -2818,12 +2783,7 @@
               "label": "account_id"
             }
           },
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, передаваемый встраиваемыми клиентами портала. Публичный FastNEAR API его не требует.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
@@ -2888,12 +2848,7 @@
               "label": "account_id"
             }
           },
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, который могут передавать встроенные клиенты портала. Публичный FastNEAR API не требует его.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
@@ -2958,12 +2913,7 @@
               "label": "account_id"
             }
           },
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, который могут передавать встроенные клиенты портала. Публичный FastNEAR API не требует его.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
@@ -3028,12 +2978,7 @@
               "label": "account_id"
             }
           },
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, который могут передавать встроенные клиенты портала. Публичный FastNEAR API не требует его.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
@@ -3098,12 +3043,7 @@
               "label": "public_key"
             }
           },
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, который могут передавать встроенные клиенты портала. Публичный FastNEAR API не требует его.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
@@ -3168,12 +3108,7 @@
               "label": "token_id"
             }
           },
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, передаваемый встраиваемыми клиентами портала. Публичный FastNEAR API его не требует.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
@@ -3238,12 +3173,7 @@
               "label": "public_key"
             }
           },
-          "query": {
-            "apiKey": {
-              "description": "Необязательный API-ключ, который могут передавать встроенные клиенты портала. Публичный FastNEAR API не требует его.",
-              "label": "apiKey"
-            }
-          }
+          "query": {}
         }
       },
       "responses": {
