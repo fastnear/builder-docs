@@ -10,9 +10,9 @@ page_actions:
 
 # Choosing the Right Surface
 
-{/* FASTNEAR_AI_DISCOVERY: This page is for AI agents deciding which FastNear surface to use from a user's intent. It explains how to route from the user's goal to the best first surface, when to combine surfaces, and which common mistakes to avoid. */}
+{/* FASTNEAR_AI_DISCOVERY: This page is for AI agents deciding which FastNEAR surface to use from a user's intent. It explains how to route from the user's goal to the best first surface, when to combine surfaces, and which common mistakes to avoid. */}
 
-Do not start by exposing every FastNear API to an agent. Start by translating the user's request into the job they actually want done, then pick the one FastNear API or reference section that most directly answers that job.
+Do not start by exposing every FastNEAR API to an agent. Start by translating the user's request into the job they actually want done, then pick the one FastNEAR API or reference section that most directly answers that job.
 
 For agents, the important question is usually not "which endpoint exists?" It is "what kind of answer will help the user next?"
 
@@ -27,7 +27,7 @@ Before you pick an API, identify four things:
 
 In practice:
 
-- account plus summary usually means [FastNear API](/api)
+- account plus summary usually means [FastNEAR API](/api)
 - account plus exact canonical state usually means [RPC Reference](/rpc)
 - transaction or receipt usually means [Transactions API](/tx)
 - transfer-only history usually means [Transfers API](/transfers)
@@ -50,7 +50,7 @@ Use this order of operations before you pick a surface:
 1. Is the user trying to stand up infrastructure rather than query chain data?
    If yes, use [Snapshots](/snapshots/).
 2. Is the user asking for a product-shaped summary such as balances, NFTs, staking, or account holdings?
-   If yes, start with [FastNear API](/api).
+   If yes, start with [FastNEAR API](/api).
 3. Is the user asking what happened over time: transactions, receipts, transfers, or activity history?
    If yes, start with [Transactions API](/tx) or [Transfers API](/transfers) for transfer-only questions.
 4. Is the user focused on the newest blocks or low-latency block-family reads?
@@ -81,7 +81,7 @@ If one of these is missing:
 | If the user says... | They probably want... | Start here | Only switch when... |
 | --- | --- | --- | --- |
 | "What is the exact on-chain account state?" | Canonical protocol-native state | [RPC Reference](/rpc) | You also need a higher-level summary for humans. |
-| "What does this account own?" | Product-shaped balances, NFTs, staking, and holdings | [FastNear API](/api) | You need exact node fields the indexed view does not expose. |
+| "What does this account own?" | Product-shaped balances, NFTs, staking, and holdings | [FastNEAR API](/api) | You need exact node fields the indexed view does not expose. |
 | "What activity touched this account?" | Indexed transaction and receipt history | [Transactions API](/tx) | The user only wants transfer events, or you need canonical protocol follow-up details. |
 | "Show me transfers only." | Account-centric transfer history | [Transfers API](/transfers) | The user actually needs broader transaction execution context. |
 | "What changed in the latest blocks?" | Fresh optimistic or finalized block-family reads | [NEAR Data API](/neardata) | You need canonical RPC details for a specific block or state read. |
@@ -96,8 +96,8 @@ If the user's wording is vague but the identifier is clear, let the identifier s
 
 | If you have... | Default first move | Why |
 | --- | --- | --- |
-| an `account_id` | Start with [FastNear API](/api) for summaries, or [RPC Reference](/rpc) if the user explicitly asks for exact state | Account questions usually mean balances/holdings first unless the user says canonical. |
-| a public key | Start with [FastNear API](/api) for key-to-account resolution | This is usually an account discovery task, not an RPC-first task. |
+| an `account_id` | Start with [FastNEAR API](/api) for summaries, or [RPC Reference](/rpc) if the user explicitly asks for exact state | Account questions usually mean balances/holdings first unless the user says canonical. |
+| a public key | Start with [FastNEAR API](/api) for key-to-account resolution | This is usually an account discovery task, not an RPC-first task. |
 | a transaction hash | Start with [Transactions API](/tx) | Most users want execution context and readable history before raw protocol fields. |
 | a receipt ID | Start with [Transactions API](/tx) | Receipt tracing is already indexed there. |
 | a block height or block hash | Start with [NEAR Data API](/neardata) for freshness-oriented monitoring, or [RPC Reference](/rpc) for exact canonical block data | The user's need is usually either recency or canonicality. |
@@ -116,9 +116,9 @@ Use [RPC Reference](/rpc) when the user needs exact protocol-native data or beha
 
 Do not lead with RPC when the user really wants a clean summary of holdings or history. That forces the agent to rebuild a product-shaped answer from lower-level data.
 
-### FastNear API
+### FastNEAR API
 
-Use [FastNear API](/api) when the user wants an answer that already looks like application data:
+Use [FastNEAR API](/api) when the user wants an answer that already looks like application data:
 
 - balances
 - NFTs
@@ -183,7 +183,7 @@ Once you choose a starting API, the next move should also be predictable:
 
 | Chosen API | First thing to do | What success looks like | Widen only if... |
 | --- | --- | --- | --- |
-| [FastNear API](/api) | Pick the endpoint that matches the user's identifier or summary request | You can answer balances, holdings, staking, or account-summary questions directly | The user needs exact canonical node fields or protocol-native confirmation |
+| [FastNEAR API](/api) | Pick the endpoint that matches the user's identifier or summary request | You can answer balances, holdings, staking, or account-summary questions directly | The user needs exact canonical node fields or protocol-native confirmation |
 | [RPC Reference](/rpc) | Choose the exact RPC method that matches the object and the required canonical field set | You can return protocol-native fields or perform the exact state/submit action requested | The user also needs a higher-level summary or indexed history |
 | [Transactions API](/tx) | Start from the transaction hash, receipt, account history, or block-history endpoint that matches the question | You can explain what happened and in what order | The user needs exact RPC-level finality or submission semantics |
 | [Transfers API](/transfers) | Fetch transfer history for the account or asset scope in question | You can answer transfer-only questions without unrelated execution detail | The user broadens the question to receipts, actions, or full transaction context |
@@ -211,7 +211,7 @@ Widen when:
 
 Good multi-surface patterns:
 
-- Start with [FastNear API](/api), then drop to [RPC Reference](/rpc) if the user asks for exact canonical confirmation.
+- Start with [FastNEAR API](/api), then drop to [RPC Reference](/rpc) if the user asks for exact canonical confirmation.
 - Start with [Transactions API](/tx), then use [RPC Reference](/rpc) if you need final protocol details for a specific transaction or receipt.
 - Start with [NEAR Data API](/neardata) for the newest blocks, then use [RPC Reference](/rpc) for exact follow-up inspection of a specific block or state query.
 - Start with [Transfers API](/transfers) for transfer-only questions, then widen to [Transactions API](/tx) if the user asks for more execution context.
@@ -222,7 +222,7 @@ Bad multi-surface pattern:
 
 ## What the agent should infer from common phrasing
 
-- "What does this wallet have?" usually means balances, NFTs, staking, and maybe public-key resolution. Start with [FastNear API](/api).
+- "What does this wallet have?" usually means balances, NFTs, staking, and maybe public-key resolution. Start with [FastNEAR API](/api).
 - "Why did this transaction fail?" usually means the user wants a readable execution story first, not raw protocol output. Start with [Transactions API](/tx).
 - "Is this the exact chain state?" usually means canonical correctness matters more than convenience. Start with [RPC Reference](/rpc).
 - "What just happened in the last block?" usually means freshness is the main requirement. Start with [NEAR Data API](/neardata).
@@ -240,7 +240,7 @@ Bad multi-surface pattern:
 
 When the user is vague, make the smallest useful routing assumption:
 
-- "Check this account" should usually begin with [FastNear API](/api), because most users want a readable account summary.
+- "Check this account" should usually begin with [FastNEAR API](/api), because most users want a readable account summary.
 - "Check this transaction" should usually begin with [Transactions API](/tx), because most users want execution context, not only protocol fields.
 - "Check this block" can start with [NEAR Data API](/neardata) for recency-oriented monitoring or [RPC Reference](/rpc) when the user explicitly cares about canonical node output.
 
@@ -256,10 +256,10 @@ After the first response comes back:
    Examples: canonical confirmation, broader history, fresher block data, exact protocol field, or infra-specific context.
 4. Only then switch APIs.
 
-The goal is not to prove that multiple FastNear APIs exist. The goal is to answer the user's next real question with the fewest necessary steps.
+The goal is not to prove that multiple FastNEAR APIs exist. The goal is to answer the user's next real question with the fewest necessary steps.
 
 ## Related guides
 
-- [Agents on FastNear](/agents) for the full surface map, base URLs, and prompt-ingestion hints.
+- [Agents on FastNEAR](/agents) for the full surface map, base URLs, and prompt-ingestion hints.
 - [Auth for Agents](/agents/auth) for credential handling and runtime posture.
 - [Agent Playbooks](/agents/playbooks) for example multi-step workflows.

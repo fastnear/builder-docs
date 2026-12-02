@@ -2,7 +2,7 @@
 sidebar_position: 1
 slug: /
 title: RPC / API Reference
-description: Choose the right FastNear API, RPC reference, or operator guide for balances, transaction history, snapshots, authentication, and near-realtime reads.
+description: Choose the right FastNEAR API, RPC reference, or operator guide for balances, transaction history, snapshots, authentication, and near-realtime reads.
 sidebar_label: Endpoints
 displayed_sidebar: null
 hide_table_of_contents: true
@@ -24,20 +24,20 @@ import Link from '@site/src/components/LocalizedLink';
 <div className="fastnear-home">
   <div className="fastnear-home-hero">
     <div className="fastnear-home-hero__content">
-      <span className="fastnear-home-section-label">FastNear docs overview</span>
-      <p className="fastnear-home-hero__title">Choosing the FastNear API or reference.</p>
+      <span className="fastnear-home-section-label">FastNEAR docs overview</span>
+      <p className="fastnear-home-hero__title">Choosing the FastNEAR API or reference.</p>
       <p className="fastnear-home-hero__lede">
         Use RPC for canonical JSON-RPC state reads, contract calls, and transaction submission. Use indexed APIs for balances, holdings, activity history, and recent block-family data.
       </p>
       <div className="fastnear-home-hero__actions">
-        <Link className="fastnear-home-button fastnear-home-button--primary" to="/api">Start with FastNear API</Link>
+        <Link className="fastnear-home-button fastnear-home-button--primary" to="/api">Start with FastNEAR API</Link>
         <Link className="fastnear-home-button fastnear-home-button--secondary" to="/rpc">Start with RPC</Link>
         <Link className="fastnear-home-button fastnear-home-button--ghost" to="/auth">Get API key</Link>
       </div>
       <div className="fastnear-home-auth-callout">
         <div className="fastnear-home-auth-callout__header">
           <span className="fastnear-home-auth-callout__eyebrow">Authentication</span>
-          <p className="fastnear-home-auth-callout__title">FastNear API keys work across the RPC and APIs.</p>
+          <p className="fastnear-home-auth-callout__title">FastNEAR API keys work across the RPC and APIs.</p>
         </div>
         <div className="fastnear-home-auth-callout__methods">
           <div className="fastnear-home-auth-callout__method">
@@ -57,7 +57,7 @@ import Link from '@site/src/components/LocalizedLink';
       <div className="fastnear-home-route-stack">
         <div className="fastnear-home-route-card fastnear-home-route-card--primary">
           <span className="fastnear-home-route-card__tag">Most teams start here</span>
-          <Link className="fastnear-home-route-card__title" to="/api">FastNear API</Link>
+          <Link className="fastnear-home-route-card__title" to="/api">FastNEAR API</Link>
           <p>Indexed account, asset, staking, and public-key endpoints for account-centric application reads.</p>
         </div>
         <div className="fastnear-home-route-card">
@@ -82,7 +82,7 @@ import Link from '@site/src/components/LocalizedLink';
   <div className="fastnear-home-section">
     <div className="fastnear-home-section-heading">
       <span className="fastnear-home-section-label">Main APIs and references</span>
-      <p className="fastnear-home-section-title">These are the main FastNear entry points.</p>
+      <p className="fastnear-home-section-title">These are the main FastNEAR entry points.</p>
       <p>
         Start with the API or reference section that matches the data you need, then move into the detailed reference for the specific endpoint.
       </p>
@@ -91,7 +91,7 @@ import Link from '@site/src/components/LocalizedLink';
     <div className="fastnear-home-surface-grid">
       <div className="fastnear-home-surface-card fastnear-home-surface-card--api fastnear-home-surface-card--wide">
         <span className="fastnear-home-surface-card__eyebrow">Indexed account views</span>
-        <Link className="fastnear-home-surface-card__title" to="/api">FastNear API</Link>
+        <Link className="fastnear-home-surface-card__title" to="/api">FastNEAR API</Link>
         <p>
           Use indexed REST endpoints for balances, NFTs, staking positions, and public-key lookups without raw JSON-RPC request and response envelopes.
         </p>
@@ -161,7 +161,7 @@ import Link from '@site/src/components/LocalizedLink';
       <div className="fastnear-home-utility-card">
         <span className="fastnear-home-utility-card__eyebrow">API keys</span>
         <Link className="fastnear-home-utility-card__title" to="/auth">Auth &amp; Access</Link>
-        <p>Use one FastNear API key across both the RPC and REST APIs.</p>
+        <p>Use one FastNEAR API key across both the RPC and REST APIs.</p>
       </div>
       <div className="fastnear-home-utility-card">
         <span className="fastnear-home-utility-card__eyebrow">For agents and tools</span>
@@ -170,7 +170,7 @@ import Link from '@site/src/components/LocalizedLink';
       </div>
       <div className="fastnear-home-utility-card">
         <span className="fastnear-home-utility-card__eyebrow">Keys and billing</span>
-        <Link className="fastnear-home-utility-card__title" to="https://dashboard.fastnear.com">FastNear Dashboard</Link>
+        <Link className="fastnear-home-utility-card__title" to="https://dashboard.fastnear.com">FastNEAR Dashboard</Link>
         <p>Sign in, create keys, and manage the projects that use them.</p>
       </div>
       <div className="fastnear-home-utility-card">

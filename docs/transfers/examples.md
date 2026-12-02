@@ -96,6 +96,6 @@ That's the same handoff covered in [Turn one receipt ID into a readable transact
 
 - [Transfers API](/transfers)
 - [Transactions API](/tx)
-- [FastNear API](/api)
+- [FastNEAR API](/api)
 - [Choosing the Right Surface](/agents/choosing-surfaces)
 - [Agent Playbooks](/agents/playbooks)

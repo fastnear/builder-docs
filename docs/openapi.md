@@ -1,6 +1,6 @@
 ---
 title: OpenAPI Specs
-description: Machine-readable OpenAPI documents for every FastNear API family and operation, with a JSON index for agents and tooling.
+description: Machine-readable OpenAPI documents for every FastNEAR API family and operation, with a JSON index for agents and tooling.
 slug: /openapi
 displayed_sidebar: rpcSidebar
 page_actions:
@@ -16,7 +16,7 @@ keywords:
 
 # OpenAPI Specs
 
-Every FastNear API family is published as an OpenAPI document you can fetch directly, and every operation is also published on its own. Start from the index if you are a tool or an agent:
+Every FastNEAR API family is published as an OpenAPI document you can fetch directly, and every operation is also published on its own. Start from the index if you are a tool or an agent:
 
 ```bash
 curl -s https://docs.fastnear.com/openapi/index.json
@@ -27,7 +27,7 @@ curl -s https://docs.fastnear.com/openapi/index.json
 | Family | OpenAPI | Docs |
 | --- | --- | --- |
 | FastNEAR RPC (JSON-RPC) | [JSON](/openapi/rpc.json) · [YAML](/openapi/rpc.yaml) | [RPC Reference](/rpc) |
-| FastNEAR API | [JSON](/openapi/fastnear.json) · [YAML](/openapi/fastnear.yaml) | [FastNear API](/api) |
+| FastNEAR API | [JSON](/openapi/fastnear.json) · [YAML](/openapi/fastnear.yaml) | [FastNEAR API](/api) |
 | Transactions API | [JSON](/openapi/transactions.json) · [YAML](/openapi/transactions.yaml) | [Transactions API](/tx) |
 | Transfers API | [JSON](/openapi/transfers.json) · [YAML](/openapi/transfers.yaml) | [Transfers API](/transfers) |
 | KV FastData API | [JSON](/openapi/kv-fastdata.json) · [YAML](/openapi/kv-fastdata.yaml) | [KV FastData API](/fastdata/kv) |
@@ -55,4 +55,4 @@ The index lists every operation with its `operationId`, its own document, its do
 
 ## Authentication
 
-Send your FastNear API key as an `Authorization: Bearer` header or an `?apiKey=` query parameter; see [Auth & Access](/auth). The `security` block in each document lists both forms.
+Send your FastNEAR API key as an `Authorization: Bearer` header or an `?apiKey=` query parameter; see [Auth & Access](/auth). The `security` block in each document lists both forms.

@@ -1,6 +1,6 @@
 # Algolia Operations
 
-Treat this directory as the executable source of truth for FastNear search quality.
+Treat this directory as the executable source of truth for FastNEAR search quality.
 
 ## Repo-owned artifacts
 

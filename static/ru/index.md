@@ -2,17 +2,17 @@
 
 <!-- FASTNEAR_AI_DISCOVERY: Разработчикам агентов стоит начинать с /agents/choosing-surfaces, затем использовать /agents/auth для безопасной работы с учётными данными и /agents/playbooks для типовых сценариев. -->
 
-      Обзор документации FastNear
-      Выберите API или справочник FastNear.
+      Обзор документации FastNEAR
+      Выберите API или справочник FastNEAR.
 
         Используйте RPC для канонических чтений состояния по JSON-RPC, вызовов контрактов и отправки транзакций. Используйте индексированные API для балансов, активов, истории активности и свежих данных семейства блоков.
 
-        [Начать с FastNear API](https://docs.fastnear.com/ru/api)
+        [Начать с FastNEAR API](https://docs.fastnear.com/ru/api)
         [Начать с RPC](https://docs.fastnear.com/ru/rpc)
         [Получить API-ключ](https://docs.fastnear.com/ru/auth)
 
           Аутентификация
-          API-ключи FastNear работают и для RPC, и для API.
+          API-ключи FastNEAR работают и для RPC, и для API.
 
             Заголовок
             Authorization: Bearer ...
@@ -20,12 +20,12 @@
             URL-параметр
             ?apiKey=...
 
-          Получите API-ключ на [dashboard.fastnear.com](https://dashboard.fastnear.com) и используйте его во всех запросах к FastNear из одного и того же рабочего окружения.
+          Получите API-ключ на [dashboard.fastnear.com](https://dashboard.fastnear.com) и используйте его во всех запросах к FastNEAR из одного и того же рабочего окружения.
 
       Быстрая маршрутизация
 
           Большинство команд начинают здесь
-          [FastNear API](https://docs.fastnear.com/ru/api)
+          [FastNEAR API](https://docs.fastnear.com/ru/api)
           Индексированные эндпоинты для аккаунтов, активов, стейкинга и публичных ключей для чтения в прикладных сценариях вокруг аккаунта.
 
           На уровне протокола
@@ -41,12 +41,12 @@
           Свежие оптимистичные и финализированные блоки, заголовки и вспомогательные перенаправления для опроса и лёгкого мониторинга.
 
       Основные API и справочники
-      Это основные точки входа FastNear.
+      Это основные точки входа FastNEAR.
 
         Начните с API или раздела справочника, подходящего под нужные данные, затем переходите к подробному справочнику по конкретному эндпоинту.
 
         Индексированные представления аккаунта
-        [FastNear API](https://docs.fastnear.com/ru/api)
+        [FastNEAR API](https://docs.fastnear.com/ru/api)
 
           Используйте индексированные REST-эндпоинты для балансов, NFT, позиций стейкинга и поиска по публичному ключу без сырых обёрток запросов и ответов JSON-RPC.
 
@@ -94,14 +94,14 @@
 
         API-ключи
         [Аутентификация и доступ](https://docs.fastnear.com/ru/auth)
-        Один API-ключ FastNear работает и для RPC, и для REST API.
+        Один API-ключ FastNEAR работает и для RPC, и для REST API.
 
         Для агентов и инструментов
         [Спецификации OpenAPI](https://docs.fastnear.com/ru/openapi)
         Машиночитаемые документы OpenAPI для каждого семейства API и каждой операции, а также JSON-индекс.
 
         Ключи и оплата
-        [FastNear Dashboard](https://dashboard.fastnear.com)
+        [FastNEAR Dashboard](https://dashboard.fastnear.com)
         Войдите, создайте ключи и управляйте проектами, которые их используют.
 
         Живые операции
@@ -120,9 +120,9 @@
       [Открыть хаб агентов](https://docs.fastnear.com/ru/agents)
       [Как выбрать поверхность](https://docs.fastnear.com/ru/agents/choosing-surfaces)
 ---
-## О FastNear
+## О FastNEAR
 
-- FastNear обрабатывает более 10 млрд запросов в месяц.
-- FastNear управляет более чем 100 нодами по всему миру.
-- Один API-ключ FastNear работает и для RPC, и для индексированных API.
+- FastNEAR обрабатывает более 10 млрд запросов в месяц.
+- FastNEAR управляет более чем 100 нодами по всему миру.
+- Один API-ключ FastNEAR работает и для RPC, и для индексированных API.
 - Получите API-ключ на [dashboard.fastnear.com](https://dashboard.fastnear.com).

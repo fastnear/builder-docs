@@ -4,7 +4,7 @@ This chapter documents the completed internationalization system in `builder-doc
 
 It is not a translation style guide. It is the architectural and editorial model that future locales should follow.
 
-Russian is the first full implementation of this system, but the important outcome is broader than one language: `builder-docs` now has a reusable locale framework for Docusaurus, generated FastNear content, localized discovery artifacts, and a lightweight editorial quality gate.
+Russian is the first full implementation of this system, but the important outcome is broader than one language: `builder-docs` now has a reusable locale framework for Docusaurus, generated FastNEAR content, localized discovery artifacts, and a lightweight editorial quality gate.
 
 ---
 
@@ -18,7 +18,7 @@ The finished system includes:
 - localized authored docs in `i18n/ru/docusaurus-plugin-content-docs/current`
 - localized runtime UI strings through Docusaurus translation APIs
 - locale-safe routing so internal navigation preserves the active locale
-- a separate Russian overlay for generated FastNear page-model content
+- a separate Russian overlay for generated FastNEAR page-model content
 - localized Markdown mirrors, `llms.txt`, `llms-full.txt`, and site-graph output
 - localized structured data and SEO metadata
 - a non-destructive locale bootstrap flow
@@ -125,7 +125,7 @@ For Russian, the glossary captures accepted literals such as:
 - `JSON-RPC`
 - `OpenAPI`
 - `NEAR Data API`
-- `FastNear`
+- `FastNEAR`
 - `mainnet`
 - `testnet`
 
@@ -211,7 +211,7 @@ This helper is now the shared contract for any place that needs to compare or ge
 
 ---
 
-## Generated FastNear localization
+## Generated FastNEAR localization
 
 One of the most important architectural choices was to keep generated English content as the source of truth.
 
@@ -479,7 +479,7 @@ One Docusaurus behavior matters enough to remember explicitly:
 
 Single-locale Docusaurus dev mode does **not** cross-switch languages correctly through the locale dropdown.
 
-That is a Docusaurus limitation, not a routing bug in the FastNear implementation.
+That is a Docusaurus limitation, not a routing bug in the FastNEAR implementation.
 
 This distinction matters during future locale work because it is easy to think locale switching is broken when the real issue is just the preview mode.
 

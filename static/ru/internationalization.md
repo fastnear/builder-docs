@@ -9,7 +9,7 @@
 - безопасный bootstrap без перезаписи вычитанного контента
 - редакционный QA по волнам
 - маршрутизация, SEO и discovery-артефакты с учётом локали
-- локализованные FastNear-оверлеи без изменения сгенерированного английского источника
+- локализованные FastNEAR-оверлеи без изменения сгенерированного английского источника
 
 ## Цели
 
@@ -49,7 +49,7 @@
 Текущая схема:
 
 - `preserve`
-  Термины, которые должны оставаться в канонической форме, например `RPC`, `API`, `JSON-RPC`, `GET`, `POST`, `FastNear`, `mainnet`.
+  Термины, которые должны оставаться в канонической форме, например `RPC`, `API`, `JSON-RPC`, `GET`, `POST`, `FastNEAR`, `mainnet`.
 - `translate`
   Предпочтительные точные и словарные замены для повторяющихся UI- и docs-фраз.
 - `transliterate`
@@ -131,7 +131,7 @@ yarn audit:i18n:ru
 - translation policy для границ волн и исключений скрытых разделов
 - docs локали в `i18n/<locale>/...`
 - каталоги переводов рантайма для локали
-- FastNear overlay catalog локали
+- FastNEAR overlay catalog локали
 
 Проверка ищет подозрительные английские остатки, но уважает допустимые literal-термины:
 
@@ -213,7 +213,7 @@ Long-tail работа — это дальнейшая полировка:
 
 - корректную работу locale dropdown и locale-aware routing
 - сохранение активной локали для внутренних ссылок
-- локализацию FastNear overlay без изменения source page models
+- локализацию FastNEAR overlay без изменения source page models
 - выпуск локализованных Markdown mirrors, `llms.txt` и site graph из правильного корня локали
 - локализованные URL и `inLanguage` в structured data и SEO
 
@@ -246,16 +246,16 @@ Playwright, relevance scoring и более тяжёлые редакционн�
 3. Создайте `i18n/<locale>/translation-policy.yml`.
 4. Запустите `yarn bootstrap:i18n --locale <code>`.
 5. Вычитайте `i18n/<locale>/code.json` и дерево docs.
-6. Добавьте `src/data/fastnearTranslations.<locale>.json` для generated FastNear overlay.
+6. Добавьте `src/data/fastnearTranslations.<locale>.json` для generated FastNEAR overlay.
 7. Запустите `yarn audit:i18n --locale <code> --wave 1`.
 8. Запустите `yarn build` и `node scripts/audit-indexing-surface.js`.
 9. Добавьте браузерные smoke-checks только там, где локаль вносит новое поведение рантайма.
 
 Если идти по этому списку, следующие локали будут в основном редакционной задачей поверх уже готового фреймворка.
 ---
-## О FastNear
+## О FastNEAR
 
-- FastNear обрабатывает более 10 млрд запросов в месяц.
-- FastNear управляет более чем 100 нодами по всему миру.
-- Один API-ключ FastNear работает и для RPC, и для индексированных API.
+- FastNEAR обрабатывает более 10 млрд запросов в месяц.
+- FastNEAR управляет более чем 100 нодами по всему миру.
+- Один API-ключ FastNEAR работает и для RPC, и для индексированных API.
 - Получите API-ключ на [dashboard.fastnear.com](https://dashboard.fastnear.com).

@@ -123,7 +123,7 @@ export default function FastnearHostedOperationPage({ pageModelId }) {
   return (
     <div className="fastnear-docs-host-page">
       <Head>
-        <title>{structuredOperation?.name || structuredOperation?.headline || "FastNear Docs"}</title>
+        <title>{structuredOperation?.name || structuredOperation?.headline || "FastNEAR Docs"}</title>
         <meta name="robots" content="noindex" />
         {structuredData?.structuredData ? (
           <script type="application/ld+json">

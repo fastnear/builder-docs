@@ -34,7 +34,7 @@ This chapter captures the current truth so we do not accidentally over-infer fro
 
 Today, `pageModel.interaction.authTransport` answers one question only:
 
-- if a FastNear API key is available, how should the runtime attach it to the request?
+- if a FastNEAR API key is available, how should the runtime attach it to the request?
 
 In practice that means:
 
@@ -111,7 +111,7 @@ That is useful signal, but it is still not a typed compatibility contract. It is
 Some authored docs already make the real behavior clear:
 
 - the RPC overview says API keys are optional
-- the FastNear API overview says public REST endpoints do not require a key
+- the FastNEAR API overview says public REST endpoints do not require a key
 
 Those authored statements are important because they are closer to the intended product semantics than `authTransport` alone.
 

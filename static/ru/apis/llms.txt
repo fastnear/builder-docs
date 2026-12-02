@@ -1,4 +1,4 @@
-# Справочник REST API FastNear
+# Справочник REST API FastNEAR
 
 Канонические страницы справочника REST API в AI-читабельном Markdown-формате.
 
@@ -14,22 +14,22 @@
 - [KV FastData API OpenAPI](https://docs.fastnear.com/openapi/kv-fastdata.json): REST, 9 operations; YAML: https://docs.fastnear.com/openapi/kv-fastdata.yaml
 - [NEAR Data API OpenAPI](https://docs.fastnear.com/openapi/neardata.json): REST, 9 operations; YAML: https://docs.fastnear.com/openapi/neardata.yaml
 
-## FastNear API
+## FastNEAR API
 
-- [FastNear API - Состояние](https://docs.fastnear.com/ru/apis/fastnear/system/health.md): Проверить состояние сервиса
-- [FastNear API - Статус](https://docs.fastnear.com/ru/apis/fastnear/system/status.md): Получить статус синхронизации сервиса
-- [FastNear API - V0 FT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v0/account_ft.md): Получить ID FT-контрактов аккаунта
-- [FastNear API - V0 NFT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v0/account_nft.md): Получить ID NFT-контрактов аккаунта
-- [FastNear API - V0 стейкинг аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v0/account_staking.md): Получить ID стейкинг-пулов аккаунта
-- [FastNear API - V0 Поиск по публичному ключу](https://docs.fastnear.com/ru/apis/fastnear/v0/public_key_lookup.md): Найти аккаунты полного доступа по публичному ключу
-- [FastNear API - V0 Поиск по публичному ключу (все)](https://docs.fastnear.com/ru/apis/fastnear/v0/public_key_lookup_all.md): Найти все аккаунты по публичному ключу
-- [FastNear API - V1 FT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_ft.md): Получить индексированные строки FT-токенов аккаунта
-- [FastNear API - V1 Полный снимок аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_full.md): Получить полный индексированный снимок аккаунта
-- [FastNear API - V1 NFT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_nft.md): Получить индексированные строки NFT аккаунта
+- [FastNEAR API - Состояние](https://docs.fastnear.com/ru/apis/fastnear/system/health.md): Проверить состояние сервиса
+- [FastNEAR API - Статус](https://docs.fastnear.com/ru/apis/fastnear/system/status.md): Получить статус синхронизации сервиса
+- [FastNEAR API - V0 FT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v0/account_ft.md): Получить ID FT-контрактов аккаунта
+- [FastNEAR API - V0 NFT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v0/account_nft.md): Получить ID NFT-контрактов аккаунта
+- [FastNEAR API - V0 стейкинг аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v0/account_staking.md): Получить ID стейкинг-пулов аккаунта
+- [FastNEAR API - V0 Поиск по публичному ключу](https://docs.fastnear.com/ru/apis/fastnear/v0/public_key_lookup.md): Найти аккаунты полного доступа по публичному ключу
+- [FastNEAR API - V0 Поиск по публичному ключу (все)](https://docs.fastnear.com/ru/apis/fastnear/v0/public_key_lookup_all.md): Найти все аккаунты по публичному ключу
+- [FastNEAR API - V1 FT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_ft.md): Получить индексированные строки FT-токенов аккаунта
+- [FastNEAR API - V1 Полный снимок аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_full.md): Получить полный индексированный снимок аккаунта
+- [FastNEAR API - V1 NFT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_nft.md): Получить индексированные строки NFT аккаунта
 - [FastNEAR API — V1 стейкинг аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_staking.md): Поиск индексированных стейкинг-пулов аккаунта
 - [FastNEAR API — V1 топ держателей FT](https://docs.fastnear.com/ru/apis/fastnear/v1/ft_top.md): Поиск индексированных топ-держателей FT-токена
-- [FastNear API - V1 Поиск по публичному ключу](https://docs.fastnear.com/ru/apis/fastnear/v1/public_key_lookup.md): Найти аккаунты полного доступа по публичному ключу
-- [FastNear API - V1 Поиск по публичному ключу (все)](https://docs.fastnear.com/ru/apis/fastnear/v1/public_key_lookup_all.md): Найти все индексированные аккаунты по публичному ключу
+- [FastNEAR API - V1 Поиск по публичному ключу](https://docs.fastnear.com/ru/apis/fastnear/v1/public_key_lookup.md): Найти аккаунты полного доступа по публичному ключу
+- [FastNEAR API - V1 Поиск по публичному ключу (все)](https://docs.fastnear.com/ru/apis/fastnear/v1/public_key_lookup_all.md): Найти все индексированные аккаунты по публичному ключу
 
 ## KV FastData API
 

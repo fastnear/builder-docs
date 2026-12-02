@@ -92,6 +92,6 @@ For the `account_id` row, `history` returns a single write at block `185965311` 
 
 - [KV FastData API](/fastdata/kv)
 - [RPC Reference](/rpc)
-- [FastNear API](/api)
+- [FastNEAR API](/api)
 - [Choosing the Right Surface](/agents/choosing-surfaces)
 - [Agent Playbooks](/agents/playbooks)

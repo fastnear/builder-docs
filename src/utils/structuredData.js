@@ -27,9 +27,9 @@ const COLLECTION_ROUTE_SET = new Set([
   '/tx',
 ]);
 
-const WEBSITE_NAME = 'FastNear Docs';
+const WEBSITE_NAME = 'FastNEAR Docs';
 const WEBSITE_DESCRIPTION =
-  'API and RPC documentation for FastNear, high-performance infrastructure for the NEAR Protocol.';
+  'API and RPC documentation for FastNEAR, high-performance infrastructure for the NEAR Protocol.';
 const ORGANIZATION_DESCRIPTION =
   'High-performance RPC and API infrastructure for the NEAR Protocol blockchain.';
 const ORGANIZATION_LOGO_PATH = '/img/fastnear_logo_black.png';
@@ -179,7 +179,7 @@ function buildOrganizationEntity(siteConfig) {
     logo: buildAbsoluteUrl(ORGANIZATION_LOGO_PATH, siteConfig, DEFAULT_LOCALE, {
       localized: false,
     }),
-    name: 'FastNear',
+    name: 'FastNEAR',
     sameAs: ORGANIZATION_SAME_AS,
     url: 'https://fastnear.com',
   };

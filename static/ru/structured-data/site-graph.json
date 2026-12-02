@@ -9,13 +9,13 @@
   },
   "families": [
     {
-      "description": "Индексированные REST-эндпоинты FastNear для представлений аккаунтов, поиска по публичному ключу и системного статуса.",
+      "description": "Индексированные REST-эндпоинты FastNEAR для представлений аккаунтов, поиска по публичному ключу и системного статуса.",
       "docsPath": "/ru/api",
       "hostedPathPrefix": "/ru/apis/fastnear",
       "id": "api-fastnear",
       "key": "fastnear",
       "kind": "api",
-      "name": "FastNear API",
+      "name": "FastNEAR API",
       "openapiPath": "/openapi/fastnear.json",
       "openapiYamlPath": "/openapi/fastnear.yaml",
       "schemaType": "WebAPI",
@@ -4148,7 +4148,7 @@
     "@type": "Organization",
     "description": "High-performance RPC and API infrastructure for the NEAR Protocol blockchain.",
     "logo": "https://docs.fastnear.com/img/fastnear_logo_black.png",
-    "name": "FastNear",
+    "name": "FastNEAR",
     "sameAs": [
       "https://github.com/fastnear",
       "https://x.com/fast_near"
@@ -6955,9 +6955,9 @@
   "website": {
     "@id": "https://docs.fastnear.com/#website",
     "@type": "WebSite",
-    "description": "API and RPC documentation for FastNear, high-performance infrastructure for the NEAR Protocol.",
+    "description": "API and RPC documentation for FastNEAR, high-performance infrastructure for the NEAR Protocol.",
     "inLanguage": "ru",
-    "name": "FastNear Docs",
+    "name": "FastNEAR Docs",
     "publisher": {
       "@id": "https://docs.fastnear.com/#organization"
     },

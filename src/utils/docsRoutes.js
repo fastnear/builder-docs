@@ -47,7 +47,7 @@ const ROUTE_LABELS = {
   }),
   api: translate({
     id: 'fastnear.docsRoutes.api',
-    message: 'FastNear API',
+    message: 'FastNEAR API',
   }),
   tx: translate({
     id: 'fastnear.docsRoutes.tx',

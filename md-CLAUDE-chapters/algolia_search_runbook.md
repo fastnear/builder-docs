@@ -1,4 +1,4 @@
-# FastNear Algolia Search Runbook
+# FastNEAR Algolia Search Runbook
 
 This runbook is the practical companion to [algolia_search_and_crawler_control.md](/Users/mikepurvis/near/fn/builder-docs/md-CLAUDE-chapters/algolia_search_and_crawler_control.md). Its purpose is not to explain the whole architecture again. Its purpose is to help an operator make changes safely, verify live state, and troubleshoot failures.
 
@@ -232,7 +232,7 @@ This means:
 
 - repo-owned entries are created or updated
 - removed repo-owned entries are deleted
-- non-FastNear live entries are left alone
+- non-FastNEAR live entries are left alone
 
 ### Crawler sync
 

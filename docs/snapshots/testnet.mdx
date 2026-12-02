@@ -1,12 +1,12 @@
 ---
 sidebar_label: Testnet
 slug: /snapshots/testnet
-description: Current FastNear testnet snapshot posture for RPC bootstrap and archival snapshot requests.
+description: Current FastNEAR testnet snapshot posture for RPC bootstrap and archival snapshot requests.
 ---
 
 # Testnet
 
-FastNear no longer documents a public self-serve testnet snapshot download flow here.
+FastNEAR no longer documents a public self-serve testnet snapshot download flow here.
 
 :::warning[Free snapshots are deprecated]
 The free nearcore data snapshots were deprecated on June 1, 2025.
@@ -26,7 +26,7 @@ Archival snapshot access is request-based. Start from [fastnear.com/snapshots](h
 
 The [fastnear/static](https://github.com/fastnear/static) repository still contains the historical `down_rclone.sh` and `down_rclone_archival.sh` scripts. These docs no longer publish copy-paste commands for them because the old public `latest.txt` discovery URLs now redirect to the snapshots info page and are not a supported public workflow.
 
-If FastNear support gives you a current block height and a supported download path, use the exact host, block, and storage layout they provide instead of the retired public examples.
+If FastNEAR support gives you a current block height and a supported download path, use the exact host, block, and storage layout they provide instead of the retired public examples.
 
 ## If you are preparing for an archival request
 
@@ -34,7 +34,7 @@ If FastNear support gives you a current block height and a supported download pa
 - Confirm your storage layout with nearcore before you start the transfer.
 - Install `rclone` only if the support flow you receive actually depends on it.
 
-## If FastNear provides a snapshot package
+## If FastNEAR provides a snapshot package
 
 1. Stop `neard` before you replace any snapshot data or edit archival storage settings.
 2. Confirm whether the package is meant for `~/.near/data` or for split `hot-data` and `cold-data` paths.

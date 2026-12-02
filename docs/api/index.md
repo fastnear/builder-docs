@@ -1,5 +1,5 @@
 ---
-title: FastNear API
+title: FastNEAR API
 description: Indexed account, token, NFT, and public-key views for wallets, explorers, analytics, and agent backends.
 sidebar_position: 1
 displayed_sidebar: fastnearApiSidebar
@@ -8,9 +8,9 @@ page_actions:
   - markdown
 ---
 
-# FastNear API
+# FastNEAR API
 
-FastNear API is the indexed REST family for builder-facing account views. It is the fastest
+FastNEAR API is the indexed REST family for builder-facing account views. It is the fastest
 way to answer questions like "what does this account own?" or "which accounts map to this
 public key?" without stitching together raw RPC calls.
 
@@ -18,11 +18,11 @@ public key?" without stitching together raw RPC calls.
 
 OpenAPI: [JSON](/openapi/fastnear.json) · [YAML](/openapi/fastnear.yaml) · [all specs](/openapi)
 
-```bash title="FastNear API Mainnet"
+```bash title="FastNEAR API Mainnet"
 https://api.fastnear.com
 ```
 
-```bash title="FastNear API Testnet"
+```bash title="FastNEAR API Testnet"
 https://test.api.fastnear.com
 ```
 
@@ -41,7 +41,7 @@ https://test.api.fastnear.com
 
 ## Auth and network availability
 
-- Send your FastNear API key on every request as an `Authorization: Bearer` header or an `?apiKey=` query parameter; see [Auth & Access](/auth). The docs UI can forward a saved key for interactive examples.
+- Send your FastNEAR API key on every request as an `Authorization: Bearer` header or an `?apiKey=` query parameter; see [Auth & Access](/auth). The docs UI can forward a saved key for interactive examples.
 - Add `?network=testnet` to move compatible pages to the testnet backend and seeded testnet defaults.
 
 ## Shareable live examples
@@ -59,7 +59,7 @@ https://test.api.fastnear.com
 
 ## Need a workflow?
 
-Use [FastNear API Examples](/api/examples) for worked examples like account summaries, key-to-account resolution, and asset-specific follow-up.
+Use [FastNEAR API Examples](/api/examples) for worked examples like account summaries, key-to-account resolution, and asset-specific follow-up.
 
 ## Troubleshooting
 

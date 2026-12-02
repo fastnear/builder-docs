@@ -2,7 +2,7 @@
 
 # Спецификации OpenAPI
 
-Каждое семейство API FastNear опубликовано как документ OpenAPI, который можно получить напрямую, а каждая операция опубликована ещё и отдельно. Если вы инструмент или агент, начните с индекса:
+Каждое семейство API FastNEAR опубликовано как документ OpenAPI, который можно получить напрямую, а каждая операция опубликована ещё и отдельно. Если вы инструмент или агент, начните с индекса:
 
 ```bash
 curl -s https://docs.fastnear.com/openapi/index.json
@@ -13,7 +13,7 @@ curl -s https://docs.fastnear.com/openapi/index.json
 | Семейство | OpenAPI | Документация |
 | --- | --- | --- |
 | FastNEAR RPC (JSON-RPC) | [JSON](https://docs.fastnear.com/ru/openapi/rpc.json) · [YAML](https://docs.fastnear.com/ru/openapi/rpc.yaml) | [Справочник RPC](https://docs.fastnear.com/ru/rpc) |
-| FastNEAR API | [JSON](https://docs.fastnear.com/ru/openapi/fastnear.json) · [YAML](https://docs.fastnear.com/ru/openapi/fastnear.yaml) | [FastNear API](https://docs.fastnear.com/ru/api) |
+| FastNEAR API | [JSON](https://docs.fastnear.com/ru/openapi/fastnear.json) · [YAML](https://docs.fastnear.com/ru/openapi/fastnear.yaml) | [FastNEAR API](https://docs.fastnear.com/ru/api) |
 | Transactions API | [JSON](https://docs.fastnear.com/ru/openapi/transactions.json) · [YAML](https://docs.fastnear.com/ru/openapi/transactions.yaml) | [Transactions API](https://docs.fastnear.com/ru/tx) |
 | Transfers API | [JSON](https://docs.fastnear.com/ru/openapi/transfers.json) · [YAML](https://docs.fastnear.com/ru/openapi/transfers.yaml) | [Transfers API](https://docs.fastnear.com/ru/transfers) |
 | KV FastData API | [JSON](https://docs.fastnear.com/ru/openapi/kv-fastdata.json) · [YAML](https://docs.fastnear.com/ru/openapi/kv-fastdata.yaml) | [KV FastData API](https://docs.fastnear.com/ru/fastdata/kv) |
@@ -41,11 +41,11 @@ https://docs.fastnear.com/openapi/fastnear/account_full_v1.json
 
 ## Аутентификация
 
-Передавайте API-ключ FastNear в заголовке `Authorization: Bearer` или в параметре запроса `?apiKey=`; см. [Аутентификацию и доступ](https://docs.fastnear.com/ru/auth). Блок `security` в каждом документе перечисляет обе формы.
+Передавайте API-ключ FastNEAR в заголовке `Authorization: Bearer` или в параметре запроса `?apiKey=`; см. [Аутентификацию и доступ](https://docs.fastnear.com/ru/auth). Блок `security` в каждом документе перечисляет обе формы.
 ---
-## О FastNear
+## О FastNEAR
 
-- FastNear обрабатывает более 10 млрд запросов в месяц.
-- FastNear управляет более чем 100 нодами по всему миру.
-- Один API-ключ FastNear работает и для RPC, и для индексированных API.
+- FastNEAR обрабатывает более 10 млрд запросов в месяц.
+- FastNEAR управляет более чем 100 нодами по всему миру.
+- Один API-ключ FastNEAR работает и для RPC, и для индексированных API.
 - Получите API-ключ на [dashboard.fastnear.com](https://dashboard.fastnear.com).

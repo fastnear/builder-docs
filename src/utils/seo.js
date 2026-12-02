@@ -30,27 +30,27 @@ const STOP_WORDS = new Set([
 const CANONICAL_KEYWORD_SETS = [
   {
     prefix: '/rpcs/',
-    keywords: ['FastNear', 'NEAR', 'NEAR RPC', 'JSON-RPC', 'blockchain RPC'],
+    keywords: ['FastNEAR', 'NEAR', 'NEAR RPC', 'JSON-RPC', 'blockchain RPC'],
   },
   {
     prefix: '/apis/fastnear/',
-    keywords: ['FastNear', 'NEAR', 'FastNear API', 'NEAR API', 'indexed NEAR data', 'REST API'],
+    keywords: ['FastNEAR', 'NEAR', 'FastNEAR API', 'NEAR API', 'indexed NEAR data', 'REST API'],
   },
   {
     prefix: '/apis/transactions/',
-    keywords: ['FastNear', 'NEAR', 'Transactions API', 'transaction history API', 'REST API'],
+    keywords: ['FastNEAR', 'NEAR', 'Transactions API', 'transaction history API', 'REST API'],
   },
   {
     prefix: '/apis/transfers/',
-    keywords: ['FastNear', 'NEAR', 'Transfers API', 'transfer history API', 'REST API'],
+    keywords: ['FastNEAR', 'NEAR', 'Transfers API', 'transfer history API', 'REST API'],
   },
   {
     prefix: '/apis/neardata/',
-    keywords: ['FastNear', 'NEAR', 'NEAR Data API', 'block data API', 'near realtime API', 'REST API'],
+    keywords: ['FastNEAR', 'NEAR', 'NEAR Data API', 'block data API', 'near realtime API', 'REST API'],
   },
   {
     prefix: '/apis/kv-fastdata/',
-    keywords: ['FastNear', 'NEAR', 'KV FastData API', 'key value API', 'indexed contract state', 'REST API'],
+    keywords: ['FastNEAR', 'NEAR', 'KV FastData API', 'key value API', 'indexed contract state', 'REST API'],
   },
 ];
 

@@ -1,7 +1,7 @@
 ---
 title: Internationalization Playbook
 slug: /internationalization
-description: Maintainer-facing guide for adding Docusaurus locales, localized FastNear overlays, and discovery-safe translation workflows.
+description: Maintainer-facing guide for adding Docusaurus locales, localized FastNEAR overlays, and discovery-safe translation workflows.
 displayed_sidebar: null
 ---
 
@@ -14,7 +14,7 @@ Russian is the first full implementation, but it is no longer a one-off rollout.
 - non-destructive bootstrap scaffolding
 - wave-based editorial QA
 - locale-safe routing, SEO, and discovery artifacts
-- localized FastNear overlay catalogs that never mutate generated English source data
+- localized FastNEAR overlay catalogs that never mutate generated English source data
 
 ## Design Goals
 
@@ -54,7 +54,7 @@ The glossary is the terminology contract for both humans and scripts. It keeps t
 Current schema:
 
 - `preserve`
-  Terms that must remain literal or canonical, such as `RPC`, `API`, `JSON-RPC`, `GET`, `POST`, `FastNear`, `mainnet`, and code-ish identifiers.
+  Terms that must remain literal or canonical, such as `RPC`, `API`, `JSON-RPC`, `GET`, `POST`, `FastNEAR`, `mainnet`, and code-ish identifiers.
 - `translate`
   Preferred exact and word-level mappings for recurring UI and docs phrases.
 - `transliterate`
@@ -136,7 +136,7 @@ It reads:
 - the locale translation policy for wave scope and hidden-section exclusions
 - locale docs under `i18n/<locale>/...`
 - locale runtime translation catalogs
-- locale FastNear overlay catalogs
+- locale FastNEAR overlay catalogs
 
 The audit flags suspicious English leftovers while respecting allowed literals such as:
 
@@ -218,7 +218,7 @@ Together they ensure:
 
 - locale dropdown and locale-aware routing work consistently
 - root-relative links preserve the active locale
-- generated FastNear overlays localize operation content without touching source page models
+- generated FastNEAR overlays localize operation content without touching source page models
 - localized Markdown mirrors, `llms.txt`, and site-graph output ship from the correct locale root
 - structured data and SEO emit localized URLs and `inLanguage`
 
@@ -251,7 +251,7 @@ Use this checklist when adding the next language:
 3. Create `i18n/<locale>/translation-policy.yml`.
 4. Run `yarn bootstrap:i18n --locale <code>`.
 5. Curate the generated `i18n/<locale>/code.json` and docs tree.
-6. Add `src/data/fastnearTranslations.<locale>.json` for generated FastNear overlays.
+6. Add `src/data/fastnearTranslations.<locale>.json` for generated FastNEAR overlays.
 7. Run `yarn audit:i18n --locale <code> --wave 1`.
 8. Run `yarn build` and `node scripts/audit-indexing-surface.js`.
 9. Add targeted browser checks only if the locale introduces new runtime behavior worth smoke-testing.

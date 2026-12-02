@@ -349,7 +349,7 @@ export default function RateLimitDebugger() {
     <div>
       <h1>API Key / Rate Limit Debugger</h1>
       <p>
-        Spams the FastNear RPC from <strong>this</strong> browser origin so you can
+        Spams the FastNEAR RPC from <strong>this</strong> browser origin so you can
         see how the edge treats keyed requests. The browser sets{" "}
         <code>Origin</code>/<code>Referer</code> automatically and JavaScript cannot
         override them, so this page tests the <em>legit on-origin UI</em> path. To

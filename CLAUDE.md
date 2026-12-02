@@ -51,7 +51,7 @@ This is a Docusaurus v3.10.0 documentation site focused on providing advanced NE
 
 Current navigation model:
 - `RPC` is the top-level entry for JSON-RPC reference docs.
-- `API` is the top-level entry for the FastNear REST API section only.
+- `API` is the top-level entry for the FastNEAR REST API section only.
 - `Transactions`, `Transfers`, and `NEAR Data` each have their own top-level API entry and their own section-specific sidebar.
 - `FastData` is a grouped section for the `KV FastData API`.
 - `/` remains the neutral overview page and is no longer represented as a dedicated navbar item.
@@ -61,8 +61,8 @@ Current navigation model:
 
 - **`FastnearDirectOperation`** (`src/components/FastnearDirectOperation/index.js`) — Shared native renderer for interactive RPC and API docs inside the root-mounted public reference pages.
 - **`FastnearHostedOperationPage`** (`src/components/FastnearHostedOperationPage/index.js`) — Lightweight page wrapper used by the generated canonical `/rpcs/**` and `/apis/**` hosted pages. Also posts resize messages when embedded externally.
-- **`ApiKeyManager`** (`src/components/ApiKeyManager/index.js`) — UI for users to set/manage their FastNear API key, stored in localStorage.
-- **`FastnearApiSidebarVersionControl`** (`src/components/FastnearApiSidebarVersionControl/index.js`) — FastNear API version selector for the sidebar.
+- **`ApiKeyManager`** (`src/components/ApiKeyManager/index.js`) — UI for users to set/manage their FastNEAR API key, stored in localStorage.
+- **`FastnearApiSidebarVersionControl`** (`src/components/FastnearApiSidebarVersionControl/index.js`) — FastNEAR API version selector for the sidebar.
 - **`RateLimitDebugger`** (`src/components/RateLimitDebugger/index.js`) — hidden `/debug` API-key / rate-limit tester (`src/pages/debug.js`; sitemap-excluded + `noindex`, not linked anywhere). See [`md-CLAUDE-chapters/debug-ratelimit-tester.md`](md-CLAUDE-chapters/debug-ratelimit-tester.md).
 - **`SimpleButton`** — Reusable button component, used in the snapshots landing page.
 - **`src/css/custom.css`** — Canonical bespoke UI stylesheet. Public layout/spacing/polish changes belong here first.
@@ -119,14 +119,14 @@ The `pageModelId` comes from the generated registry synced from `mike-docs`. For
 
 ## Adding New REST API Pages
 
-Use `FastnearDirectOperation` for FastNear and REST API content under `docs/api/`, `docs/tx/`, `docs/transfers/`, `docs/neardata/`, and `docs/fastdata/kv/`.
+Use `FastnearDirectOperation` for FastNEAR and REST API content under `docs/api/`, `docs/tx/`, `docs/transfers/`, `docs/neardata/`, and `docs/fastdata/kv/`.
 
 For a standard REST operation page:
 
 ```mdx
 ---
 title: Account Full
-description: Fetch a combined FastNear account view
+description: Fetch a combined FastNEAR account view
 sidebar_position: 1
 hide_table_of_contents: true
 ---
@@ -186,7 +186,7 @@ See [`/Users/mikepurvis/near/mike-docs/README.md`](/Users/mikepurvis/near/mike-d
 
 ### API key wording (editorial rule, September 2026)
 
-Never state or imply that a FastNear endpoint works without an API key: no "public endpoints often work without a key", no "keys are optional", no "falls back to the public unauthenticated path", no "Optional" auth labels, and no "No auth required" summaries. Describe the two accepted forms (`Authorization: Bearer` header, `?apiKey=` query parameter) and tell readers to send their key. This applies to MDX prose in every locale, UI and export labels, AI surfaces, the structured graph, and generated spec text; the OpenAPI `security` contract itself is left as the services declare it. When no scheme is declared, summaries say "Not specified" rather than making a claim.
+Never state or imply that a FastNEAR endpoint works without an API key: no "public endpoints often work without a key", no "keys are optional", no "falls back to the public unauthenticated path", no "Optional" auth labels, and no "No auth required" summaries. Describe the two accepted forms (`Authorization: Bearer` header, `?apiKey=` query parameter) and tell readers to send their key. This applies to MDX prose in every locale, UI and export labels, AI surfaces, the structured graph, and generated spec text; the OpenAPI `security` contract itself is left as the services declare it. When no scheme is declared, summaries say "Not specified" rather than making a claim.
 
 ### Storage keys
 

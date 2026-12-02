@@ -1,18 +1,18 @@
 **Источник:** [https://docs.fastnear.com/ru/api](https://docs.fastnear.com/ru/api)
 
-# FastNear API
+# FastNEAR API
 
-FastNear API — это индексированное REST-семейство для продуктовых представлений аккаунтов. Это самый быстрый способ ответить на вопросы вроде «чем владеет этот аккаунт?» или «какие аккаунты соответствуют этому публичному ключу?» без сборки результата из сырых RPC-вызовов.
+FastNEAR API — это индексированное REST-семейство для продуктовых представлений аккаунтов. Это самый быстрый способ ответить на вопросы вроде «чем владеет этот аккаунт?» или «какие аккаунты соответствуют этому публичному ключу?» без сборки результата из сырых RPC-вызовов.
 
 ## Базовые URL
 
 OpenAPI: [JSON](https://docs.fastnear.com/ru/openapi/fastnear.json) · [YAML](https://docs.fastnear.com/ru/openapi/fastnear.yaml) · [все спецификации](https://docs.fastnear.com/ru/openapi)
 
-```bash title="FastNear API Mainnet"
+```bash title="FastNEAR API Mainnet"
 https://api.fastnear.com
 ```
 
-```bash title="FastNear API Testnet"
+```bash title="FastNEAR API Testnet"
 https://test.api.fastnear.com
 ```
 
@@ -31,7 +31,7 @@ https://test.api.fastnear.com
 
 ## Аутентификация и доступность по сетям
 
-- Передавайте API-ключ FastNear в каждом запросе — в заголовке `Authorization: Bearer` или в параметре запроса `?apiKey=`; см. [Аутентификацию и доступ](https://docs.fastnear.com/ru/auth). Интерфейс документации может передать сохранённый ключ в интерактивные примеры.
+- Передавайте API-ключ FastNEAR в каждом запросе — в заголовке `Authorization: Bearer` или в параметре запроса `?apiKey=`; см. [Аутентификацию и доступ](https://docs.fastnear.com/ru/auth). Интерфейс документации может передать сохранённый ключ в интерактивные примеры.
 - Добавьте `?network=testnet`, чтобы переключить совместимые страницы на testnet-бэкенд и подготовленные значения по умолчанию для testnet.
 
 ## Общие интерактивные примеры
@@ -49,7 +49,7 @@ https://test.api.fastnear.com
 
 ## Нужен сценарий?
 
-Используйте [примеры FastNear API](https://docs.fastnear.com/ru/api/examples) для практических примеров: сводки по аккаунтам, определения аккаунта по ключу и перехода к узким представлениям активов.
+Используйте [примеры FastNEAR API](https://docs.fastnear.com/ru/api/examples) для практических примеров: сводки по аккаунтам, определения аккаунта по ключу и перехода к узким представлениям активов.
 
 ## Устранение неполадок
 
@@ -65,9 +65,9 @@ https://test.api.fastnear.com
 
 Переходите в [Транзакции API](https://docs.fastnear.com/ru/tx), чтобы не перегружать поверхность представления аккаунта запросами по истории.
 ---
-## О FastNear
+## О FastNEAR
 
-- FastNear обрабатывает более 10 млрд запросов в месяц.
-- FastNear управляет более чем 100 нодами по всему миру.
-- Один API-ключ FastNear работает и для RPC, и для индексированных API.
+- FastNEAR обрабатывает более 10 млрд запросов в месяц.
+- FastNEAR управляет более чем 100 нодами по всему миру.
+- Один API-ключ FastNEAR работает и для RPC, и для индексированных API.
 - Получите API-ключ на [dashboard.fastnear.com](https://dashboard.fastnear.com).

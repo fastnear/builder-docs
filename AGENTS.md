@@ -91,7 +91,7 @@ yarn test:e2e
 
 ## High-Level Architecture
 
-This repo is the public Docusaurus v3.10.0 site for FastNear docs. `builder-docs` deploys to `https://docs.fastnear.com`; `mike-docs` is the generation pipeline and local verification environment.
+This repo is the public Docusaurus v3.10.0 site for FastNEAR docs. `builder-docs` deploys to `https://docs.fastnear.com`; `mike-docs` is the generation pipeline and local verification environment.
 
 Public RPC and API pages are no longer iframe embeds. They render directly in `builder-docs` from vendored generated data synced from `mike-docs`.
 
@@ -99,7 +99,7 @@ Public RPC and API pages are no longer iframe embeds. They render directly in `b
 
 - `/` — root chooser, auth/access guidance, and cross-surface routing help
 - `/rpc/` — canonical JSON-RPC reference docs rendered natively
-- `/api/` — FastNear REST API reference
+- `/api/` — FastNEAR REST API reference
 - `/tx/` — Transactions API reference
 - `/transfers/` — Transfers API reference; can be hidden with `HIDE_EARLY_API_FAMILIES`
 - `/neardata/` — NEAR Data API reference
@@ -137,8 +137,8 @@ Public RPC and API pages are no longer iframe embeds. They render directly in `b
 
 - **`FastnearDirectOperation`** (`src/components/FastnearDirectOperation/index.js`) — shared native renderer for interactive RPC and API docs inside the root-mounted public reference pages.
 - **`FastnearHostedOperationPage`** (`src/components/FastnearHostedOperationPage/index.js`) — lightweight page wrapper used by the generated canonical `/rpcs/**` and `/apis/**` hosted pages. Also posts resize messages when embedded externally.
-- **`ApiKeyManager`** (`src/components/ApiKeyManager/index.js`) — UI for users to set/manage their FastNear API key in `localStorage`.
-- **`FastnearApiSidebarVersionControl`** (`src/components/FastnearApiSidebarVersionControl/index.js`) — FastNear API version selector/filter in the sidebar.
+- **`ApiKeyManager`** (`src/components/ApiKeyManager/index.js`) — UI for users to set/manage their FastNEAR API key in `localStorage`.
+- **`FastnearApiSidebarVersionControl`** (`src/components/FastnearApiSidebarVersionControl/index.js`) — FastNEAR API version selector/filter in the sidebar.
 - **`PageActions`** (`src/components/PageActions/index.js`) — page-level actions such as `Copy Markdown`, driven by MDX frontmatter `page_actions`.
 - **`LocalizedLink`** (`src/components/LocalizedLink/index.js`) — locale-aware internal link wrapper used in authored docs/components.
 - **`RpcApiServiceLinks`** (`src/components/RpcApiServiceLinks/index.js`) — shared link grid/list used on the root chooser and related docs surfaces.
@@ -152,7 +152,7 @@ Public RPC and API pages are no longer iframe embeds. They render directly in `b
 - **`src/data/generatedFastnearPageModels.json`** — vendored page-model registry generated in `mike-docs`. This is the source of truth for native operation rendering here.
 - **`src/data/generatedFastnearStructuredGraph.json`** — vendored structured-graph metadata generated in `mike-docs`, used for discovery and JSON-LD.
 - **`src/data/localeRegistry.json`** — source of truth for supported locales and locale labels.
-- **`src/data/fastnearTranslations.<locale>.json`** — localized FastNear overlay catalogs. These are overlays on generated English data, not in-place edits of vendored source artifacts.
+- **`src/data/fastnearTranslations.<locale>.json`** — localized FastNEAR overlay catalogs. These are overlays on generated English data, not in-place edits of vendored source artifacts.
 - **`src/pages/near-rpc-openapi.yaml`** — local snapshot of the aggregate RPC OpenAPI spec. The canonical source of truth is `rpcs/openapi.yaml` in `mike-docs`.
 - **`scripts/generate-bespoke-host-pages.js`** — generates canonical hosted route pages under `src/pages/rpcs/**` and `src/pages/apis/**`.
 - **`scripts/generate-ai-surfaces.js`** — generates Markdown mirrors, `llms.txt`, `llms-full.txt`, per-family indexes, and `/structured-data/site-graph.json`.
@@ -201,14 +201,14 @@ Add the new doc ID to the appropriate category in `sidebars.js`.
 
 ### Adding a new REST API page
 
-Use `FastnearDirectOperation` for FastNear and REST API content under `docs/api/`, `docs/tx/`, `docs/transfers/`, `docs/neardata/`, and `docs/fastdata/kv/`.
+Use `FastnearDirectOperation` for FastNEAR and REST API content under `docs/api/`, `docs/tx/`, `docs/transfers/`, `docs/neardata/`, and `docs/fastdata/kv/`.
 
 Example:
 
 ```mdx
 ---
 title: Account Full
-description: Fetch a combined FastNear account view
+description: Fetch a combined FastNEAR account view
 sidebar_position: 1
 hide_table_of_contents: true
 page_actions:
@@ -314,7 +314,7 @@ The locale framework is now generic. Russian is the first fully implemented non-
 - `i18n/<locale>/translation-policy.yml` — editorial scope, waves, hidden sections, and bootstrap overrides
 - `i18n/<locale>/docusaurus-plugin-content-docs/current/**` — localized docs content
 - `i18n/<locale>/code.json` and related message catalogs — runtime translations
-- `src/data/fastnearTranslations.<locale>.json` — localized FastNear overlay catalogs
+- `src/data/fastnearTranslations.<locale>.json` — localized FastNEAR overlay catalogs
 - `docs/internationalization.md` — maintainer playbook for the locale framework
 
 ### Russian continuity docs
@@ -382,7 +382,7 @@ Relevant env vars:
 - Treat the clean root-mounted public docs as the indexed public search surface.
 - Keep `/rpcs/**`, `/apis/**`, `/**/*.md`, `llms.txt`, `llms-full.txt`, and `/structured-data/**` out of the public crawler surface.
 - The interactive playground is intentionally marked so crawlers can skip UI controls while still indexing the reference prose.
-- `src/theme/SearchBar/index.js` is swizzled and customized for FastNear-specific grouped search results.
+- `src/theme/SearchBar/index.js` is swizzled and customized for FastNEAR-specific grouped search results.
 - `yarn audit:indexing` rebuilds the site, validates discovery outputs, checks `noindex` behavior for hosted canonical routes, and verifies the root IndexNow key file.
 - `yarn deploy` publishes the site and then submits the canonical route set to IndexNow automatically.
 

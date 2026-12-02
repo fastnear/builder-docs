@@ -96,6 +96,6 @@ curl -s "https://tx.main.fastnear.com/v0/receipt?apiKey=${FASTNEAR_API_KEY:-}" \
 
 - [Transfers API](/transfers)
 - [Transactions API](/tx)
-- [FastNear API](/api)
+- [FastNEAR API](/api)
 - [Choosing the Right Surface](/agents/choosing-surfaces)
 - [Agent Playbooks](/agents/playbooks)

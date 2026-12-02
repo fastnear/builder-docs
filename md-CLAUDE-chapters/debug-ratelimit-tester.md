@@ -1,6 +1,6 @@
 # `/debug` — hidden API-key / rate-limit tester
 
-A hidden internal page for probing how the FastNear edge treats keyed requests from a real browser
+A hidden internal page for probing how the FastNEAR edge treats keyed requests from a real browser
 origin. Added 2026-06-18.
 
 - Route: `https://docs.fastnear.com/debug` — **not** in the sitemap, `noindex`, not linked anywhere.
@@ -21,7 +21,7 @@ The browser sets `Origin`/`Referer` automatically and JS cannot override them, s
 (the page generates a `hey` script). Origin restriction is enforced at the edge (Origin-primary,
 Referer-fallback) → `403 origin_not_allowed` off-origin.
 
-For **programmatic off-origin** testing with JSON output, the FastNear dashboard now has a companion
+For **programmatic off-origin** testing with JSON output, the FastNEAR dashboard now has a companion
 `/api/debug` route (+ `/admin/debug` page) that runs these probes server-side (it sets `Origin`/`Referer`
 itself) — see `~/near/fn/dashboard/UI_API_KEY_INVESTIGATION.md` ("Tooling"). This static docs `/debug`
 remains the only way to exercise the *true on-origin browser* path (a real, unforgeable `Origin`).

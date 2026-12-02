@@ -1,6 +1,6 @@
 ---
 title: Browser Keys
-description: Use a FastNear API key directly from a browser app by restricting it to your website's domains, with a per-key rate cap and one-click rotation.
+description: Use a FastNEAR API key directly from a browser app by restricting it to your website's domains, with a per-key rate cap and one-click rotation.
 slug: /auth/browser-keys
 sidebar_position: 1
 displayed_sidebar: rpcSidebar
@@ -24,7 +24,7 @@ import IconExternalLink from '@theme/Icon/ExternalLink';
 
 # Browser Keys
 
-A FastNear API key normally lives on a backend. But if your app talks to FastNear directly from the
+A FastNEAR API key normally lives on a backend. But if your app talks to FastNEAR directly from the
 browser, you can publish a key in your frontend and **restrict it to your website's domains** so a
 copied key is hard to reuse elsewhere. This is the *browser key* (or *UI key*) posture.
 
@@ -41,7 +41,7 @@ use a server key.
 
 :::info Availability
 Website restrictions are a **paid-plan** feature. On the free tier the control is disabled — upgrade
-your project in <Link href="https://dashboard.fastnear.com">FastNear Dashboard<IconExternalLink /></Link>
+your project in <Link href="https://dashboard.fastnear.com">FastNEAR Dashboard<IconExternalLink /></Link>
 to enable browser keys.
 :::
 
@@ -50,14 +50,14 @@ to enable browser keys.
 - Create a key in the dashboard, then turn on **Restrict to websites** and list your domains.
 - A restricted key only works from a browser on a matching `Origin` (or `Referer`); everything else gets
   `403 origin_not_allowed` — including your own backend.
-- Calling from the browser works with either `Authorization: Bearer ...` or `?apiKey=...`; FastNear's RPC
+- Calling from the browser works with either `Authorization: Bearer ...` or `?apiKey=...`; FastNEAR's RPC
   answers the CORS preflight, so both forms work.
 - Set a **Rate cap** on the key so a lifted key cannot burn your whole plan's quota.
 - A restriction is a **deterrent, not a secret**. Keep a separate, unrestricted server key for backend work.
 
 ## Restrict a key to your website
 
-1. Open your project in <Link href="https://dashboard.fastnear.com">FastNear Dashboard<IconExternalLink /></Link>
+1. Open your project in <Link href="https://dashboard.fastnear.com">FastNEAR Dashboard<IconExternalLink /></Link>
    and create (or pick) an API key.
 2. Turn on **Restrict to websites**.
 3. List the domains your app is served from, comma-separated:
@@ -95,9 +95,9 @@ The check runs at the edge, before the request reaches the RPC, against the brow
 A key with **no** website restriction is treated as a server key: the origin check is skipped and it works
 from anywhere (so keep it secret).
 
-## Call FastNear from the browser
+## Call FastNEAR from the browser
 
-FastNear's RPC endpoint returns permissive CORS headers and answers the preflight `OPTIONS` request, so a
+FastNEAR's RPC endpoint returns permissive CORS headers and answers the preflight `OPTIONS` request, so a
 browser `fetch()` works directly — no proxy required.
 
 ```js
@@ -158,7 +158,7 @@ security boundary.
 What this means in practice:
 
 - The risk of a leaked browser key is **quota and cost abuse** — someone running up usage against your
-  plan. FastNear API keys are rate-limit/billing credentials, not NEAR account keys, so a leaked browser
+  plan. FastNEAR API keys are rate-limit/billing credentials, not NEAR account keys, so a leaked browser
   key cannot move funds or sign transactions on your accounts.
 - Your real backstops are the **rate cap** (bounds the damage) and **rotation** (ends it).
 - Never put a credential that must stay secret in the browser. Use a [server key](/auth) behind your
@@ -194,7 +194,7 @@ Do not try to share one key across both.
 
 A sandboxed `<iframe>` sends `Origin: null` and usually omits `Referer`, so a website-restricted key
 returns `403 origin_not_allowed` even on your own domain. A widget in a sandboxed iframe can't use a
-restricted browser key — call FastNear from the top-level page, or route through a server-side path.
+restricted browser key — call FastNEAR from the top-level page, or route through a server-side path.
 
 ## Related guides
 

@@ -281,7 +281,7 @@ curl -s "https://rpc.mainnet.fastnear.com?apiKey=${FASTNEAR_API_KEY:-}" -H 'cont
 
 - [RPC Reference](/rpc)
 - [Auth & Access](/auth)
-- [FastNear API](/api)
+- [FastNEAR API](/api)
 - [Transactions API](/tx)
 - [Choosing the Right Surface](/agents/choosing-surfaces)
 - [Agent Playbooks](/agents/playbooks)

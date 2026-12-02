@@ -18,8 +18,8 @@ Public API and RPC pages are no longer iframe embeds. They render directly in `b
 - MDX content under `docs/`
 - `src/components/FastnearDirectOperation/` for native interactive API and RPC docs inside the root-mounted public reference pages (`/rpc/**`, `/api/**`, `/tx/**`, and related families)
 - `src/components/FastnearHostedOperationPage/` for canonical hosted `/rpcs/...` and `/apis/...` routes
-- `src/components/ApiKeyManager/` for browser-persisted FastNear API keys
-- `src/components/FastnearApiSidebarVersionControl/` for FastNear API version-aware sidebar filtering
+- `src/components/ApiKeyManager/` for browser-persisted FastNEAR API keys
+- `src/components/FastnearApiSidebarVersionControl/` for FastNEAR API version-aware sidebar filtering
 - `src/data/generatedFastnearPageModels.json`, vendored from `mike-docs`
 - `src/data/generatedFastnearStructuredGraph.json`, vendored from `mike-docs`
 - `scripts/generate-bespoke-host-pages.js`, which generates `src/pages/rpcs/**` and `src/pages/apis/**`
@@ -66,7 +66,7 @@ yarn start:dev
 yarn start:dev:ru
 ```
 
-That is a Docusaurus limitation rather than a FastNear routing bug: `docusaurus start` serves one locale at a time, so the locale dropdown will not cross-switch correctly between locales on that dev server.
+That is a Docusaurus limitation rather than a FastNEAR routing bug: `docusaurus start` serves one locale at a time, so the locale dropdown will not cross-switch correctly between locales on that dev server.
 
 ### Locale workflow
 
@@ -139,7 +139,7 @@ It also emits stable `data-fastnear-*` attributes on the docs wrapper and direct
 
 The interactive API playground is marked with `data-fastnear-crawler-skip` so the crawler can strip request controls, copy helpers, and placeholder runtime text before extraction while keeping the actual reference prose indexable.
 
-The search modal itself is swizzled in [src/theme/SearchBar/index.js](/Users/mikepurvis/near/fn/builder-docs/src/theme/SearchBar/index.js) so DocSearch results are grouped by page, deduplicated across anchors, and rendered with FastNear-specific result cards and snippets.
+The search modal itself is swizzled in [src/theme/SearchBar/index.js](/Users/mikepurvis/near/fn/builder-docs/src/theme/SearchBar/index.js) so DocSearch results are grouped by page, deduplicated across anchors, and rendered with FastNEAR-specific result cards and snippets.
 
 Operation-backed results also carry endpoint metadata through Algolia, so the modal can show a lightweight endpoint card for RPC and API pages:
 

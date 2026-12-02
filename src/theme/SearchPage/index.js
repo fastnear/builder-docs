@@ -241,7 +241,7 @@ function SearchPageContent() {
     }
   }, initialSearchResultState);
 
-  // FastNear change: `language` is always a disjunctive facet so results stay scoped to the
+  // FastNEAR change: `language` is always a disjunctive facet so results stay scoped to the
   // current locale even with contextualSearch off (see the header comment).
   const disjunctiveFacets = contextualSearch ? ['language', 'docusaurus_tag'] : ['language'];
   const algoliaClient = liteClient(appId, apiKey);
@@ -308,7 +308,7 @@ function SearchPageContent() {
   );
 
   const makeSearch = useEvent((page = 0) => {
-    // FastNear change: always scope to the current locale; only add the docusaurus_tag
+    // FastNEAR change: always scope to the current locale; only add the docusaurus_tag
     // refinements when contextual search is on (they require a docusaurus_tag facet).
     algoliaHelper.addDisjunctiveFacetRefinement('language', currentLocale);
     if (contextualSearch) {

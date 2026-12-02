@@ -70,14 +70,14 @@ const GENERATED_STATIC_FILES = [
 
 const API_SERVICE_LABELS = {
   en: {
-    fastnear: "FastNear API",
+    fastnear: "FastNEAR API",
     "kv-fastdata": "KV FastData API",
     neardata: "NEAR Data API",
     transactions: "Transactions API",
     transfers: "Transfers API",
   },
   ru: {
-    fastnear: "FastNear API",
+    fastnear: "FastNEAR API",
     "kv-fastdata": "KV FastData API",
     neardata: "NEAR Data API",
     transactions: "Транзакции API",
@@ -112,7 +112,7 @@ const AUTHORED_MARKDOWN_LABELS = {
       "Live board card: fetches `berryclub.ek.near` `get_lines` from mainnet RPC and renders the current 50x50 grid in the docs UI.",
     berryClubGalleryNote:
       "Rendered snapshot gallery: launch, mid, and recent checkpoints from checked-in `src/data/berryClubSnapshots.json`.",
-    guidesArchiveTitle: "FastNear Builder Docs Full Documentation Archive",
+    guidesArchiveTitle: "FastNEAR Builder Docs Full Documentation Archive",
     guidesArchiveIntro:
       "AI-readable Markdown mirrors for authored docs plus canonical `/rpcs/**` and `/apis/**` routes.",
     htmlPath: "HTML path",
@@ -120,10 +120,10 @@ const AUTHORED_MARKDOWN_LABELS = {
     llmsFull: "Full archive",
     llmsGuidesIndex: "Guides index",
     llmsGuidesIntro: "Author-written guides and overview pages in AI-readable Markdown form.",
-    llmsGuidesTitle: "FastNear Builder Docs Guides",
+    llmsGuidesTitle: "FastNEAR Builder Docs Guides",
     llmsIntro:
-      "AI-readable indexes for FastNear guides, RPC reference, and REST API reference.",
-    llmsRootTitle: "FastNear Builder Docs",
+      "AI-readable indexes for FastNEAR guides, RPC reference, and REST API reference.",
+    llmsRootTitle: "FastNEAR Builder Docs",
     openapiIndex: "OpenAPI index",
     openapiSpecs: "OpenAPI specs",
     llmsTopLevelIndex: "Top-level index",
@@ -133,10 +133,10 @@ const AUTHORED_MARKDOWN_LABELS = {
     rpcApiGuides: "RPC / API Guides",
     rpcReferenceIndex: "RPC reference index",
     rpcReferenceIntro: "Canonical RPC reference pages in AI-readable Markdown form.",
-    rpcReferenceTitle: "FastNear RPC Reference",
+    rpcReferenceTitle: "FastNEAR RPC Reference",
     restApiReferenceIndex: "REST API reference index",
     restApiReferenceIntro: "Canonical REST API reference pages in AI-readable Markdown form.",
-    restApiReferenceTitle: "FastNear REST API Reference",
+    restApiReferenceTitle: "FastNEAR REST API Reference",
     snapshots: "Snapshots",
     source: "Source",
     topLevelIndex: "Top-level index",
@@ -149,7 +149,7 @@ const AUTHORED_MARKDOWN_LABELS = {
       "Карточка живой доски: запрашивает `berryclub.ek.near` `get_lines` через mainnet RPC и рендерит текущую сетку 50x50 в интерфейсе документации.",
     berryClubGalleryNote:
       "Галерея снимков: контрольные точки launch, mid и recent из сохранённого `src/data/berryClubSnapshots.json`.",
-    guidesArchiveTitle: "Полный архив документации FastNear Builder Docs",
+    guidesArchiveTitle: "Полный архив документации FastNEAR Builder Docs",
     guidesArchiveIntro:
       "AI-читабельные Markdown-копии авторских гайдов и канонических маршрутов `/rpcs/**` и `/apis/**`.",
     htmlPath: "HTML-маршрут",
@@ -157,10 +157,10 @@ const AUTHORED_MARKDOWN_LABELS = {
     llmsFull: "Полный архив",
     llmsGuidesIndex: "Индекс гайдов",
     llmsGuidesIntro: "Авторские гайды и обзорные страницы в AI-читабельном Markdown-формате.",
-    llmsGuidesTitle: "Гайды FastNear Builder Docs",
+    llmsGuidesTitle: "Гайды FastNEAR Builder Docs",
     llmsIntro:
-      "AI-читабельные индексы для гайдов FastNear, RPC-справочника и справочника REST API.",
-    llmsRootTitle: "FastNear Builder Docs",
+      "AI-читабельные индексы для гайдов FastNEAR, RPC-справочника и справочника REST API.",
+    llmsRootTitle: "FastNEAR Builder Docs",
     openapiIndex: "Индекс OpenAPI",
     openapiSpecs: "Спецификации OpenAPI",
     llmsTopLevelIndex: "Верхний индекс",
@@ -170,11 +170,11 @@ const AUTHORED_MARKDOWN_LABELS = {
     rpcApiGuides: "Гайды по RPC / API",
     rpcReferenceIndex: "Индекс RPC-справочника",
     rpcReferenceIntro: "Канонические страницы RPC-справочника в AI-читабельном Markdown-формате.",
-    rpcReferenceTitle: "RPC-справочник FastNear",
+    rpcReferenceTitle: "RPC-справочник FastNEAR",
     restApiReferenceIndex: "Индекс REST API",
     restApiReferenceIntro:
       "Канонические страницы справочника REST API в AI-читабельном Markdown-формате.",
-    restApiReferenceTitle: "Справочник REST API FastNear",
+    restApiReferenceTitle: "Справочник REST API FastNEAR",
     snapshots: "Снапшоты",
     source: "Источник",
     topLevelIndex: "Верхний индекс",
@@ -1533,9 +1533,9 @@ function buildWebsiteEntity(locale = DEFAULT_LOCALE) {
     "@id": WEBSITE_ID,
     "@type": "WebSite",
     description:
-      "API and RPC documentation for FastNear, high-performance infrastructure for the NEAR Protocol.",
+      "API and RPC documentation for FastNEAR, high-performance infrastructure for the NEAR Protocol.",
     inLanguage: locale,
-    name: "FastNear Docs",
+    name: "FastNEAR Docs",
     publisher: {
       "@id": ORGANIZATION_ID,
     },
@@ -1550,7 +1550,7 @@ function buildOrganizationEntity() {
     description:
       "High-performance RPC and API infrastructure for the NEAR Protocol blockchain.",
     logo: ORGANIZATION_LOGO_URL,
-    name: "FastNear",
+    name: "FastNEAR",
     sameAs: ORGANIZATION_SAME_AS,
     url: "https://fastnear.com",
   };

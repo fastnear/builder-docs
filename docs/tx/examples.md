@@ -225,7 +225,7 @@ Both rows carry `request_id: 1868`, confirming the pair. The request half, signe
 
 - [Transactions API](/tx)
 - [RPC Reference](/rpc)
-- [FastNear API](/api)
+- [FastNEAR API](/api)
 - [NEAR Data API](/neardata)
 - [Berry Club: live board and one historical reconstruction path](/tx/examples/berry-club)
 - [Advanced SocialDB write lookup](/tx/socialdb-proofs)

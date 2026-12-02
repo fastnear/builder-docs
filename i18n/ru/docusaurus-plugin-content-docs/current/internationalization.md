@@ -1,7 +1,7 @@
 ---
 title: "Руководство по интернационализации"
 slug: /internationalization
-description: "Руководство для сопровождающих по добавлению локалей Docusaurus, локализованных оверлеев FastNear и безопасного для discovery процесса перевода."
+description: "Руководство для сопровождающих по добавлению локалей Docusaurus, локализованных оверлеев FastNEAR и безопасного для discovery процесса перевода."
 displayed_sidebar: null
 ---
 
@@ -14,7 +14,7 @@ displayed_sidebar: null
 - безопасный bootstrap без перезаписи вычитанного контента
 - редакционный QA по волнам
 - маршрутизация, SEO и discovery-артефакты с учётом локали
-- локализованные FastNear-оверлеи без изменения сгенерированного английского источника
+- локализованные FastNEAR-оверлеи без изменения сгенерированного английского источника
 
 ## Цели
 
@@ -54,7 +54,7 @@ displayed_sidebar: null
 Текущая схема:
 
 - `preserve`
-  Термины, которые должны оставаться в канонической форме, например `RPC`, `API`, `JSON-RPC`, `GET`, `POST`, `FastNear`, `mainnet`.
+  Термины, которые должны оставаться в канонической форме, например `RPC`, `API`, `JSON-RPC`, `GET`, `POST`, `FastNEAR`, `mainnet`.
 - `translate`
   Предпочтительные точные и словарные замены для повторяющихся UI- и docs-фраз.
 - `transliterate`
@@ -136,7 +136,7 @@ yarn audit:i18n:ru
 - translation policy для границ волн и исключений скрытых разделов
 - docs локали в `i18n/<locale>/...`
 - каталоги переводов рантайма для локали
-- FastNear overlay catalog локали
+- FastNEAR overlay catalog локали
 
 Проверка ищет подозрительные английские остатки, но уважает допустимые literal-термины:
 
@@ -218,7 +218,7 @@ Long-tail работа — это дальнейшая полировка:
 
 - корректную работу locale dropdown и locale-aware routing
 - сохранение активной локали для внутренних ссылок
-- локализацию FastNear overlay без изменения source page models
+- локализацию FastNEAR overlay без изменения source page models
 - выпуск локализованных Markdown mirrors, `llms.txt` и site graph из правильного корня локали
 - локализованные URL и `inLanguage` в structured data и SEO
 
@@ -251,7 +251,7 @@ Playwright, relevance scoring и более тяжёлые редакционн�
 3. Создайте `i18n/<locale>/translation-policy.yml`.
 4. Запустите `yarn bootstrap:i18n --locale <code>`.
 5. Вычитайте `i18n/<locale>/code.json` и дерево docs.
-6. Добавьте `src/data/fastnearTranslations.<locale>.json` для generated FastNear overlay.
+6. Добавьте `src/data/fastnearTranslations.<locale>.json` для generated FastNEAR overlay.
 7. Запустите `yarn audit:i18n --locale <code> --wave 1`.
 8. Запустите `yarn build` и `node scripts/audit-indexing-surface.js`.
 9. Добавьте браузерные smoke-checks только там, где локаль вносит новое поведение рантайма.

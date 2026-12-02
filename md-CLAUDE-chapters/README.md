@@ -15,9 +15,9 @@ This folder collects longer-form reference chapters that are useful while evolvi
 
 ### Algolia search and crawler
 
-- [FastNear Algolia Search and Crawler Control](/Users/mikepurvis/near/fn/builder-docs/md-CLAUDE-chapters/algolia_search_and_crawler_control.md)
+- [FastNEAR Algolia Search and Crawler Control](/Users/mikepurvis/near/fn/builder-docs/md-CLAUDE-chapters/algolia_search_and_crawler_control.md)
   - Architecture and source-of-truth chapter for the Algolia crawler, index settings, Rules, synonyms, SearchBar contract, and live validation lessons.
-- [FastNear Algolia Search Runbook](/Users/mikepurvis/near/fn/builder-docs/md-CLAUDE-chapters/algolia_search_runbook.md)
+- [FastNEAR Algolia Search Runbook](/Users/mikepurvis/near/fn/builder-docs/md-CLAUDE-chapters/algolia_search_runbook.md)
   - Operator-oriented runbook for env setup, sync flow, reindexing, verification, and troubleshooting.
 
 ### Interactive operation URLs
