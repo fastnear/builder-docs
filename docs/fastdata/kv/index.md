@@ -68,7 +68,7 @@ This is the narrowest useful KV read: one exact key, one latest indexed row. If 
 - you need recent block-family data
 - you need exact current on-chain state with canonical RPC semantics
 
-Use [FastNear API](/api) for higher-level account views, [NEAR Data API](/neardata) for block-family reads, and [RPC Reference](/rpc) for canonical contract-state inspection.
+Use [FastNEAR API](/api) for higher-level account views, [NEAR Data API](/neardata) for block-family reads, and [RPC Reference](/rpc) for canonical contract-state inspection.
 
 ## Minimum useful inputs
 
@@ -97,8 +97,8 @@ Use [KV FastData Examples](/fastdata/kv/examples) for worked examples like exact
 
 ## Auth and availability
 
-- Send your FastNear API key with every request.
-- If you standardize on one FastNear API key across FastNear surfaces, reuse the same header or query-param shape here too.
+- Send your FastNEAR API key with every request.
+- If you standardize on one FastNEAR API key across FastNEAR surfaces, reuse the same header or query-param shape here too.
 - Add `?network=testnet` to switch the page to the testnet backend where supported.
 - List responses omit `page_token` when there are no more results.
 
@@ -118,4 +118,4 @@ Treat `page_token` values as opaque and reuse them only with the same endpoint a
 
 ### I need product-facing account balances instead of raw key-value rows
 
-Move up to [FastNear API](/api).
+Move up to [FastNEAR API](/api).

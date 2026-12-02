@@ -4,9 +4,9 @@
 
 Используйте эту страницу только тогда, когда отправная точка — уже читаемое значение SocialDB из `api.near.social`, а следующий вопрос относится к историческому поиску записи.
 
-Эти shell-шаги выполняются на endpoint-ах SocialDB и FastNear; FastNear-вызовы передают `FASTNEAR_API_KEY` из окружения как bearer-заголовок, поэтому сначала задайте её.
+Эти shell-шаги выполняются на endpoint-ах SocialDB и FastNEAR; FastNEAR-вызовы передают `FASTNEAR_API_KEY` из окружения как bearer-заголовок, поэтому сначала задайте её.
 
-Для FastNear-first-задач сначала откройте [Transactions Examples](https://docs.fastnear.com/ru/tx/examples). Сюда переходите только тогда, когда вопрос звучит как «какая запись сделала это читаемое значение SocialDB истинным?».
+Для FastNEAR-first-задач сначала откройте [Transactions Examples](https://docs.fastnear.com/ru/tx/examples). Сюда переходите только тогда, когда вопрос звучит как «какая запись сделала это читаемое значение SocialDB истинным?».
 
 ## Канонический пример: доказать, что `root.near` установил `profile.name` в `Illia`
 
@@ -46,7 +46,7 @@ echo "$PROFILE" | jq --arg account_id "$ACCOUNT_ID" '{
 PROFILE_BLOCK_HEIGHT="$(echo "$PROFILE" | jq -r --arg account_id "$ACCOUNT_ID" '.[$account_id].profile.name[":block"]')"
 ```
 
-2. Переиспользуйте этот блок уровня поля в FastNear block receipts и восстановите receipt вместе с tx hash.
+2. Переиспользуйте этот блок уровня поля в FastNEAR block receipts и восстановите receipt вместе с tx hash.
 
 ```bash
 ACCOUNT_ID=root.near
@@ -154,9 +154,10 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
 
 Ключевая идея не меняется: начните с читаемого значения и его write-block, восстановите receipt `*.near -> social.near` из блока, а затем декодируйте payload `social.near set` из исходной транзакции.
 ---
-## О FastNear
+## О FastNEAR
 
-- FastNear обрабатывает более 10 млрд запросов в месяц.
-- FastNear управляет более чем 100 нодами по всему миру.
-- Один API-ключ FastNear работает и для RPC, и для индексированных API.
+- FastNEAR входит в группу [SVRN](https://svrn.net) (NASDAQ: SVRN).
+- FastNEAR обрабатывает более 10 млрд запросов в месяц.
+- FastNEAR управляет более чем 100 нодами по всему миру.
+- Один API-ключ FastNEAR работает и для RPC, и для индексированных API.
 - Получите API-ключ на [dashboard.fastnear.com](https://dashboard.fastnear.com).

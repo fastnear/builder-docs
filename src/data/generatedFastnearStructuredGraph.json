@@ -4,7 +4,7 @@
       "canonicalPath": "/apis/fastnear/system/health",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -18,7 +18,7 @@
       "canonicalPath": "/apis/fastnear/system/status",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -32,7 +32,7 @@
       "canonicalPath": "/apis/fastnear/v0/account_ft",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -46,7 +46,7 @@
       "canonicalPath": "/apis/fastnear/v0/account_nft",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -60,7 +60,7 @@
       "canonicalPath": "/apis/fastnear/v0/account_staking",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -74,7 +74,7 @@
       "canonicalPath": "/apis/fastnear/v0/public_key_lookup",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -88,7 +88,7 @@
       "canonicalPath": "/apis/fastnear/v0/public_key_lookup_all",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -102,7 +102,7 @@
       "canonicalPath": "/apis/fastnear/v1/account_ft",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -116,7 +116,7 @@
       "canonicalPath": "/apis/fastnear/v1/account_full",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -130,7 +130,7 @@
       "canonicalPath": "/apis/fastnear/v1/account_nft",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -144,7 +144,7 @@
       "canonicalPath": "/apis/fastnear/v1/account_staking",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -158,7 +158,7 @@
       "canonicalPath": "/apis/fastnear/v1/ft_top",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -172,7 +172,7 @@
       "canonicalPath": "/apis/fastnear/v1/public_key_lookup",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -186,7 +186,7 @@
       "canonicalPath": "/apis/fastnear/v1/public_key_lookup_all",
       "items": [
         {
-          "label": "FastNear API",
+          "label": "FastNEAR API",
           "path": "/api"
         },
         {
@@ -1123,13 +1123,13 @@
   ],
   "families": [
     {
-      "description": "Indexed FastNear REST endpoints for account views, public-key lookups, and system status.",
+      "description": "Indexed FastNEAR REST endpoints for account views, public-key lookups, and system status.",
       "docsPath": "/api",
       "hostedPathPrefix": "/apis/fastnear",
       "id": "api-fastnear",
       "key": "fastnear",
       "kind": "api",
-      "name": "FastNear API",
+      "name": "FastNEAR API",
       "openapiPath": "/openapi/fastnear.json",
       "openapiYamlPath": "/openapi/fastnear.yaml",
       "schemaType": "WebAPI"

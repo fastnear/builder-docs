@@ -23,13 +23,13 @@ async function run() {
   const expected = '<span class="fastnear-search-hit__highlight">view</span> account';
   assert(
     normalizeAlgoliaHighlightHtml("<mark>view</mark> account") === expected,
-    "Expected <mark> highlights to normalize into the FastNear highlight span"
+    "Expected <mark> highlights to normalize into the FastNEAR highlight span"
   );
   assert(
     normalizeAlgoliaHighlightHtml(
       '<span class="algolia-docsearch-suggestion--highlight">view</span> account'
     ) === expected,
-    "Expected Algolia highlight spans to normalize into the FastNear highlight span"
+    "Expected Algolia highlight spans to normalize into the FastNEAR highlight span"
   );
   assert(
     getAlgoliaHighlightPlainText("<mark>view</mark> account") === "view account",

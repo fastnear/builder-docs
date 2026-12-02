@@ -2,11 +2,11 @@
 
 ## Примеры
 
-Shell-примеры ниже выполняются на FastNear API-хостах и передают `FASTNEAR_API_KEY` из вашего shell как query-параметр `apiKey`, поэтому сначала задайте её. Также поддерживается bearer-аутентификация через `Authorization: Bearer ${FASTNEAR_API_KEY}`, если вашему клиенту удобнее передавать ключ в заголовке.
+Shell-примеры ниже выполняются на FastNEAR API-хостах и передают `FASTNEAR_API_KEY` из вашего shell как query-параметр `apiKey`, поэтому сначала задайте её. Также поддерживается bearer-аутентификация через `Authorization: Bearer ${FASTNEAR_API_KEY}`, если вашему клиенту удобнее передавать ключ в заголовке.
 
 ### Свести один аккаунт за один вызов
 
-`/v1/account/{id}/full` — это агрегатор аккаунтов в FastNear API: один вызов собирает NEAR-состояние аккаунта, каждый FT-контракт, которого он касался, каждую NFT-коллекцию, которую он получил, и каждый валидаторский пул, в который делегировал. Если у вас уже есть `account_id`, это самый быстрый ответ на вопрос «что это за аккаунт?».
+`/v1/account/{id}/full` — это агрегатор аккаунтов в FastNEAR API: один вызов собирает NEAR-состояние аккаунта, каждый FT-контракт, которого он касался, каждую NFT-коллекцию, которую он получил, и каждый валидаторский пул, в который делегировал. Если у вас уже есть `account_id`, это самый быстрый ответ на вопрос «что это за аккаунт?».
 
 ```bash
 ACCOUNT_ID=root.near
@@ -165,21 +165,22 @@ jq -n \
 ## Частые ошибки
 
 - Сразу идти в широкий снимок аккаунта, когда пользователя интересует только одна категория активов.
-- Использовать FastNear API, хотя пользователю нужны точные поля RPC или права доступа.
+- Использовать FastNEAR API, хотя пользователю нужны точные поля RPC или права доступа.
 - Оставаться на страницах сводок по аккаунту, когда вопрос уже стал вопросом об истории транзакций.
 
 ## Связанные страницы
 
-- [FastNear API](https://docs.fastnear.com/ru/api)
+- [FastNEAR API](https://docs.fastnear.com/ru/api)
 - [API Reference](https://docs.fastnear.com/ru/api/reference)
 - [RPC Reference](https://docs.fastnear.com/ru/rpc)
 - [Transactions API](https://docs.fastnear.com/ru/tx)
 - [Choosing the Right Surface](https://docs.fastnear.com/ru/agents/choosing-surfaces)
 - [Agent Playbooks](https://docs.fastnear.com/ru/agents/playbooks)
 ---
-## О FastNear
+## О FastNEAR
 
-- FastNear обрабатывает более 10 млрд запросов в месяц.
-- FastNear управляет более чем 100 нодами по всему миру.
-- Один API-ключ FastNear работает и для RPC, и для индексированных API.
+- FastNEAR входит в группу [SVRN](https://svrn.net) (NASDAQ: SVRN).
+- FastNEAR обрабатывает более 10 млрд запросов в месяц.
+- FastNEAR управляет более чем 100 нодами по всему миру.
+- Один API-ключ FastNEAR работает и для RPC, и для индексированных API.
 - Получите API-ключ на [dashboard.fastnear.com](https://dashboard.fastnear.com).

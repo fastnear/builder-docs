@@ -2,7 +2,7 @@
 sidebar_label: Examples
 slug: /api/examples
 title: API Examples
-description: Task-first FastNear API examples for account lookup, holdings, and staking.
+description: Task-first FastNEAR API examples for account lookup, holdings, and staking.
 displayed_sidebar: fastnearApiSidebar
 page_actions:
   - markdown
@@ -10,11 +10,11 @@ page_actions:
 
 ## Examples
 
-The shell examples below run against the FastNear API hosts and pass `FASTNEAR_API_KEY` from your shell as an `apiKey` query parameter, so set it first. Bearer auth with `Authorization: Bearer ${FASTNEAR_API_KEY}` is also supported when headers fit your client better.
+The shell examples below run against the FastNEAR API hosts and pass `FASTNEAR_API_KEY` from your shell as an `apiKey` query parameter, so set it first. Bearer auth with `Authorization: Bearer ${FASTNEAR_API_KEY}` is also supported when headers fit your client better.
 
 ### Summarize one account in one call
 
-`/v1/account/{id}/full` is the FastNear API's account aggregator — one call bundles the account's NEAR state, every FT contract it's touched, every NFT collection it's received, and every validator pool it's delegated to. When you already have the `account_id`, this is the fastest "what does this account look like?" read.
+`/v1/account/{id}/full` is the FastNEAR API's account aggregator — one call bundles the account's NEAR state, every FT contract it's touched, every NFT collection it's received, and every validator pool it's delegated to. When you already have the `account_id`, this is the fastest "what does this account look like?" read.
 
 ```bash
 ACCOUNT_ID=root.near
@@ -173,12 +173,12 @@ The classifier only knows what you teach it — extend `LIQUID_PROVIDERS_JSON` a
 ## Common mistakes
 
 - Leading with the broad account snapshot when the user only asked about one asset family.
-- Using FastNear API when the user explicitly needs exact RPC fields or permissions.
+- Using FastNEAR API when the user explicitly needs exact RPC fields or permissions.
 - Staying in account-summary pages after the question turns into transaction history.
 
 ## Related guides
 
-- [FastNear API](/api)
+- [FastNEAR API](/api)
 - [API Reference](/api/reference)
 - [RPC Reference](/rpc)
 - [Transactions API](/tx)

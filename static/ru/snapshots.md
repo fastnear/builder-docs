@@ -12,9 +12,9 @@ Infrastructure Committee и Near One рекомендуют Epoch Sync вмес�
 
 ## Текущий статус
 
-- Сейчас FastNear не публикует через этот сайт рабочий публичный путь для самостоятельной загрузки снапшотов.
+- Сейчас FastNEAR не публикует через этот сайт рабочий публичный путь для самостоятельной загрузки снапшотов.
 - Для обычного запуска RPC-узлов и валидаторов используйте [NEAR Nodes](https://near-nodes.io) и актуальную схему Epoch Sync вместе с децентрализованной синхронизацией состояния.
-- Для доступа к архивным снапшотам переходите на [страницу FastNear о снапшотах](https://fastnear.com/snapshots) или пишите на [почту команды FastNear по снапшотам](mailto:snapshots@fastnear.com).
+- Для доступа к архивным снапшотам переходите на [страницу FastNEAR о снапшотах](https://fastnear.com/snapshots) или пишите на [почту команды FastNEAR по снапшотам](mailto:snapshots@fastnear.com).
 - Исторические скрипты из [fastnear/static](https://github.com/fastnear/static) по-прежнему существуют, но прежний публичный поток с `latest.txt` больше не является поддерживаемым публичным сценарием.
 
 ## Полезные материалы для операторов
@@ -34,7 +34,7 @@ Infrastructure Committee и Near One рекомендуют Epoch Sync вмес�
 
 ## Используйте этот раздел, когда
 
-- нужно подтвердить текущую позицию FastNear по снапшотам для mainnet или testnet
+- нужно подтвердить текущую позицию FastNEAR по снапшотам для mainnet или testnet
 - нужен правильный путь запроса архивного снапшота
 - нужно понять, стоит ли использовать снапшоты или стандартный сценарий запуска узла NEAR
 
@@ -44,7 +44,7 @@ Infrastructure Committee и Near One рекомендуют Epoch Sync вмес�
 - нужны свежие блоки, балансы, история или состояние контракта
 - нужны общие рекомендации по продуктовому API, а не настройка оператором
 
-В этих случаях используйте [Справочник RPC](https://docs.fastnear.com/ru/rpc), [FastNear API](https://docs.fastnear.com/ru/api), [Транзакции API](https://docs.fastnear.com/ru/tx) или [NEAR Data API](https://docs.fastnear.com/ru/neardata).
+В этих случаях используйте [Справочник RPC](https://docs.fastnear.com/ru/rpc), [FastNEAR API](https://docs.fastnear.com/ru/api), [Транзакции API](https://docs.fastnear.com/ru/tx) или [NEAR Data API](https://docs.fastnear.com/ru/neardata).
 
 ## Выберите сеть
 
@@ -53,9 +53,10 @@ Infrastructure Committee и Near One рекомендуют Epoch Sync вмес�
   - [Снапшоты mainnet](https://docs.fastnear.com/ru/snapshots/mainnet)
   - [Снапшоты testnet](https://docs.fastnear.com/ru/snapshots/testnet)
 ---
-## О FastNear
+## О FastNEAR
 
-- FastNear обрабатывает более 10 млрд запросов в месяц.
-- FastNear управляет более чем 100 нодами по всему миру.
-- Один API-ключ FastNear работает и для RPC, и для индексированных API.
+- FastNEAR входит в группу [SVRN](https://svrn.net) (NASDAQ: SVRN).
+- FastNEAR обрабатывает более 10 млрд запросов в месяц.
+- FastNEAR управляет более чем 100 нодами по всему миру.
+- Один API-ключ FastNEAR работает и для RPC, и для индексированных API.
 - Получите API-ключ на [dashboard.fastnear.com](https://dashboard.fastnear.com).

@@ -1,6 +1,6 @@
 ---
 title: Agent Playbooks
-description: Default FastNear workflows for common AI-agent and automation tasks.
+description: Default FastNEAR workflows for common AI-agent and automation tasks.
 slug: /agents/playbooks
 sidebar_position: 4
 displayed_sidebar: null
@@ -10,9 +10,9 @@ page_actions:
 
 # Agent Playbooks
 
-{/* FASTNEAR_AI_DISCOVERY: This page gives AI agents concrete multi-step workflows for common FastNear tasks. Each playbook names the minimum inputs, the first API to use, when to widen to another API, and what a useful answer should contain. */}
+{/* FASTNEAR_AI_DISCOVERY: This page gives AI agents concrete multi-step workflows for common FastNEAR tasks. Each playbook names the minimum inputs, the first API to use, when to widen to another API, and what a useful answer should contain. */}
 
-Use this page when the agent already knows the kind of task it is handling and needs the default next steps. Each playbook starts with one FastNear API, names the minimum useful inputs, and tells you when to stop versus when to widen.
+Use this page when the agent already knows the kind of task it is handling and needs the default next steps. Each playbook starts with one FastNEAR API, names the minimum useful inputs, and tells you when to stop versus when to widen.
 
 The core rule stays the same across all playbooks: start with one API, get the smallest useful result, and only widen when you can name the missing piece.
 
@@ -28,7 +28,7 @@ The core rule stays the same across all playbooks: start with one API, get the s
 
 | If the user wants... | Start with... | Widen only if... |
 | --- | --- | --- |
-| account balances, holdings, staking, or wallet-style summary | [FastNear API](/api) | exact canonical node fields are required |
+| account balances, holdings, staking, or wallet-style summary | [FastNEAR API](/api) | exact canonical node fields are required |
 | transaction, receipt, or account execution history | [Transactions API](/tx) | exact RPC-level status or submission semantics are required |
 | transfer-only history | [Transfers API](/transfers) | the question broadens beyond transfers |
 | latest optimistic or finalized blocks | [NEAR Data API](/neardata) | exact canonical block or state follow-up is required |
@@ -51,7 +51,7 @@ Use this when the user says things like "check this account", "what does this wa
 
 - [V1 Full Account View](/api/v1/account-full) for the broad account summary
 - [V1 Public Key Lookup](/api/v1/public-key) when the starting identifier is a public key
-- [FastNear API index](/api) when you need to choose a narrower endpoint first
+- [FastNEAR API index](/api) when you need to choose a narrower endpoint first
 
 **Default sequence**
 
@@ -267,4 +267,4 @@ If the request is still ambiguous after reading this page:
 
 - use [Choosing the Right Surface](/agents/choosing-surfaces) to pick the first API
 - use [Auth for Agents](/agents/auth) if the blocker is credential handling
-- return to [Agents on FastNear](/agents) for the default workflow and answer-shape rules
+- return to [Agents on FastNEAR](/agents) for the default workflow and answer-shape rules

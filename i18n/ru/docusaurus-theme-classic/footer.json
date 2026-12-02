@@ -1,7 +1,7 @@
 {
-  "link.title.FastNear": {
-    "message": "FastNear",
-    "description": "The title of the footer links column with title=FastNear in the footer"
+  "link.title.FastNEAR": {
+    "message": "FastNEAR",
+    "description": "The title of the footer links column with title=FastNEAR in the footer"
   },
   "link.title.Additional Resources": {
     "message": "Дополнительные материалы",
@@ -10,6 +10,10 @@
   "link.title.More": {
     "message": "Ещё",
     "description": "The title of the footer links column with title=More in the footer"
+  },
+  "link.item.label.a SVRN company": {
+    "message": "компания группы SVRN",
+    "description": "The label of footer link with label=a SVRN company linking to https://svrn.net"
   },
   "link.item.label.Company": {
     "message": "Компания",
@@ -27,12 +31,12 @@
     "message": "Белая книга NEAR",
     "description": "The label of footer link with label=NEAR Whitepaper linking to https://pages.near.org/papers/the-official-near-white-paper"
   },
-  "link.item.label.FastNear agent-first JavaScript lib": {
-    "message": "JavaScript-библиотека FastNear для агентов",
-    "description": "The label of footer link with label=FastNear agent-first JavaScript lib linking to https://js.fastnear.com"
+  "link.item.label.FastNEAR agent-first JavaScript lib": {
+    "message": "JavaScript-библиотека FastNEAR для агентов",
+    "description": "The label of footer link with label=FastNEAR agent-first JavaScript lib linking to https://js.fastnear.com"
   },
   "copyright": {
-    "message": "Авторские права © 2026 FastNear",
+    "message": "© {year} FastNEAR — компания группы SVRN. Все права защищены.",
     "description": "The footer copyright"
   }
 }

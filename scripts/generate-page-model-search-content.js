@@ -296,7 +296,7 @@ function main() {
     summary.push(`  ${locale}: ${Object.keys(sortedEntries).length} entries -> ${path.relative(ROOT, outputPath)}`);
   }
 
-  console.log(`Generated FastNear operation search content for ${locales.length} locale(s):`);
+  console.log(`Generated FastNEAR operation search content for ${locales.length} locale(s):`);
   summary.forEach((line) => console.log(line));
 }
 

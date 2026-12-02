@@ -2,7 +2,7 @@
 sidebar_position: 1
 slug: /
 title: "Справочник RPC / API"
-description: "Выберите подходящий API FastNear, справочник RPC или операторское руководство для балансов, истории транзакций, снапшотов, аутентификации и чтения данных почти в реальном времени."
+description: "Выберите подходящий API FastNEAR, справочник RPC или операторское руководство для балансов, истории транзакций, снапшотов, аутентификации и чтения данных почти в реальном времени."
 sidebar_label: "Эндпоинты"
 displayed_sidebar: null
 hide_table_of_contents: true
@@ -28,20 +28,20 @@ import Link from '@site/src/components/LocalizedLink';
 <div className="fastnear-home">
   <div className="fastnear-home-hero">
     <div className="fastnear-home-hero__content">
-      <span className="fastnear-home-section-label">Обзор документации FastNear</span>
-      <p className="fastnear-home-hero__title">Выберите API или справочник FastNear.</p>
+      <span className="fastnear-home-section-label">Обзор документации FastNEAR</span>
+      <p className="fastnear-home-hero__title">Выберите API или справочник FastNEAR.</p>
       <p className="fastnear-home-hero__lede">
         Используйте RPC для канонических чтений состояния по JSON-RPC, вызовов контрактов и отправки транзакций. Используйте индексированные API для балансов, активов, истории активности и свежих данных семейства блоков.
       </p>
       <div className="fastnear-home-hero__actions">
-        <Link className="fastnear-home-button fastnear-home-button--primary" to="/api">Начать с FastNear API</Link>
+        <Link className="fastnear-home-button fastnear-home-button--primary" to="/api">Начать с FastNEAR API</Link>
         <Link className="fastnear-home-button fastnear-home-button--secondary" to="/rpc">Начать с RPC</Link>
         <Link className="fastnear-home-button fastnear-home-button--ghost" to="/auth">Получить API-ключ</Link>
       </div>
       <div className="fastnear-home-auth-callout">
         <div className="fastnear-home-auth-callout__header">
           <span className="fastnear-home-auth-callout__eyebrow">Аутентификация</span>
-          <p className="fastnear-home-auth-callout__title">API-ключи FastNear работают и для RPC, и для API.</p>
+          <p className="fastnear-home-auth-callout__title">API-ключи FastNEAR работают и для RPC, и для API.</p>
         </div>
         <div className="fastnear-home-auth-callout__methods">
           <div className="fastnear-home-auth-callout__method">
@@ -54,7 +54,7 @@ import Link from '@site/src/components/LocalizedLink';
           </div>
         </div>
         <p className="fastnear-home-auth-callout__copy">
-          Получите API-ключ на <Link href="https://dashboard.fastnear.com">dashboard.fastnear.com</Link> и используйте его во всех запросах к FastNear из одного и того же рабочего окружения.
+          Получите API-ключ на <Link href="https://dashboard.fastnear.com">dashboard.fastnear.com</Link> и используйте его во всех запросах к FastNEAR из одного и того же рабочего окружения.
         </p>
       </div>
     </div>
@@ -64,7 +64,7 @@ import Link from '@site/src/components/LocalizedLink';
       <div className="fastnear-home-route-stack">
         <div className="fastnear-home-route-card fastnear-home-route-card--primary">
           <span className="fastnear-home-route-card__tag">Большинство команд начинают здесь</span>
-          <Link className="fastnear-home-route-card__title" to="/api">FastNear API</Link>
+          <Link className="fastnear-home-route-card__title" to="/api">FastNEAR API</Link>
           <p>Индексированные эндпоинты для аккаунтов, активов, стейкинга и публичных ключей для чтения в прикладных сценариях вокруг аккаунта.</p>
         </div>
         <div className="fastnear-home-route-card">
@@ -89,7 +89,7 @@ import Link from '@site/src/components/LocalizedLink';
   <div className="fastnear-home-section">
     <div className="fastnear-home-section-heading">
       <span className="fastnear-home-section-label">Основные API и справочники</span>
-      <p className="fastnear-home-section-title">Это основные точки входа FastNear.</p>
+      <p className="fastnear-home-section-title">Это основные точки входа FastNEAR.</p>
       <p>
         Начните с API или раздела справочника, подходящего под нужные данные, затем переходите к подробному справочнику по конкретному эндпоинту.
       </p>
@@ -98,7 +98,7 @@ import Link from '@site/src/components/LocalizedLink';
     <div className="fastnear-home-surface-grid">
       <div className="fastnear-home-surface-card fastnear-home-surface-card--api fastnear-home-surface-card--wide">
         <span className="fastnear-home-surface-card__eyebrow">Индексированные представления аккаунта</span>
-        <Link className="fastnear-home-surface-card__title" to="/api">FastNear API</Link>
+        <Link className="fastnear-home-surface-card__title" to="/api">FastNEAR API</Link>
         <p>
           Используйте индексированные REST-эндпоинты для балансов, NFT, позиций стейкинга и поиска по публичному ключу без сырых обёрток запросов и ответов JSON-RPC.
         </p>
@@ -168,7 +168,7 @@ import Link from '@site/src/components/LocalizedLink';
       <div className="fastnear-home-utility-card">
         <span className="fastnear-home-utility-card__eyebrow">API-ключи</span>
         <Link className="fastnear-home-utility-card__title" to="/auth">Аутентификация и доступ</Link>
-        <p>Один API-ключ FastNear работает и для RPC, и для REST API.</p>
+        <p>Один API-ключ FastNEAR работает и для RPC, и для REST API.</p>
       </div>
       <div className="fastnear-home-utility-card">
         <span className="fastnear-home-utility-card__eyebrow">Для агентов и инструментов</span>
@@ -177,7 +177,7 @@ import Link from '@site/src/components/LocalizedLink';
       </div>
       <div className="fastnear-home-utility-card">
         <span className="fastnear-home-utility-card__eyebrow">Ключи и оплата</span>
-        <Link className="fastnear-home-utility-card__title" to="https://dashboard.fastnear.com">FastNear Dashboard</Link>
+        <Link className="fastnear-home-utility-card__title" to="https://dashboard.fastnear.com">FastNEAR Dashboard</Link>
         <p>Войдите, создайте ключи и управляйте проектами, которые их используют.</p>
       </div>
       <div className="fastnear-home-utility-card">

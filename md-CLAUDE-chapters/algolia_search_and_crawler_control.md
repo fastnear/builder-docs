@@ -1,4 +1,4 @@
-# FastNear Algolia Search and Crawler Control
+# FastNEAR Algolia Search and Crawler Control
 
 This chapter documents how `builder-docs` manages Algolia search as a first-class part of the docs product rather than as a disconnected dashboard configuration. It covers the architecture, repo-owned artifacts, crawler semantics, index semantics, operator workflow, UI contract, and the practical lessons learned while validating the live setup on April 14, 2026.
 
@@ -13,7 +13,7 @@ The short version is:
 
 ## Why this matters
 
-Algolia relevance for developer docs is not just “turn on DocSearch and hope for the best.” FastNear’s docs have a few special properties that make active shaping worthwhile:
+Algolia relevance for developer docs is not just “turn on DocSearch and hope for the best.” FastNEAR’s docs have a few special properties that make active shaping worthwhile:
 
 - We have **high-intent leaf pages** like `view-account`, `send-tx`, and `block-headers` that should beat broad landing pages.
 - We have **interactive runtime surfaces** that contain useful prose mixed with noisy UI text.
@@ -21,7 +21,7 @@ Algolia relevance for developer docs is not just “turn on DocSearch and hope f
   - root-mounted canonical docs pages like `/rpc/account/view-account`
   - hosted supporting pages like `/rpcs/account/view_account`
   - AI-oriented exports like `llms.txt`, `llms-full.txt`, and Markdown mirrors
-- We want search that feels curated for FastNear rather than generic Docusaurus DocSearch.
+- We want search that feels curated for FastNEAR rather than generic Docusaurus DocSearch.
 
 That means there are four separate problems to solve:
 
@@ -112,7 +112,7 @@ The Algolia source of truth lives under `algolia/` plus a few scripts and UI fil
 - `src/theme/SearchBar/highlight.mjs`
   - Normalizes Algolia highlight HTML from either `<mark>` or the custom DocSearch span shape
 - `src/theme/SearchBar/styles.css`
-  - FastNear-specific search styling
+  - FastNEAR-specific search styling
 
 ---
 
@@ -427,13 +427,13 @@ That means sync can safely:
 
 - upsert repo-owned entries
 - delete removed repo-owned entries
-- leave non-FastNear entries alone
+- leave non-FastNEAR entries alone
 
 ---
 
 ## Frontend search UI contract
 
-The search modal is not generic anymore. It expects specific record fields and renders them in a FastNear-specific way.
+The search modal is not generic anymore. It expects specific record fields and renders them in a FastNEAR-specific way.
 
 ### The UI assumes these fields are retrievable
 
@@ -477,7 +477,7 @@ One subtle problem we discovered is that live Algolia indices may return differe
 
 If the frontend assumes only one of those shapes, raw markup can leak into the UI as visible text.
 
-To prevent that, `src/theme/SearchBar/highlight.mjs` now normalizes both shapes into one FastNear-specific render path.
+To prevent that, `src/theme/SearchBar/highlight.mjs` now normalizes both shapes into one FastNEAR-specific render path.
 
 This is intentionally narrow:
 
@@ -588,7 +588,7 @@ That is normal timing behavior, not a logic failure.
 
 ## Current desired search behavior
 
-As of this chapter, the intended FastNear search behavior is:
+As of this chapter, the intended FastNEAR search behavior is:
 
 - Canonical leaf pages win over broad landing pages.
 - Query-shape variants are handled explicitly.
@@ -722,7 +722,7 @@ yarn audit:algolia-highlights
 
 ## Final principle
 
-FastNear search quality is now a docs-engineering concern, not just a hosted-search checkbox.
+FastNEAR search quality is now a docs-engineering concern, not just a hosted-search checkbox.
 
 The crawler, the search index, the docs runtime, and the search UI are all part of one system. The strongest results come from shaping that whole system deliberately:
 

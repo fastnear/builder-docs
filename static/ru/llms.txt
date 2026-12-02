@@ -1,6 +1,6 @@
-# FastNear Builder Docs
+# FastNEAR Builder Docs
 
-AI-читабельные индексы для гайдов FastNear, RPC-справочника и справочника REST API.
+AI-читабельные индексы для гайдов FastNEAR, RPC-справочника и справочника REST API.
 
 ## Индексы
 
@@ -21,33 +21,33 @@ AI-читабельные индексы для гайдов FastNear, RPC-сп�
 
 ## Гайды по RPC / API
 
-- [Справочник RPC / API](https://docs.fastnear.com/ru/index.md): Выберите подходящий API FastNear, справочник RPC или операторское руководство для балансов, истории транзакций, снапшотов, аутентификации и чтения данных почти в реальном времени.
-- [FastNear API](https://docs.fastnear.com/ru/api.md): Индексированные представления аккаунтов, токенов, NFT и публичных ключей для кошельков, обозревателей, аналитики и агентных бэкендов.
-- [Справочник API](https://docs.fastnear.com/ru/api/reference.md): Руководство по маршрутизации между семействами FastNear REST API и их отличия от прямых методов JSON-RPC.
-- [Аутентификация и доступ](https://docs.fastnear.com/ru/auth.md): Один API-ключ FastNear работает и для RPC, и для REST API — отправляйте его через заголовок Authorization Bearer или как URL-параметр.
+- [Справочник RPC / API](https://docs.fastnear.com/ru/index.md): Выберите подходящий API FastNEAR, справочник RPC или операторское руководство для балансов, истории транзакций, снапшотов, аутентификации и чтения данных почти в реальном времени.
+- [FastNEAR API](https://docs.fastnear.com/ru/api.md): Индексированные представления аккаунтов, токенов, NFT и публичных ключей для кошельков, обозревателей, аналитики и агентных бэкендов.
+- [Справочник API](https://docs.fastnear.com/ru/api/reference.md): Руководство по маршрутизации между семействами FastNEAR REST API и их отличия от прямых методов JSON-RPC.
+- [Аутентификация и доступ](https://docs.fastnear.com/ru/auth.md): Один API-ключ FastNEAR работает и для RPC, и для REST API — отправляйте его через заголовок Authorization Bearer или как URL-параметр.
 - [KV FastData API](https://docs.fastnear.com/ru/fastdata/kv.md): Запросы только для чтения «ключ–значение» поверх FastData для сценариев с `predecessor_id`, аккаунтом, ключом и пакетным чтением.
 - [Примеры KV FastData](https://docs.fastnear.com/ru/fastdata/kv/examples.md): Практические примеры KV FastData: точные ключи, scoped-записи, история ключа и переход к точному состоянию.
 - [NEAR Data API](https://docs.fastnear.com/ru/neardata.md): Недавние чтения по блокам и шардам для мониторинга активности контракта, подтверждения оптимистичных наблюдений и проверки изменений на уровне шарда.
-- [Справочник RPC](https://docs.fastnear.com/ru/rpc.md): Прямой доступ по JSON-RPC к узлам NEAR от FastNear для запросов состояния, блоков, вызовов контрактов и отправки транзакций.
+- [Справочник RPC](https://docs.fastnear.com/ru/rpc.md): Прямой доступ по JSON-RPC к узлам NEAR от FastNEAR для запросов состояния, блоков, вызовов контрактов и отправки транзакций.
 - [Примеры RPC](https://docs.fastnear.com/ru/rpc/examples.md): Практические примеры RPC: проверки состояния, инспекция блоков, чтение контрактов и отправка транзакций.
 - [API переводов](https://docs.fastnear.com/ru/transfers.md): История переводов NEAR и FT-токенов по аккаунтам для продуктовых лент и инструментов расследования.
-- [Транзакции API](https://docs.fastnear.com/ru/tx.md): Индексированные запросы по транзакциям, квитанциям, истории аккаунтов и истории блоков для FastNear.
+- [Транзакции API](https://docs.fastnear.com/ru/tx.md): Индексированные запросы по транзакциям, квитанциям, истории аккаунтов и истории блоков для FastNEAR.
 
 ## AI и агенты
 
-- [Агенты на FastNear](https://docs.fastnear.com/ru/agents.md): Операционное руководство для ИИ-агентов и сред автоматизации, использующих документацию FastNear и её RPC- и REST-API.
-- [Аутентификация для агентов](https://docs.fastnear.com/ru/agents/auth.md): Операционная работа с учётными данными для ИИ-агентов, автоматизаций, воркеров и бэкенд-сред, использующих FastNear.
+- [Агенты на FastNEAR](https://docs.fastnear.com/ru/agents.md): Операционное руководство для ИИ-агентов и сред автоматизации, использующих документацию FastNEAR и её RPC- и REST-API.
+- [Аутентификация для агентов](https://docs.fastnear.com/ru/agents/auth.md): Операционная работа с учётными данными для ИИ-агентов, автоматизаций, воркеров и бэкенд-сред, использующих FastNEAR.
 - [Как выбрать подходящую поверхность](https://docs.fastnear.com/ru/agents/choosing-surfaces.md): Направьте задачу агента к сырому RPC, индексированным API, истории транзакций, NEAR Data, FastData или снапшотам.
-- [Плейбуки для агентов](https://docs.fastnear.com/ru/agents/playbooks.md): Рабочие процессы FastNear по умолчанию для типовых задач ИИ-агентов и автоматизаций.
+- [Плейбуки для агентов](https://docs.fastnear.com/ru/agents/playbooks.md): Рабочие процессы FastNEAR по умолчанию для типовых задач ИИ-агентов и автоматизаций.
 
 ## Другие гайды
 
-- [Примеры API](https://docs.fastnear.com/ru/api/examples.md): Практические примеры FastNear API: поиск аккаунта по ключу, просмотр активов и классификация стейкинга.
-- [Браузерные ключи](https://docs.fastnear.com/ru/auth/browser-keys.md): Используйте API-ключ FastNear прямо из браузерного приложения, ограничив его доменами своего сайта, с лимитом частоты на ключ и ротацией в один клик.
-- [Руководство по интернационализации](https://docs.fastnear.com/ru/internationalization.md): Руководство для сопровождающих по добавлению локалей Docusaurus, локализованных оверлеев FastNear и безопасного для discovery процесса перевода.
+- [Примеры API](https://docs.fastnear.com/ru/api/examples.md): Практические примеры FastNEAR API: поиск аккаунта по ключу, просмотр активов и классификация стейкинга.
+- [Браузерные ключи](https://docs.fastnear.com/ru/auth/browser-keys.md): Используйте API-ключ FastNEAR прямо из браузерного приложения, ограничив его доменами своего сайта, с лимитом частоты на ключ и ротацией в один клик.
+- [Руководство по интернационализации](https://docs.fastnear.com/ru/internationalization.md): Руководство для сопровождающих по добавлению локалей Docusaurus, локализованных оверлеев FastNEAR и безопасного для discovery процесса перевода.
 - [Примеры NEAR Data](https://docs.fastnear.com/ru/neardata/examples.md): Практические примеры NEAR Data: живой мониторинг, optimistic-проверки и доказательство на уровне shard.
-- [Спецификации OpenAPI](https://docs.fastnear.com/ru/openapi.md): Машиночитаемые документы OpenAPI для каждого семейства API FastNear и каждой операции, а также JSON-индекс для агентов и инструментов.
-- [Тарифы и лимиты](https://docs.fastnear.com/ru/pricing.md): Кредиты FastNear, пробные 500 000 кредитов, а также месячные кредиты, лимит частоты запросов и число API-ключей на каждом тарифе для RPC и REST API.
+- [Спецификации OpenAPI](https://docs.fastnear.com/ru/openapi.md): Машиночитаемые документы OpenAPI для каждого семейства API FastNEAR и каждой операции, а также JSON-индекс для агентов и инструментов.
+- [Тарифы и лимиты](https://docs.fastnear.com/ru/pricing.md): Кредиты FastNEAR, пробные 500 000 кредитов, а также месячные кредиты, лимит частоты запросов и число API-ключей на каждом тарифе для RPC и REST API.
 - [Примеры Transfers API](https://docs.fastnear.com/ru/transfers/examples.md): Практические примеры: фильтрация ленты переводов, пагинация и переход к истории транзакций.
 - [Примеры Transactions](https://docs.fastnear.com/ru/tx/examples.md): Практические расследования транзакций: хеши, receipts, async-сбои и callback.
 - [Berry Club: как читать живую доску и разбирать одну эпоху](https://docs.fastnear.com/ru/tx/examples/berry-club.md): Прочитайте живую доску Berry Club через RPC get_lines, а затем используйте Transactions API, чтобы восстановить одну более раннюю эпоху.
@@ -55,10 +55,10 @@ AI-читабельные индексы для гайдов FastNear, RPC-сп�
 
 ## Снапшоты
 
-- [Снапшоты для валидаторов](https://docs.fastnear.com/ru/snapshots.md): Текущий статус снапшотов FastNear и рекомендации для подъёма узлов NEAR и запросов архивных снапшотов.
+- [Снапшоты для валидаторов](https://docs.fastnear.com/ru/snapshots.md): Текущий статус снапшотов FastNEAR и рекомендации для подъёма узлов NEAR и запросов архивных снапшотов.
 - [Примеры snapshot](https://docs.fastnear.com/ru/snapshots/examples.md): Практические примеры восстановления узла: optimized, standard и archival.
-- [mainnet](https://docs.fastnear.com/ru/snapshots/mainnet.md): Текущая позиция FastNear по снапшотам mainnet для RPC-подъёма и запросов архивных снапшотов.
-- [testnet](https://docs.fastnear.com/ru/snapshots/testnet.md): Текущая позиция FastNear по снапшотам testnet для RPC-подъёма и запросов архивных снапшотов.
+- [mainnet](https://docs.fastnear.com/ru/snapshots/mainnet.md): Текущая позиция FastNEAR по снапшотам mainnet для RPC-подъёма и запросов архивных снапшотов.
+- [testnet](https://docs.fastnear.com/ru/snapshots/testnet.md): Текущая позиция FastNEAR по снапшотам testnet для RPC-подъёма и запросов архивных снапшотов.
 
 ## RPC аккаунта
 
@@ -120,22 +120,22 @@ AI-читабельные индексы для гайдов FastNear, RPC-сп�
 - [RPC протокола NEAR: Валидаторы по эпохе](https://docs.fastnear.com/ru/rpcs/validators/validators_by_epoch.md): Получить валидаторов по эпохе
 - [RPC протокола NEAR: Текущие валидаторы](https://docs.fastnear.com/ru/rpcs/validators/validators_current.md): Получить текущих валидаторов
 
-## FastNear API
+## FastNEAR API
 
-- [FastNear API - Состояние](https://docs.fastnear.com/ru/apis/fastnear/system/health.md): Проверить состояние сервиса
-- [FastNear API - Статус](https://docs.fastnear.com/ru/apis/fastnear/system/status.md): Получить статус синхронизации сервиса
-- [FastNear API - V0 FT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v0/account_ft.md): Получить ID FT-контрактов аккаунта
-- [FastNear API - V0 NFT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v0/account_nft.md): Получить ID NFT-контрактов аккаунта
-- [FastNear API - V0 стейкинг аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v0/account_staking.md): Получить ID стейкинг-пулов аккаунта
-- [FastNear API - V0 Поиск по публичному ключу](https://docs.fastnear.com/ru/apis/fastnear/v0/public_key_lookup.md): Найти аккаунты полного доступа по публичному ключу
-- [FastNear API - V0 Поиск по публичному ключу (все)](https://docs.fastnear.com/ru/apis/fastnear/v0/public_key_lookup_all.md): Найти все аккаунты по публичному ключу
-- [FastNear API - V1 FT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_ft.md): Получить индексированные строки FT-токенов аккаунта
-- [FastNear API - V1 Полный снимок аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_full.md): Получить полный индексированный снимок аккаунта
-- [FastNear API - V1 NFT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_nft.md): Получить индексированные строки NFT аккаунта
+- [FastNEAR API - Состояние](https://docs.fastnear.com/ru/apis/fastnear/system/health.md): Проверить состояние сервиса
+- [FastNEAR API - Статус](https://docs.fastnear.com/ru/apis/fastnear/system/status.md): Получить статус синхронизации сервиса
+- [FastNEAR API - V0 FT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v0/account_ft.md): Получить ID FT-контрактов аккаунта
+- [FastNEAR API - V0 NFT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v0/account_nft.md): Получить ID NFT-контрактов аккаунта
+- [FastNEAR API - V0 стейкинг аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v0/account_staking.md): Получить ID стейкинг-пулов аккаунта
+- [FastNEAR API - V0 Поиск по публичному ключу](https://docs.fastnear.com/ru/apis/fastnear/v0/public_key_lookup.md): Найти аккаунты полного доступа по публичному ключу
+- [FastNEAR API - V0 Поиск по публичному ключу (все)](https://docs.fastnear.com/ru/apis/fastnear/v0/public_key_lookup_all.md): Найти все аккаунты по публичному ключу
+- [FastNEAR API - V1 FT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_ft.md): Получить индексированные строки FT-токенов аккаунта
+- [FastNEAR API - V1 Полный снимок аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_full.md): Получить полный индексированный снимок аккаунта
+- [FastNEAR API - V1 NFT аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_nft.md): Получить индексированные строки NFT аккаунта
 - [FastNEAR API — V1 стейкинг аккаунта](https://docs.fastnear.com/ru/apis/fastnear/v1/account_staking.md): Поиск индексированных стейкинг-пулов аккаунта
 - [FastNEAR API — V1 топ держателей FT](https://docs.fastnear.com/ru/apis/fastnear/v1/ft_top.md): Поиск индексированных топ-держателей FT-токена
-- [FastNear API - V1 Поиск по публичному ключу](https://docs.fastnear.com/ru/apis/fastnear/v1/public_key_lookup.md): Найти аккаунты полного доступа по публичному ключу
-- [FastNear API - V1 Поиск по публичному ключу (все)](https://docs.fastnear.com/ru/apis/fastnear/v1/public_key_lookup_all.md): Найти все индексированные аккаунты по публичному ключу
+- [FastNEAR API - V1 Поиск по публичному ключу](https://docs.fastnear.com/ru/apis/fastnear/v1/public_key_lookup.md): Найти аккаунты полного доступа по публичному ключу
+- [FastNEAR API - V1 Поиск по публичному ключу (все)](https://docs.fastnear.com/ru/apis/fastnear/v1/public_key_lookup_all.md): Найти все индексированные аккаунты по публичному ключу
 
 ## KV FastData API
 

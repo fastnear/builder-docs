@@ -708,7 +708,7 @@ function parseSitemapUrls(locale = DEFAULT_LOCALE) {
 }
 
 function auditDocsBuildOutput(routeEntries, structuredGraph) {
-  const pageModels = loadJson(PAGE_MODELS_PATH, "generated FastNear page models");
+  const pageModels = loadJson(PAGE_MODELS_PATH, "generated FastNEAR page models");
   const pageModelsById = Object.fromEntries(
     pageModels.map((pageModel) => [pageModel.pageModelId, pageModel])
   );

@@ -10,7 +10,7 @@ page_actions:
 
 # Transfers API
 
-Transfers API is the narrowest FastNear history surface. Start here when the question is specifically about asset movement and not about the broader execution story behind that movement.
+Transfers API is the narrowest FastNEAR history surface. Start here when the question is specifically about asset movement and not about the broader execution story behind that movement.
 
 ## Base URL
 
@@ -34,7 +34,7 @@ This surface is mainnet-only today. `?network=testnet` does not switch the backe
 - you need balances, holdings, NFTs, or staking views
 - you need testnet traffic
 
-Use [Transactions API](/tx) for broader execution history and [FastNear API](/api) for account-state style answers.
+Use [Transactions API](/tx) for broader execution history and [FastNEAR API](/api) for account-state style answers.
 
 ## Minimum useful inputs
 
@@ -51,8 +51,8 @@ Use [Transactions API](/tx) for broader execution history and [FastNear API](/ap
 
 ## Auth and availability
 
-- Send your FastNear API key with every request.
-- If you standardize on one FastNear API key across FastNear surfaces, reuse the same header or query-param shape here too.
+- Send your FastNEAR API key with every request.
+- If you standardize on one FastNEAR API key across FastNEAR surfaces, reuse the same header or query-param shape here too.
 - Responses include an opaque `resume_token` for pagination.
 - The service is mainnet-only today.
 
@@ -62,7 +62,7 @@ Use [Transactions API](/tx) for broader execution history and [FastNear API](/ap
 - the user wants the broader transaction context behind a transfer
 - the user is really asking for balances or current holdings rather than movement
 
-When that happens, widen to [Transactions API](/tx) or [FastNear API](/api) instead of overloading the transfer view.
+When that happens, widen to [Transactions API](/tx) or [FastNEAR API](/api) instead of overloading the transfer view.
 
 ## Common starting points
 

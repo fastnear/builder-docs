@@ -183,7 +183,7 @@ bootstrap:
   routeLabels:
     "/": "Справочник RPC / API"
     "/agents/choosing-surfaces": "Агенты"
-    "/api": "FastNear API"
+    "/api": "FastNEAR API"
     "/auth": "Аутентификация и доступ"
     "/fastdata/kv": "KV FastData API"
     "/neardata": "NEAR Data API"

@@ -1,6 +1,6 @@
 ---
 title: Auth & Access
-description: Use one FastNear API key across the RPC and REST APIs, sent as a Bearer header or URL parameter.
+description: Use one FastNEAR API key across the RPC and REST APIs, sent as a Bearer header or URL parameter.
 slug: /auth
 sidebar_position: 0
 displayed_sidebar: rpcSidebar
@@ -17,7 +17,7 @@ keywords:
   - authorization header
   - authentication
   - auth
-  - FastNear API key
+  - FastNEAR API key
 ---
 
 import Link from '@docusaurus/Link';
@@ -25,15 +25,15 @@ import IconExternalLink from '@theme/Icon/ExternalLink';
 
 # Auth & Access
 
-One FastNear API key works across the RPC and API endpoints. Keep the auth model simple: use the same credential everywhere and send it either as a Bearer header or an `apiKey` query parameter.
+One FastNEAR API key works across the RPC and API endpoints. Keep the auth model simple: use the same credential everywhere and send it either as a Bearer header or an `apiKey` query parameter.
 
-Get a key in <Link href="https://dashboard.fastnear.com">FastNear Dashboard<IconExternalLink /></Link>. See [Pricing & Limits](/pricing) for trial credits and each plan's limits.
+Get a key in <Link href="https://dashboard.fastnear.com">FastNEAR Dashboard<IconExternalLink /></Link>. See [Pricing & Limits](/pricing) for trial credits and each plan's limits.
 
 Live example pages also support `Copy example URL` for sharing prefilled requests. Shared example URLs run automatically on load whenever they include operation state, and saved API keys and tokens are never included in those public docs URLs.
 
 ## If you only need the rule
 
-- One FastNear API key works across RPC and API endpoints.
+- One FastNEAR API key works across RPC and API endpoints.
 - Set `FASTNEAR_API_KEY` in your shell, runtime, or secret manager.
 - Prefer `Authorization: Bearer ${FASTNEAR_API_KEY}` for production backends.
 - Use `?apiKey=${FASTNEAR_API_KEY}` when headers are awkward or you are doing quick curl/debug work.
@@ -72,9 +72,9 @@ curl "https://rpc.mainnet.fastnear.com?apiKey=$FASTNEAR_API_KEY" \
 
 ## Where this applies
 
-- [RPC Reference](/rpc) uses the shared FastNear key model on both the regular and archival hosts.
+- [RPC Reference](/rpc) uses the shared FastNEAR key model on both the regular and archival hosts.
 - API families reuse the same key shape across the REST surfaces.
-- The docs UI can forward a saved FastNear key for supported pages, but that browser storage behavior is a docs convenience, not a production pattern.
+- The docs UI can forward a saved FastNEAR key for supported pages, but that browser storage behavior is a docs convenience, not a production pattern.
 
 For agent and automation runtimes, use [Auth for Agents](/agents/auth).
 
@@ -91,11 +91,11 @@ Use these defaults unless you have a specific reason not to:
 
 ### The request works in one context but not another
 
-That usually means the key is not being sent in the second context. Add the same FastNear key you use elsewhere.
+That usually means the key is not being sent in the second context. Add the same FastNEAR key you use elsewhere.
 
 ### I switched from regular RPC to archival RPC
 
-Use the same FastNear key and the same header or query-param transport on both hosts. Only the retention profile changes.
+Use the same FastNEAR key and the same header or query-param transport on both hosts. Only the retention profile changes.
 
 ### My key is showing up in logs
 

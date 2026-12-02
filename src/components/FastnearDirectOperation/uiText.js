@@ -132,7 +132,7 @@ export function getFastnearOperationUiText() {
     }),
     fastnearApiKey: translate({
       id: 'fastnear.operationUi.fastnearApiKey',
-      message: 'FastNear API key',
+      message: 'FastNEAR API key',
     }),
     finality: translate({
       id: 'fastnear.operationUi.finality',
@@ -204,7 +204,7 @@ export function getFastnearOperationUiText() {
     }),
     pasteFastnearApiKey: translate({
       id: 'fastnear.operationUi.pasteFastnearApiKey',
-      message: 'Paste FastNear API key',
+      message: 'Paste FastNEAR API key',
     }),
     queryParameter: translate({
       id: 'fastnear.operationUi.queryParameter',

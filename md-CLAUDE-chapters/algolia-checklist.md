@@ -1,4 +1,4 @@
-# FastNear Algolia Checklist
+# FastNEAR Algolia Checklist
 
 Compact deployment and verification checklist for Algolia search on `docs.fastnear.com`.
 

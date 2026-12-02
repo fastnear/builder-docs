@@ -60,7 +60,7 @@ curl -s "https://kv.main.fastnear.com/v0/latest/$CURRENT_ACCOUNT_ID/$PREDECESSOR
 - нужны свежие данные семейства блоков
 - нужно точное текущее состояние в цепочке с канонической семантикой RPC
 
-Используйте [FastNear API](https://docs.fastnear.com/ru/api) для представлений аккаунта более высокого уровня, [NEAR Data API](https://docs.fastnear.com/ru/neardata) для чтений семейства блоков и [Справочник RPC](https://docs.fastnear.com/ru/rpc) для канонической инспекции состояния контракта.
+Используйте [FastNEAR API](https://docs.fastnear.com/ru/api) для представлений аккаунта более высокого уровня, [NEAR Data API](https://docs.fastnear.com/ru/neardata) для чтений семейства блоков и [Справочник RPC](https://docs.fastnear.com/ru/rpc) для канонической инспекции состояния контракта.
 
 ## Минимально полезные входы
 
@@ -89,8 +89,8 @@ curl -s "https://kv.main.fastnear.com/v0/latest/$CURRENT_ACCOUNT_ID/$PREDECESSOR
 
 ## Аутентификация и доступность
 
-- Передавайте API-ключ FastNear в каждом запросе.
-- Если вы стандартизируете один FastNear API-ключ на всех поверхностях FastNear, используйте здесь тот же формат через заголовок или параметр запроса.
+- Передавайте API-ключ FastNEAR в каждом запросе.
+- Если вы стандартизируете один FastNEAR API-ключ на всех поверхностях FastNEAR, используйте здесь тот же формат через заголовок или параметр запроса.
 - Добавьте `?network=testnet`, чтобы переключить страницу на testnet-бэкенд там, где это поддерживается.
 - В ответах со списками поле `page_token` отсутствует, когда новых результатов больше нет.
 
@@ -110,11 +110,12 @@ curl -s "https://kv.main.fastnear.com/v0/latest/$CURRENT_ACCOUNT_ID/$PREDECESSOR
 
 ### Мне нужны продуктовые балансы аккаунта, а не сырые строки «ключ–значение»
 
-Переходите на [FastNear API](https://docs.fastnear.com/ru/api).
+Переходите на [FastNEAR API](https://docs.fastnear.com/ru/api).
 ---
-## О FastNear
+## О FastNEAR
 
-- FastNear обрабатывает более 10 млрд запросов в месяц.
-- FastNear управляет более чем 100 нодами по всему миру.
-- Один API-ключ FastNear работает и для RPC, и для индексированных API.
+- FastNEAR входит в группу [SVRN](https://svrn.net) (NASDAQ: SVRN).
+- FastNEAR обрабатывает более 10 млрд запросов в месяц.
+- FastNEAR управляет более чем 100 нодами по всему миру.
+- Один API-ключ FastNEAR работает и для RPC, и для индексированных API.
 - Получите API-ключ на [dashboard.fastnear.com](https://dashboard.fastnear.com).

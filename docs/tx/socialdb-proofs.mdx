@@ -11,9 +11,9 @@ page_actions:
 
 Use this page only when the starting point is already a readable SocialDB value from `api.near.social` and the next question is historical write lookup.
 
-These shell steps run against the SocialDB and FastNear endpoints; the FastNear calls send `FASTNEAR_API_KEY` from your shell as a bearer header, so set it first.
+These shell steps run against the SocialDB and FastNEAR endpoints; the FastNEAR calls send `FASTNEAR_API_KEY` from your shell as a bearer header, so set it first.
 
-For FastNear-first jobs, start with [Transactions Examples](/tx/examples). Come here only when the question has become "which write made this readable SocialDB value true?"
+For FastNEAR-first jobs, start with [Transactions Examples](/tx/examples). Come here only when the question has become "which write made this readable SocialDB value true?"
 
 ## Canonical example: prove that `root.near` set `profile.name` to `Illia`
 
@@ -53,7 +53,7 @@ echo "$PROFILE" | jq --arg account_id "$ACCOUNT_ID" '{
 PROFILE_BLOCK_HEIGHT="$(echo "$PROFILE" | jq -r --arg account_id "$ACCOUNT_ID" '.[$account_id].profile.name[":block"]')"
 ```
 
-2. Reuse that field-level block in FastNear block receipts and recover the receipt plus tx hash.
+2. Reuse that field-level block in FastNEAR block receipts and recover the receipt plus tx hash.
 
 ```bash
 ACCOUNT_ID=root.near

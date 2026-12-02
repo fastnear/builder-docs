@@ -92,6 +92,6 @@ curl -s "https://kv.main.fastnear.com/v0/history/$CURRENT_ACCOUNT_ID/$PREDECESSO
 
 - [KV FastData API](/fastdata/kv)
 - [RPC Reference](/rpc)
-- [FastNear API](/api)
+- [FastNEAR API](/api)
 - [Choosing the Right Surface](/agents/choosing-surfaces)
 - [Agent Playbooks](/agents/playbooks)

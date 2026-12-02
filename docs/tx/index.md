@@ -1,6 +1,6 @@
 ---
 title: Transactions API
-description: Indexed transaction, receipt, account-history, and block-history queries for FastNear builders.
+description: Indexed transaction, receipt, account-history, and block-history queries for FastNEAR builders.
 sidebar_position: 1
 displayed_sidebar: transactionsApiSidebar
 slug: /tx
@@ -34,13 +34,13 @@ https://tx.test.fastnear.com
 
 ## When not to use it
 
-- Use [FastNear API](/api) when you need balances, NFTs, staking, or public-key lookups.
+- Use [FastNEAR API](/api) when you need balances, NFTs, staking, or public-key lookups.
 - Use [RPC Reference](/rpc) when you need canonical node behavior or transaction submission.
 
 ## Auth and availability
 
-- Send your FastNear API key with every request.
-- If your integration standardizes on one FastNear API key across FastNear surfaces, reuse the same header or query-param shape here too.
+- Send your FastNEAR API key with every request.
+- If your integration standardizes on one FastNEAR API key across FastNEAR surfaces, reuse the same header or query-param shape here too.
 - Testnet uses `https://tx.test.fastnear.com`, and receipt lookup is available there as well.
 - The service is built for indexed history access rather than transaction submission.
 

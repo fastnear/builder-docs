@@ -225,7 +225,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions?apiKey=${FASTNEAR_API_KEY:
 
 - [Transactions API](/tx)
 - [RPC Reference](/rpc)
-- [FastNear API](/api)
+- [FastNEAR API](/api)
 - [NEAR Data API](/neardata)
 - [Berry Club: живая доска и один путь исторической реконструкции](/tx/examples/berry-club)
 - [Расширенный поиск записи SocialDB](/tx/socialdb-proofs)

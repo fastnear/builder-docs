@@ -369,7 +369,7 @@
     "message": "RPC"
   },
   "fastnear.docsRoutes.api": {
-    "message": "FastNear API"
+    "message": "FastNEAR API"
   },
   "fastnear.docsRoutes.tx": {
     "message": "Транзакции API"
@@ -495,7 +495,7 @@
     "message": "Ошибка"
   },
   "fastnear.operationUi.fastnearApiKey": {
-    "message": "API-ключ FastNear"
+    "message": "API-ключ FastNEAR"
   },
   "fastnear.operationUi.finality": {
     "message": "Финальность"
@@ -546,7 +546,7 @@
     "message": "Параметры пути"
   },
   "fastnear.operationUi.pasteFastnearApiKey": {
-    "message": "Вставьте API-ключ FastNear"
+    "message": "Вставьте API-ключ FastNEAR"
   },
   "fastnear.operationUi.queryParameter": {
     "message": "Параметр запроса"
@@ -687,10 +687,10 @@
     "message": "Настройка API-ключа"
   },
   "fastnear.apiKeyManager.description": {
-    "message": "Укажите здесь API-ключ FastNear. Он будет автоматически подставляться в интерактивные примеры документации на страницах RPC и API."
+    "message": "Укажите здесь API-ключ FastNEAR. Он будет автоматически подставляться в интерактивные примеры документации на страницах RPC и API."
   },
   "fastnear.apiKeyManager.placeholder": {
-    "message": "Введите API-ключ FastNear"
+    "message": "Введите API-ключ FastNEAR"
   },
   "fastnear.apiKeyManager.hide": {
     "message": "Скрыть"
@@ -717,7 +717,7 @@
     "message": "Пример использования:"
   },
   "fastnear.serviceLinks.fastnear.label": {
-    "message": "FastNear API"
+    "message": "FastNEAR API"
   },
   "fastnear.serviceLinks.fastnear.description": {
     "message": "Индексированные представления аккаунтов для балансов, NFT, стейкинга и поиска по публичному ключу."

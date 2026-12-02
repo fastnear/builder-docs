@@ -17,7 +17,7 @@ Companion references:
   - **Transliterated** — Cyrillicized foreign loanword (declinable Russian noun).
   - **Latin** — protocol names, acronyms, code identifiers (leave as-is).
   - **Hybrid** — compound joining a Latin abbreviation with a Russian noun via hyphen: `API-ключ`, `HTTP-запрос`.
-- Brand names — NEAR, FastNear, FastNEAR, FastData — always stay Latin.
+- Brand names — NEAR, FastNEAR, SVRN, FastData — always stay Latin. `FastNEAR` is the canonical spelling; the legacy `FastNear` stays allowlisted in `i18n/ru/glossary.yml` but must not be written in new copy (`yarn audit:brand` fails on it).
 
 ## API and protocol vocabulary
 
@@ -162,7 +162,8 @@ English status text is optional; numeric code and Russian description are requir
 Never Cyrillicize or transliterate:
 
 - **NEAR**, **NEAR Protocol**
-- **FastNear**, **FastNEAR**
+- **FastNEAR** (canonical; legacy **FastNear** is not used in new copy)
+- **SVRN**, **NASDAQ** — FastNEAR's parent company and its exchange. "A SVRN company" is «компания группы SVRN»; "FastNEAR is a SVRN company (NASDAQ: SVRN)" is «FastNEAR входит в группу SVRN (NASDAQ: SVRN)». Keep `NASDAQ` uppercase.
 - **FastData**, **NEAR Data API**
 - Product abbreviations: **FT**, **NFT**, **RPC**, **KV**
 

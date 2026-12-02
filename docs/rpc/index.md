@@ -2,7 +2,7 @@
 sidebar_label: RPC
 slug: /rpc
 title: RPC Reference
-description: Direct JSON-RPC access to FastNear NEAR nodes for state queries, blocks, contract calls, and transaction submission.
+description: Direct JSON-RPC access to FastNEAR NEAR nodes for state queries, blocks, contract calls, and transaction submission.
 displayed_sidebar: rpcSidebar
 page_actions:
   - markdown
@@ -10,7 +10,7 @@ page_actions:
 
 # RPC Reference
 
-FastNear RPC gives you direct JSON-RPC access to NEAR nodes for state queries,
+FastNEAR RPC gives you direct JSON-RPC access to NEAR nodes for state queries,
 block and chunk inspection, transaction submission, validator data, and protocol introspection.
 
 ## Base URLs
@@ -63,11 +63,11 @@ Use [RPC Examples](/rpc/examples) for worked examples like exact state checks, b
 - You need indexed transaction history by account instead of polling and stitching together node responses.
 - You are optimizing for product simplicity over raw protocol control.
 
-In those cases, move to the indexed REST families such as [FastNear API](/api), [Transactions API](/tx), or [NEAR Data API](/neardata).
+In those cases, move to the indexed REST families such as [FastNEAR API](/api), [Transactions API](/tx), or [NEAR Data API](/neardata).
 
 ## Auth and limits
 
-- Send your FastNear API key on both the regular and archival RPC hosts as either an `Authorization: Bearer` header or an `?apiKey=` URL parameter; see [Auth & Access](/auth).
+- Send your FastNEAR API key on both the regular and archival RPC hosts as either an `Authorization: Bearer` header or an `?apiKey=` URL parameter; see [Auth & Access](/auth).
 
 ## Shareable live examples
 
@@ -85,7 +85,7 @@ Check whether you relied on the docs UI to append an API key for you. Production
 
 Switch from the regular RPC endpoint to the archival RPC endpoint.
 
-The same FastNear key and the same header or query-param transport work on both hosts.
+The same FastNEAR key and the same header or query-param transport work on both hosts.
 
 ### I need a simpler response than JSON-RPC gives me
 

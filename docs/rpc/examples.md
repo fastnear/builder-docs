@@ -281,7 +281,7 @@ For `mob.near`, the catalog shows 264 widgets; `Profile` last wrote at block `86
 
 - [RPC Reference](/rpc)
 - [Auth & Access](/auth)
-- [FastNear API](/api)
+- [FastNEAR API](/api)
 - [Transactions API](/tx)
 - [Choosing the Right Surface](/agents/choosing-surfaces)
 - [Agent Playbooks](/agents/playbooks)

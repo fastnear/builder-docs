@@ -424,8 +424,8 @@ const config = {
         '@id': 'https://docs.fastnear.com/#website',
         '@type': 'WebSite',
         description:
-          'API and RPC documentation for FastNear, high-performance infrastructure for the NEAR Protocol.',
-        name: 'FastNear Docs',
+          'API and RPC documentation for FastNEAR, high-performance infrastructure for the NEAR Protocol.',
+        name: 'FastNEAR Docs',
         url: 'https://docs.fastnear.com',
         publisher: {
           '@id': 'https://docs.fastnear.com/#organization',
@@ -439,12 +439,20 @@ const config = {
         '@context': 'https://schema.org',
         '@id': 'https://docs.fastnear.com/#organization',
         '@type': 'Organization',
-        name: 'FastNear',
+        name: 'FastNEAR',
         url: 'https://fastnear.com',
         logo: 'https://docs.fastnear.com/img/fastnear_logo_black.png',
         description:
           'High-performance RPC and API infrastructure for the NEAR Protocol blockchain.',
         sameAs: ['https://github.com/fastnear', 'https://x.com/fast_near'],
+        // Keep in step with ORGANIZATION_PARENT in src/utils/structuredData.js
+        // and scripts/generate-ai-surfaces.js.
+        parentOrganization: {
+          '@type': 'Corporation',
+          name: 'SVRN',
+          url: 'https://svrn.net',
+          tickerSymbol: 'NASDAQ SVRN',
+        },
       }),
     },
   ],
@@ -597,6 +605,8 @@ const config = {
     hideEarlyApiFamilies,
     requestedSearchProvider,
     resolvedSearchProvider,
+    // Build year for the footer copyright's `{year}` placeholder (src/theme/Footer/Copyright).
+    copyrightYear: new Date().getFullYear(),
   },
 
   themeConfig:
@@ -610,7 +620,7 @@ const config = {
       navbar: {
         title: '',
         logo: {
-          alt: 'FastNear Builder Docs',
+          alt: 'FastNEAR Builder Docs',
           src: 'img/fastnear_logo_black.png',
           srcDark: 'img/fastnear_logo_white.png',
           href: '/',
@@ -706,8 +716,12 @@ const config = {
         style: 'dark',
         links: [
           {
-            title: 'FastNear',
+            title: 'FastNEAR',
             items: [
+              {
+                label: 'a SVRN company',
+                href: 'https://svrn.net',
+              },
               {
                 label: 'Company',
                 href: 'https://fastnear.com',
@@ -735,13 +749,16 @@ const config = {
             title: 'More',
             items: [
               {
-                label: 'FastNear agent-first JavaScript lib',
+                label: 'FastNEAR agent-first JavaScript lib',
                 href: 'https://js.fastnear.com',
               },
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} FastNear`,
+        // `{year}` is filled by src/theme/Footer/Copyright with customFields.copyrightYear,
+        // so translated copyrights (i18n/<locale>/docusaurus-theme-classic/footer.json)
+        // stay current too.
+        copyright: '© {year} FastNEAR, a SVRN company. All rights reserved.',
       },
       prism: {
         theme: prismThemes.github,

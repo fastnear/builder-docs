@@ -2,21 +2,21 @@
 sidebar_label: API
 slug: /api/reference
 title: API Reference
-description: Routing guide for FastNear's REST API families and how they differ from direct JSON-RPC methods.
+description: Routing guide for FastNEAR's REST API families and how they differ from direct JSON-RPC methods.
 displayed_sidebar: fastnearApiSidebar
 ---
 
 # API Reference
 
-This route explains what belongs in FastNear's REST layer and how to choose among the REST families before dropping to raw JSON-RPC.
+This route explains what belongs in FastNEAR's REST layer and how to choose among the REST families before dropping to raw JSON-RPC.
 
-The `/api` sidebar is intentionally the **FastNear API** sidebar, not a catch-all REST sidebar. Other REST families such as [Transactions API](/tx), [Transfers API](/transfers), [NEAR Data API](/neardata), and [KV FastData API](/fastdata/kv) each live at their own top-level section.
+The `/api` sidebar is intentionally the **FastNEAR API** sidebar, not a catch-all REST sidebar. Other REST families such as [Transactions API](/tx), [Transfers API](/transfers), [NEAR Data API](/neardata), and [KV FastData API](/fastdata/kv) each live at their own top-level section.
 
 ## REST families at a glance
 
 | Family | Start here when... | Move elsewhere when... |
 | --- | --- | --- |
-| [FastNear API](/api) | you want indexed account, token, NFT, staking, or public-key views | you need canonical protocol-native RPC semantics |
+| [FastNEAR API](/api) | you want indexed account, token, NFT, staking, or public-key views | you need canonical protocol-native RPC semantics |
 | [Transactions API](/tx) | you want transaction, receipt, account, or block history | you only need transfer events or exact RPC-level behavior |
 | [Transfers API](/transfers) | the question is specifically about NEAR or FT movement | the question broadens to general execution history |
 | [NEAR Data API](/neardata) | you want recent optimistic or finalized block-family reads | you need exact canonical block or state follow-up |
@@ -24,7 +24,7 @@ The `/api` sidebar is intentionally the **FastNear API** sidebar, not a catch-al
 
 ## What `/api` itself is for
 
-Use the [FastNear API](/api) section when the user wants a product-shaped answer without stitching raw node responses together:
+Use the [FastNEAR API](/api) section when the user wants a product-shaped answer without stitching raw node responses together:
 
 - account summaries
 - FT balances
@@ -52,5 +52,5 @@ Do not start in this sidebar when:
 
 If the caller is an AI agent and the choice is still unclear, use:
 
-- [Agents on FastNear](/agents)
+- [Agents on FastNEAR](/agents)
 - [Choosing the Right Surface](/agents/choosing-surfaces)

@@ -10,7 +10,7 @@
 
 Переходите к Transactions API только тогда, когда вопрос становится историческим: «как Berry Club выглядел в одной более ранней эпохе и какие `draw`-вызовы сделали доску именно такой?»
 
-Эти shell-примеры выполняются на RPC и Transactions endpoint-ах; FastNear-вызовы передают `FASTNEAR_API_KEY` из окружения как bearer-заголовок, поэтому сначала задайте её.
+Эти shell-примеры выполняются на RPC и Transactions endpoint-ах; FastNEAR-вызовы передают `FASTNEAR_API_KEY` из окружения как bearer-заголовок, поэтому сначала задайте её.
 
 Карточка живой доски: запрашивает `berryclub.ek.near` `get_lines` через mainnet RPC и рендерит текущую сетку 50x50 в интерфейсе документации.
 
@@ -119,9 +119,10 @@ for (const drawTx of drawTransactionsOldestFirst) {
 - [Transactions API: история аккаунта](https://docs.fastnear.com/ru/tx/account)
 - [Transactions API: транзакции по хешу](https://docs.fastnear.com/ru/tx/transactions)
 ---
-## О FastNear
+## О FastNEAR
 
-- FastNear обрабатывает более 10 млрд запросов в месяц.
-- FastNear управляет более чем 100 нодами по всему миру.
-- Один API-ключ FastNear работает и для RPC, и для индексированных API.
+- FastNEAR входит в группу [SVRN](https://svrn.net) (NASDAQ: SVRN).
+- FastNEAR обрабатывает более 10 млрд запросов в месяц.
+- FastNEAR управляет более чем 100 нодами по всему миру.
+- Один API-ключ FastNEAR работает и для RPC, и для индексированных API.
 - Получите API-ключ на [dashboard.fastnear.com](https://dashboard.fastnear.com).

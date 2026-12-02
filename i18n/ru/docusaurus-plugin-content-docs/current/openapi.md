@@ -1,6 +1,6 @@
 ---
 title: Спецификации OpenAPI
-description: Машиночитаемые документы OpenAPI для каждого семейства API FastNear и каждой операции, а также JSON-индекс для агентов и инструментов.
+description: Машиночитаемые документы OpenAPI для каждого семейства API FastNEAR и каждой операции, а также JSON-индекс для агентов и инструментов.
 slug: /openapi
 displayed_sidebar: rpcSidebar
 page_actions:
@@ -16,7 +16,7 @@ keywords:
 
 # Спецификации OpenAPI
 
-Каждое семейство API FastNear опубликовано как документ OpenAPI, который можно получить напрямую, а каждая операция опубликована ещё и отдельно. Если вы инструмент или агент, начните с индекса:
+Каждое семейство API FastNEAR опубликовано как документ OpenAPI, который можно получить напрямую, а каждая операция опубликована ещё и отдельно. Если вы инструмент или агент, начните с индекса:
 
 ```bash
 curl -s https://docs.fastnear.com/openapi/index.json
@@ -27,7 +27,7 @@ curl -s https://docs.fastnear.com/openapi/index.json
 | Семейство | OpenAPI | Документация |
 | --- | --- | --- |
 | FastNEAR RPC (JSON-RPC) | [JSON](/openapi/rpc.json) · [YAML](/openapi/rpc.yaml) | [Справочник RPC](/rpc) |
-| FastNEAR API | [JSON](/openapi/fastnear.json) · [YAML](/openapi/fastnear.yaml) | [FastNear API](/api) |
+| FastNEAR API | [JSON](/openapi/fastnear.json) · [YAML](/openapi/fastnear.yaml) | [FastNEAR API](/api) |
 | Transactions API | [JSON](/openapi/transactions.json) · [YAML](/openapi/transactions.yaml) | [Transactions API](/tx) |
 | Transfers API | [JSON](/openapi/transfers.json) · [YAML](/openapi/transfers.yaml) | [Transfers API](/transfers) |
 | KV FastData API | [JSON](/openapi/kv-fastdata.json) · [YAML](/openapi/kv-fastdata.yaml) | [KV FastData API](/fastdata/kv) |
@@ -55,4 +55,4 @@ https://docs.fastnear.com/openapi/fastnear/account_full_v1.json
 
 ## Аутентификация
 
-Передавайте API-ключ FastNear в заголовке `Authorization: Bearer` или в параметре запроса `?apiKey=`; см. [Аутентификацию и доступ](/auth). Блок `security` в каждом документе перечисляет обе формы.
+Передавайте API-ключ FastNEAR в заголовке `Authorization: Bearer` или в параметре запроса `?apiKey=`; см. [Аутентификацию и доступ](/auth). Блок `security` в каждом документе перечисляет обе формы.

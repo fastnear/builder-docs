@@ -53,7 +53,7 @@ Every English term fits one of three tiers. Pick the tier first; the choice is r
 1. **Hyphenation.** Latin abbreviation + Russian noun always joined by a hyphen. `API-ключ` ✓. `API ключ` ✗.
 2. **Sentence case in headings.** «Аутентификация и лимиты» ✓. «Аутентификация И Лимиты» ✗.
 3. **Imperative or impersonal voice.** «Используйте X» ✓. «Когда нужны Y» ✓. «Вы можете» ✗. Never capitalize «Вы».
-4. **Latin preservation.** Protocol names and brand names never Cyrillicized. `JSON` ✓. `ЖСОН` ✗. `FastNear` ✓. `фастниар` ✗.
+4. **Latin preservation.** Protocol names and brand names never Cyrillicized. `JSON` ✓. `ЖСОН` ✗. `FastNEAR` ✓. `фастниар` ✗.
 5. **First mention.** Include the English original the first time a transliterated term appears: «эндпоинт (endpoint)».
 
 ## Forbidden (audit-enforced)

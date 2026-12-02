@@ -11,7 +11,7 @@ function dispatchPortalAuthChange() {
 }
 
 /**
- * ApiKeyManager component for managing FastNear API keys
+ * ApiKeyManager component for managing FastNEAR API keys
  * 
  * This component allows users to set and manage their API key
  * which will be used across all RPC documentation pages
@@ -68,7 +68,7 @@ export default function ApiKeyManager() {
         {translate({
           id: 'fastnear.apiKeyManager.description',
           message:
-            'Set your FastNear API key here. It will be automatically included in the interactive docs examples across the RPC and API pages.',
+            'Set your FastNEAR API key here. It will be automatically included in the interactive docs examples across the RPC and API pages.',
         })}
       </p>
       
@@ -79,7 +79,7 @@ export default function ApiKeyManager() {
           onChange={(e) => setApiKey(e.target.value)}
           placeholder={translate({
             id: 'fastnear.apiKeyManager.placeholder',
-            message: 'Enter your FastNear API key',
+            message: 'Enter your FastNEAR API key',
           })}
           className={styles.input}
         />

@@ -1,6 +1,6 @@
 ---
 title: Pricing & Limits
-description: FastNear credits, the 500,000-credit trial, and each plan's monthly credits, request-rate limit, and API key count for the RPC and REST APIs.
+description: FastNEAR credits, the 500,000-credit trial, and each plan's monthly credits, request-rate limit, and API key count for the RPC and REST APIs.
 slug: /pricing
 displayed_sidebar: rpcSidebar
 page_actions:
@@ -19,9 +19,9 @@ keywords:
 
 # Pricing & Limits
 
-FastNear bills in **credits**. Every request to the FastNear RPC and REST APIs costs **one credit**, and archival RPC requests cost the same as regular ones. One API key works across all of them.
+FastNEAR bills in **credits**. Every request to the FastNEAR RPC and REST APIs costs **one credit**, and archival RPC requests cost the same as regular ones. One API key works across all of them.
 
-Sign in to [FastNear Dashboard](https://dashboard.fastnear.com) to create your API key. Your project gets **500,000 trial credits** on first sign-in.
+Sign in to [FastNEAR Dashboard](https://dashboard.fastnear.com) to create your API key. Your project gets **500,000 trial credits** on first sign-in.
 
 ## Plans
 
@@ -35,8 +35,8 @@ Sign in to [FastNear Dashboard](https://dashboard.fastnear.com) to create your A
 
 - Trial credits do not expire.
 - Monthly plan credits refresh each billing period and are used before reserve credits.
-- Current prices are shown in [FastNear Dashboard](https://dashboard.fastnear.com) after you sign in.
-- For higher volumes or custom terms, contact [FastNear](https://fastnear.com).
+- Current prices are shown in [FastNEAR Dashboard](https://dashboard.fastnear.com) after you sign in.
+- For higher volumes or custom terms, contact [FastNEAR](https://fastnear.com).
 
 ## Reserve credits
 
