@@ -160,3 +160,21 @@ test('auth and agent guides live under clean docs prefixes', async ({ page }) =>
   await expect(page).toHaveURL(/\/agents\/choosing-surfaces\/?$/);
   await expect(page.getByRole('heading', { name: 'Choosing the Right Surface' })).toBeVisible();
 });
+
+test('footer carries the SVRN attribution and a filled copyright year in every locale', async ({ page }) => {
+  const year = String(new Date().getFullYear());
+  const cases = [
+    { path: '/', copyright: `© ${year} FastNEAR, a SVRN company. All rights reserved.`, svrnLabel: 'a SVRN company' },
+    { path: '/ru/', copyright: `© ${year} FastNEAR — компания группы SVRN. Все права защищены.`, svrnLabel: 'компания группы SVRN' },
+  ];
+
+  for (const { path, copyright, svrnLabel } of cases) {
+    await page.goto(path);
+
+    const footer = page.locator('footer');
+    // The RU copyright comes from a static translation file; src/theme/Footer/Copyright fills `{year}`.
+    await expect(footer.locator('.footer__copyright')).toHaveText(copyright);
+    await expect(footer.getByRole('link', { name: svrnLabel })).toHaveAttribute('href', 'https://svrn.net');
+    await expect(footer.locator('.footer__title').first()).toHaveText('FastNEAR');
+  }
+});

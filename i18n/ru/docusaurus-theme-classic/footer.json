@@ -11,6 +11,10 @@
     "message": "Ещё",
     "description": "The title of the footer links column with title=More in the footer"
   },
+  "link.item.label.a SVRN company": {
+    "message": "компания группы SVRN",
+    "description": "The label of footer link with label=a SVRN company linking to https://svrn.net"
+  },
   "link.item.label.Company": {
     "message": "Компания",
     "description": "The label of footer link with label=Company linking to https://fastnear.com"
@@ -32,7 +36,7 @@
     "description": "The label of footer link with label=FastNEAR agent-first JavaScript lib linking to https://js.fastnear.com"
   },
   "copyright": {
-    "message": "Авторские права © 2026 FastNEAR",
+    "message": "© {year} FastNEAR — компания группы SVRN. Все права защищены.",
     "description": "The footer copyright"
   }
 }

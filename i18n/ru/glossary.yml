@@ -33,6 +33,8 @@ preserve:
   - Docusaurus
   - FastNear
   - FastNEAR
+  - SVRN
+  - NASDAQ
   - NEAR
   - mainnet
   - testnet
@@ -89,8 +91,8 @@ preserve:
   - fastnear
 translate:
   exact:
-    - from: "Choose Your FastNear Surface"
-      to: "Выберите подходящую поверхность FastNear"
+    - from: "Choose Your FastNEAR Surface"
+      to: "Выберите подходящую поверхность FastNEAR"
     - from: "Auth & Access"
       to: "Аутентификация и доступ"
     - from: "Browser Demo Auth"

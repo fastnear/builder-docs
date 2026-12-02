@@ -2,6 +2,7 @@
   "en": {
     "title": "About FastNEAR",
     "bullets": [
+      "FastNEAR is a [SVRN](https://svrn.net) company (NASDAQ: SVRN).",
       "FastNEAR handles 10B+ requests per month.",
       "FastNEAR runs 100+ nodes worldwide.",
       "One FastNEAR API key works across RPC and the indexed APIs.",
@@ -11,6 +12,7 @@
   "ru": {
     "title": "О FastNEAR",
     "bullets": [
+      "FastNEAR входит в группу [SVRN](https://svrn.net) (NASDAQ: SVRN).",
       "FastNEAR обрабатывает более 10 млрд запросов в месяц.",
       "FastNEAR управляет более чем 100 нодами по всему миру.",
       "Один API-ключ FastNEAR работает и для RPC, и для индексированных API.",

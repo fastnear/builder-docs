@@ -445,6 +445,14 @@ const config = {
         description:
           'High-performance RPC and API infrastructure for the NEAR Protocol blockchain.',
         sameAs: ['https://github.com/fastnear', 'https://x.com/fast_near'],
+        // Keep in step with ORGANIZATION_PARENT in src/utils/structuredData.js
+        // and scripts/generate-ai-surfaces.js.
+        parentOrganization: {
+          '@type': 'Corporation',
+          name: 'SVRN',
+          url: 'https://svrn.net',
+          tickerSymbol: 'NASDAQ SVRN',
+        },
       }),
     },
   ],
@@ -597,6 +605,8 @@ const config = {
     hideEarlyApiFamilies,
     requestedSearchProvider,
     resolvedSearchProvider,
+    // Build year for the footer copyright's `{year}` placeholder (src/theme/Footer/Copyright).
+    copyrightYear: new Date().getFullYear(),
   },
 
   themeConfig:
@@ -709,6 +719,10 @@ const config = {
             title: 'FastNEAR',
             items: [
               {
+                label: 'a SVRN company',
+                href: 'https://svrn.net',
+              },
+              {
                 label: 'Company',
                 href: 'https://fastnear.com',
               },
@@ -741,7 +755,10 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} FastNEAR`,
+        // `{year}` is filled by src/theme/Footer/Copyright with customFields.copyrightYear,
+        // so translated copyrights (i18n/<locale>/docusaurus-theme-classic/footer.json)
+        // stay current too.
+        copyright: '© {year} FastNEAR, a SVRN company. All rights reserved.',
       },
       prism: {
         theme: prismThemes.github,

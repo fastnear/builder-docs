@@ -255,6 +255,7 @@ If those steps are followed, later locales should mostly be editorial work layer
 ---
 ## About FastNEAR
 
+- FastNEAR is a [SVRN](https://svrn.net) company (NASDAQ: SVRN).
 - FastNEAR handles 10B+ requests per month.
 - FastNEAR runs 100+ nodes worldwide.
 - One FastNEAR API key works across RPC and the indexed APIs.

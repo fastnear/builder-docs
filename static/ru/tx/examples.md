@@ -226,6 +226,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions?apiKey=${FASTNEAR_API_KEY:
 ---
 ## О FastNEAR
 
+- FastNEAR входит в группу [SVRN](https://svrn.net) (NASDAQ: SVRN).
 - FastNEAR обрабатывает более 10 млрд запросов в месяц.
 - FastNEAR управляет более чем 100 нодами по всему миру.
 - Один API-ключ FastNEAR работает и для RPC, и для индексированных API.

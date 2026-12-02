@@ -182,6 +182,19 @@ The site now treats `mike-docs` as a generation pipeline, not an embedded runtim
 
 See [`/Users/mikepurvis/near/mike-docs/README.md`](/Users/mikepurvis/near/mike-docs/README.md) and [`/Users/mikepurvis/near/mike-docs/INTEGRATION_GUIDE.md`](/Users/mikepurvis/near/mike-docs/INTEGRATION_GUIDE.md) for the current portal-side configuration guide.
 
+## Brand wording (editorial rule, December 2026)
+
+After the acquisition the brand is spelled **FastNEAR**, matching fastnear.com (`fastnear/website` PR #14). Write it that way in MDX prose in every locale, page titles and sidebar labels, UI and export labels, SEO keywords, JSON-LD, AI surfaces, and the mike-docs structured graph and OpenAPI index text. Identifiers keep their own casing: `Fastnear*` component and file names, `FASTNEAR_*` env vars and markers, and lowercase `fastnear` domains, URLs, CSS classes, storage keys and translate ids. When renaming, use a case-sensitive replace only.
+
+FastNEAR is a SVRN company (NASDAQ: SVRN). The attribution follows the website:
+
+- Footer: the `FastNEAR` column's first item is "a SVRN company", linking `https://svrn.net`. Copyright: `© {year} FastNEAR, a SVRN company. All rights reserved.` Keep the literal `{year}` placeholder in the config and in every locale's `footer.json`. The wrapper in `src/theme/Footer/Copyright` fills it with the build year (`customFields.copyrightYear`), because translated footer strings are static and can't compute a year. Never hardcode a year.
+- JSON-LD: the Organization carries a `parentOrganization` Corporation (`SVRN`, `https://svrn.net`, `tickerSymbol: "NASDAQ SVRN"`). It is defined in three places that must stay in step: the head tags in `docusaurus.config.js`, `ORGANIZATION_PARENT` in `src/utils/structuredData.js`, and `ORGANIZATION_PARENT` in `scripts/generate-ai-surfaces.js`.
+- AI "About FastNEAR" footer (`src/data/fastnearAiMarkdownFooter.json`): the first bullet is "FastNEAR is a SVRN company (NASDAQ: SVRN)."
+- Russian: «компания группы SVRN»; the About bullet is «FastNEAR входит в группу SVRN (NASDAQ: SVRN).» Keep `SVRN` and `NASDAQ` Latin and uppercase. Don't write a bare «компания SVRN», which reads as "the company named SVRN".
+
+`yarn audit:brand` (`scripts/audit-brand-spelling.js`, the first step of `ci:locale-quality`) fails on the legacy mixed-case spelling in docs, i18n, src, scripts, tests and the committed generated surfaces. A hit in a generated file is fixed at its source, then regenerated. The only exemption is the `preserve:` allowlist in `i18n/ru/glossary.yml`.
+
 ## Authentication & API Keys
 
 ### API key wording (editorial rule, September 2026)

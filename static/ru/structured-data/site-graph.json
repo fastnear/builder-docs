@@ -4149,6 +4149,12 @@
     "description": "High-performance RPC and API infrastructure for the NEAR Protocol blockchain.",
     "logo": "https://docs.fastnear.com/img/fastnear_logo_black.png",
     "name": "FastNEAR",
+    "parentOrganization": {
+      "@type": "Corporation",
+      "name": "SVRN",
+      "url": "https://svrn.net",
+      "tickerSymbol": "NASDAQ SVRN"
+    },
     "sameAs": [
       "https://github.com/fastnear",
       "https://x.com/fast_near"

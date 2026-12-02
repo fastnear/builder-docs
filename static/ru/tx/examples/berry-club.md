@@ -121,6 +121,7 @@ for (const drawTx of drawTransactionsOldestFirst) {
 ---
 ## О FastNEAR
 
+- FastNEAR входит в группу [SVRN](https://svrn.net) (NASDAQ: SVRN).
 - FastNEAR обрабатывает более 10 млрд запросов в месяц.
 - FastNEAR управляет более чем 100 нодами по всему миру.
 - Один API-ключ FastNEAR работает и для RPC, и для индексированных API.

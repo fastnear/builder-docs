@@ -34,6 +34,14 @@ const ORGANIZATION_DESCRIPTION =
   'High-performance RPC and API infrastructure for the NEAR Protocol blockchain.';
 const ORGANIZATION_LOGO_PATH = '/img/fastnear_logo_black.png';
 const ORGANIZATION_SAME_AS = ['https://github.com/fastnear', 'https://x.com/fast_near'];
+// FastNEAR is a SVRN company (NASDAQ: SVRN). Keep in step with the head JSON-LD in
+// docusaurus.config.js and ORGANIZATION_PARENT in scripts/generate-ai-surfaces.js.
+const ORGANIZATION_PARENT = {
+  '@type': 'Corporation',
+  name: 'SVRN',
+  url: 'https://svrn.net',
+  tickerSymbol: 'NASDAQ SVRN',
+};
 
 function normalizeRoute(route) {
   return stripLocalePrefix(route) || '/';
@@ -180,6 +188,7 @@ function buildOrganizationEntity(siteConfig) {
       localized: false,
     }),
     name: 'FastNEAR',
+    parentOrganization: ORGANIZATION_PARENT,
     sameAs: ORGANIZATION_SAME_AS,
     url: 'https://fastnear.com',
   };
