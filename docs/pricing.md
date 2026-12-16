@@ -19,7 +19,7 @@ keywords:
 
 # Pricing & Limits
 
-FastNEAR bills in **credits**. Every request to the FastNEAR RPC and REST APIs costs **one credit**, and archival RPC requests cost the same as regular ones. One API key works across all of them.
+FastNEAR bills in **credits**. Requests to the FastNEAR RPC and REST APIs use credits. One API key works across all of them.
 
 Sign in to [FastNEAR Dashboard](https://dashboard.fastnear.com) to create your API key. Your project gets **500,000 trial credits** on first sign-in.
 
