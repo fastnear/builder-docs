@@ -2180,7 +2180,7 @@ https://docs.fastnear.com/openapi/fastnear/account_full_v1.json
 
 # Тарифы и лимиты
 
-FastNEAR выставляет счета в **кредитах**. Каждый запрос к RPC и REST API FastNEAR стоит **один кредит**, а запросы к архивному RPC стоят столько же, сколько обычные. Один API-ключ работает со всеми ними.
+FastNEAR выставляет счета в **кредитах**. Запросы к RPC и REST API FastNEAR расходуют кредиты. Один API-ключ работает со всеми ними.
 
 Войдите в [FastNEAR Dashboard](https://dashboard.fastnear.com), чтобы создать API-ключ. При первом входе проект получает **500 000 пробных кредитов**.
 
