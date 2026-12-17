@@ -162,7 +162,7 @@
           "predecessor_id",
           "receiver_id",
           "receipt_id",
-          "квитанция"
+          "receipt"
         ],
         "properties": [
           {
@@ -184,7 +184,7 @@
             }
           },
           {
-            "name": "квитанция",
+            "name": "receipt",
             "required": true,
             "schema": {
               "type": "object",
@@ -217,7 +217,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

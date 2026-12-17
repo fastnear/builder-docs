@@ -105,7 +105,7 @@
         "required": [
           "request_type",
           "account_id",
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
@@ -127,7 +127,7 @@
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -248,7 +248,7 @@
             }
           },
           {
-            "name": "состояние",
+            "name": "state",
             "required": false,
             "schema": {
               "type": "string",
@@ -288,7 +288,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

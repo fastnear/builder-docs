@@ -208,7 +208,7 @@
             }
           },
           {
-            "name": "квитанции",
+            "name": "receipts",
             "required": false,
             "schema": {
               "type": "array",
@@ -230,7 +230,7 @@
             }
           },
           {
-            "name": "статус",
+            "name": "status",
             "required": false,
             "schema": {
               "type": "object",
@@ -238,7 +238,7 @@
             }
           },
           {
-            "name": "транзакция",
+            "name": "transaction",
             "required": false,
             "schema": {
               "type": "object",
@@ -263,7 +263,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

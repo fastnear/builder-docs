@@ -56,13 +56,13 @@
   "type": "object",
   "description": "Full block document as served by neardata, including the block envelope and per-shard payloads.",
   "required": [
-    "блок",
+    "block",
     "shards"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "блок",
+      "name": "block",
       "required": true,
       "schema": {
         "type": "object",
@@ -291,8 +291,8 @@
                 "required": [
                   "author",
                   "header",
-                  "квитанции",
-                  "транзакции"
+                  "receipts",
+                  "transactions"
                 ],
                 "additionalProperties": false,
                 "properties": [
@@ -390,7 +390,7 @@
                     }
                   },
                   {
-                    "name": "квитанции",
+                    "name": "receipts",
                     "required": true,
                     "schema": {
                       "type": "array",
@@ -400,7 +400,7 @@
                         "required": [
                           "predecessor_id",
                           "priority",
-                          "квитанция",
+                          "receipt",
                           "receipt_id",
                           "receiver_id"
                         ],
@@ -422,7 +422,7 @@
                             }
                           },
                           {
-                            "name": "квитанция",
+                            "name": "receipt",
                             "required": true,
                             "schema": {
                               "oneOf": [
@@ -609,7 +609,7 @@
                     }
                   },
                   {
-                    "name": "транзакции",
+                    "name": "transactions",
                     "required": true,
                     "schema": {
                       "type": "array",
@@ -618,7 +618,7 @@
                         "description": "Transaction entry returned inside a neardata chunk.",
                         "required": [
                           "outcome",
-                          "транзакция"
+                          "transaction"
                         ],
                         "additionalProperties": false,
                         "properties": [
@@ -630,7 +630,7 @@
                               "description": "Execution result paired with an optional receipt object.",
                               "required": [
                                 "execution_outcome",
-                                "квитанция"
+                                "receipt"
                               ],
                               "additionalProperties": false,
                               "properties": [
@@ -643,7 +643,7 @@
                                       "block_hash",
                                       "id",
                                       "outcome",
-                                      "доказательство"
+                                      "proof"
                                     ],
                                     "additionalProperties": false,
                                     "properties": [
@@ -672,7 +672,7 @@
                                             "logs",
                                             "metadata",
                                             "receipt_ids",
-                                            "статус",
+                                            "status",
                                             "tokens_burnt"
                                           ],
                                           "additionalProperties": false,
@@ -721,7 +721,7 @@
                                               }
                                             },
                                             {
-                                              "name": "статус",
+                                              "name": "status",
                                               "required": true,
                                               "schema": {
                                                 "oneOf": [
@@ -793,7 +793,7 @@
                                         }
                                       },
                                       {
-                                        "name": "доказательство",
+                                        "name": "proof",
                                         "required": true,
                                         "schema": {
                                           "type": "array",
@@ -809,7 +809,7 @@
                                   }
                                 },
                                 {
-                                  "name": "квитанция",
+                                  "name": "receipt",
                                   "required": true,
                                   "schema": {
                                     "type": "object",
@@ -821,7 +821,7 @@
                                         "required": [
                                           "predecessor_id",
                                           "priority",
-                                          "квитанция",
+                                          "receipt",
                                           "receipt_id",
                                           "receiver_id"
                                         ],
@@ -843,7 +843,7 @@
                                             }
                                           },
                                           {
-                                            "name": "квитанция",
+                                            "name": "receipt",
                                             "required": true,
                                             "schema": {
                                               "oneOf": [
@@ -1047,7 +1047,7 @@
                             }
                           },
                           {
-                            "name": "транзакция",
+                            "name": "transaction",
                             "required": true,
                             "schema": {
                               "type": "object",
@@ -1149,7 +1149,7 @@
                   "description": "Execution result paired with an optional receipt object.",
                   "required": [
                     "execution_outcome",
-                    "квитанция"
+                    "receipt"
                   ],
                   "additionalProperties": false,
                   "properties": [
@@ -1162,7 +1162,7 @@
                           "block_hash",
                           "id",
                           "outcome",
-                          "доказательство"
+                          "proof"
                         ],
                         "additionalProperties": false,
                         "properties": [
@@ -1191,7 +1191,7 @@
                                 "logs",
                                 "metadata",
                                 "receipt_ids",
-                                "статус",
+                                "status",
                                 "tokens_burnt"
                               ],
                               "additionalProperties": false,
@@ -1240,7 +1240,7 @@
                                   }
                                 },
                                 {
-                                  "name": "статус",
+                                  "name": "status",
                                   "required": true,
                                   "schema": {
                                     "oneOf": [
@@ -1312,7 +1312,7 @@
                             }
                           },
                           {
-                            "name": "доказательство",
+                            "name": "proof",
                             "required": true,
                             "schema": {
                               "type": "array",
@@ -1328,7 +1328,7 @@
                       }
                     },
                     {
-                      "name": "квитанция",
+                      "name": "receipt",
                       "required": true,
                       "schema": {
                         "type": "object",
@@ -1340,7 +1340,7 @@
                             "required": [
                               "predecessor_id",
                               "priority",
-                              "квитанция",
+                              "receipt",
                               "receipt_id",
                               "receiver_id"
                             ],
@@ -1362,7 +1362,7 @@
                                 }
                               },
                               {
-                                "name": "квитанция",
+                                "name": "receipt",
                                 "required": true,
                                 "schema": {
                                   "oneOf": [

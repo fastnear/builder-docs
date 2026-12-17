@@ -223,7 +223,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

@@ -155,7 +155,7 @@
           "block_producer_kickout_threshold",
           "chunk_producer_kickout_threshold",
           "gas_price_adjustment_rate",
-          "валидаторы",
+          "validators",
           "transaction_validity_period",
           "protocol_reward_rate",
           "max_inflation_rate",
@@ -515,7 +515,7 @@
             }
           },
           {
-            "name": "валидаторы",
+            "name": "validators",
             "required": true,
             "schema": {
               "type": "array",
@@ -570,7 +570,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

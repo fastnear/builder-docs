@@ -53,12 +53,12 @@
   "type": "object",
   "required": [
     "token_id",
-    "аккаунтов"
+    "accounts"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "аккаунтов",
+      "name": "accounts",
       "required": true,
       "schema": {
         "type": "array",

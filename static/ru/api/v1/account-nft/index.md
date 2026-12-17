@@ -53,7 +53,7 @@
   "type": "object",
   "required": [
     "account_id",
-    "токены"
+    "tokens"
   ],
   "additionalProperties": false,
   "properties": [
@@ -65,7 +65,7 @@
       }
     },
     {
-      "name": "токены",
+      "name": "tokens",
       "required": true,
       "schema": {
         "type": "array",

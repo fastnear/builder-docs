@@ -28,6 +28,7 @@
 {
   "asc": true,
   "include_metadata": false,
+  "key": "graph/follow/sleet.near",
   "limit": 50
 }
 ```
@@ -49,7 +50,7 @@
 ### Входные данные
 - `asc` (body, boolean): Сортировать результаты истории по возрастанию. По умолчанию сначала идут новые записи.
 - `include_metadata` (body, boolean): Добавить в каждую запись метаданные квитанции и подписанта.
-- `ключ` (body, обязательный, string): Точное имя ключа для сопоставления по всем аккаунтам и предшественникам.
+- `key` (body, обязательный, string): Точное имя ключа для поиска по всем аккаунтам и вызывающим аккаунтам.
 - `limit` (body, integer): Maximum number of entries to return in one page (1–200, default 50).
 - `page_token` (body, string): Непрозрачный токен страницы из предыдущего ответа с тем же эндпоинтом и набором фильтров.
 ### Схема запроса
@@ -57,7 +58,7 @@
 {
   "type": "object",
   "required": [
-    "ключ"
+    "key"
   ],
   "additionalProperties": false,
   "properties": [
@@ -80,7 +81,7 @@
       }
     },
     {
-      "name": "ключ",
+      "name": "key",
       "required": true,
       "schema": {
         "type": "string",
@@ -133,7 +134,7 @@
             "current_account_id",
             "block_height",
             "block_timestamp",
-            "ключ",
+            "key",
             "value"
           ],
           "additionalProperties": false,
@@ -170,7 +171,7 @@
               }
             },
             {
-              "name": "ключ",
+              "name": "key",
               "required": true,
               "schema": {
                 "type": "string"

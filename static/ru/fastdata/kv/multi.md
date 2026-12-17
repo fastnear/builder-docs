@@ -26,7 +26,11 @@
 ### Тело запроса
 ```json
 {
-  "include_metadata": true
+  "include_metadata": true,
+  "keys": [
+    "social.near/james.near/graph/follow/sleet.near",
+    "social.near/james.near/graph/follow/missing"
+  ]
 }
 ```
 ## Справка по запросу
@@ -47,13 +51,13 @@
 ```
 ### Входные данные
 - `include_metadata` (body, boolean): Добавить в каждую запись метаданные квитанции и подписанта.
-- `ключи` (body, обязательный, array): Полноквалифицированные ключи в форме current_account_id/predecessor_id/key.
+- `keys` (body, обязательный, array): Полностью квалифицированные ключи в форме `current_account_id/predecessor_id/key`.
 ### Схема запроса
 ```json
 {
   "type": "object",
   "required": [
-    "ключи"
+    "keys"
   ],
   "additionalProperties": false,
   "properties": [
@@ -67,7 +71,7 @@
       }
     },
     {
-      "name": "ключи",
+      "name": "keys",
       "required": true,
       "schema": {
         "type": "array",
@@ -108,7 +112,7 @@
                 "current_account_id",
                 "block_height",
                 "block_timestamp",
-                "ключ",
+                "key",
                 "value"
               ],
               "additionalProperties": false,
@@ -145,7 +149,7 @@
                   }
                 },
                 {
-                  "name": "ключ",
+                  "name": "key",
                   "required": true,
                   "schema": {
                     "type": "string"

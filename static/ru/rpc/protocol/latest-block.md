@@ -30,7 +30,7 @@
 {
   "jsonrpc": "2.0",
   "id": "fastnear",
-  "method": "блок",
+  "method": "block",
   "params": {
     "finality": "final"
   }
@@ -43,7 +43,7 @@
   "body": {
     "jsonrpc": "2.0",
     "id": "fastnear",
-    "method": "блок",
+    "method": "block",
     "params": {
       "finality": "optimistic"
     }
@@ -88,7 +88,7 @@
       "schema": {
         "type": "string",
         "enum": [
-          "блок"
+          "block"
         ]
       }
     },
@@ -98,11 +98,11 @@
       "schema": {
         "type": "object",
         "required": [
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -171,7 +171,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

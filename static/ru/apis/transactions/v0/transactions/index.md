@@ -81,12 +81,12 @@
 {
   "type": "object",
   "required": [
-    "транзакции"
+    "transactions"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "транзакции",
+      "name": "transactions",
       "required": true,
       "schema": {
         "type": "array",

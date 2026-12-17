@@ -3722,7 +3722,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
           "request_type",
           "account_id",
           "public_key",
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
@@ -3752,7 +3752,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -3845,7 +3845,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -3989,7 +3989,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "required": [
           "request_type",
           "account_id",
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
@@ -4030,7 +4030,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -4092,11 +4092,11 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "description": "Список ключей доступа",
         "required": [
-          "ключи"
+          "keys"
         ],
         "properties": [
           {
-            "name": "ключи",
+            "name": "keys",
             "required": true,
             "schema": {
               "type": "array",
@@ -4125,7 +4125,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -4267,7 +4267,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "required": [
           "request_type",
           "account_id",
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
@@ -4289,7 +4289,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -4410,7 +4410,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "состояние",
+            "name": "state",
             "required": false,
             "schema": {
               "type": "string",
@@ -4450,7 +4450,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -4516,7 +4516,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
 {
   "jsonrpc": "2.0",
   "id": "fastnear",
-  "method": "блок",
+  "method": "block",
   "params": {
     "block_id": 9820210
   }
@@ -4529,7 +4529,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
   "body": {
     "jsonrpc": "2.0",
     "id": "fastnear",
-    "method": "блок",
+    "method": "block",
     "params": {
       "block_id": 9820210
     }
@@ -4576,7 +4576,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
       "schema": {
         "type": "string",
         "enum": [
-          "блок"
+          "block"
         ]
       }
     },
@@ -5045,7 +5045,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -5111,7 +5111,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
 {
   "jsonrpc": "2.0",
   "id": "fastnear",
-  "method": "блок",
+  "method": "block",
   "params": {
     "block_id": "EPnLgE7iEq9s7yTkos96M3cWymH5avBAPm3qx3NXqR8H"
   }
@@ -5124,7 +5124,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
   "body": {
     "jsonrpc": "2.0",
     "id": "fastnear",
-    "method": "блок",
+    "method": "block",
     "params": {
       "block_id": "EPnLgE7iEq9s7yTkos96M3cWymH5avBAPm3qx3NXqR8H"
     }
@@ -5171,7 +5171,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
       "schema": {
         "type": "string",
         "enum": [
-          "блок"
+          "block"
         ]
       }
     },
@@ -5640,7 +5640,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -5794,7 +5794,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": false,
             "schema": {
               "type": "string",
@@ -5888,7 +5888,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -6039,7 +6039,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
           "account_id",
           "method_name",
           "args_base64",
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
@@ -6094,12 +6094,12 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
                       "schema": {
                         "type": "object",
                         "required": [
-                          "код",
+                          "code",
                           "data"
                         ],
                         "properties": [
                           {
-                            "name": "код",
+                            "name": "code",
                             "required": true,
                             "schema": {
                               "type": "object",
@@ -6145,7 +6145,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -6242,7 +6242,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -6384,7 +6384,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "required": [
           "request_type",
           "account_id",
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
@@ -6406,7 +6406,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -6497,7 +6497,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -6639,7 +6639,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "required": [
           "request_type",
           "code_hash",
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
@@ -6661,7 +6661,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -6752,7 +6752,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -6894,7 +6894,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "required": [
           "request_type",
           "account_id",
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
@@ -6916,7 +6916,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -7007,7 +7007,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -7156,7 +7156,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
           "request_type",
           "account_id",
           "prefix_base64",
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
@@ -7213,7 +7213,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -7288,7 +7288,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "доказательство",
+            "name": "proof",
             "required": false,
             "schema": {
               "type": "array",
@@ -7318,7 +7318,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -7553,7 +7553,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -7772,8 +7772,8 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "required": [
           "author",
           "header",
-          "транзакции",
-          "квитанции"
+          "transactions",
+          "receipts"
         ],
         "properties": [
           {
@@ -7988,7 +7988,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "квитанции",
+            "name": "receipts",
             "required": true,
             "schema": {
               "type": "array",
@@ -7998,7 +7998,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "транзакции",
+            "name": "transactions",
             "required": true,
             "schema": {
               "type": "array",
@@ -8017,7 +8017,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -8215,8 +8215,8 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "required": [
           "author",
           "header",
-          "транзакции",
-          "квитанции"
+          "transactions",
+          "receipts"
         ],
         "properties": [
           {
@@ -8431,7 +8431,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "квитанции",
+            "name": "receipts",
             "required": true,
             "schema": {
               "type": "array",
@@ -8441,7 +8441,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "транзакции",
+            "name": "transactions",
             "required": true,
             "schema": {
               "type": "array",
@@ -8460,7 +8460,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -9547,7 +9547,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -9785,7 +9785,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -10055,7 +10055,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -10126,7 +10126,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
     "light_client_head": "9XN7MtDywZvfGx6TKy1MT2iCZkKuHikJXmNazxdZ4x6T",
     "sender_id": "escrow.ai.near",
     "transaction_hash": "34E7weKCDqXh3xPKdBgSWRqo44yTWjbka9deMK8JbAxx",
-    "type": "транзакция"
+    "type": "transaction"
   }
 }
 ```
@@ -10142,7 +10142,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
       "light_client_head": "9XN7MtDywZvfGx6TKy1MT2iCZkKuHikJXmNazxdZ4x6T",
       "sender_id": "escrow.ai.near",
       "transaction_hash": "34E7weKCDqXh3xPKdBgSWRqo44yTWjbka9deMK8JbAxx",
-      "type": "транзакция"
+      "type": "transaction"
     }
   },
   "headers": {},
@@ -10236,8 +10236,8 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
               "type": "string",
               "description": "Предмет доказательства — `transaction` подтверждает включение транзакции верхнего уровня, `receipt` подтверждает включение конкретной квитанции, сформированной в ходе исполнения.",
               "enum": [
-                "транзакция",
-                "квитанция"
+                "transaction",
+                "receipt"
               ]
             }
           },
@@ -10366,7 +10366,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             "schema": {
               "type": "object",
               "required": [
-                "доказательство",
+                "proof",
                 "block_hash",
                 "id",
                 "outcome"
@@ -10396,7 +10396,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
                   }
                 },
                 {
-                  "name": "доказательство",
+                  "name": "proof",
                   "required": true,
                   "schema": {
                     "type": "array",
@@ -10428,7 +10428,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -11027,7 +11027,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -11252,7 +11252,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -11460,7 +11460,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -11686,7 +11686,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -11878,7 +11878,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
           "block_producer_kickout_threshold",
           "chunk_producer_kickout_threshold",
           "gas_price_adjustment_rate",
-          "валидаторы",
+          "validators",
           "transaction_validity_period",
           "protocol_reward_rate",
           "max_inflation_rate",
@@ -12238,7 +12238,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "валидаторы",
+            "name": "validators",
             "required": true,
             "schema": {
               "type": "array",
@@ -12293,7 +12293,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -12481,7 +12481,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -12547,7 +12547,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
 {
   "jsonrpc": "2.0",
   "id": "fastnear",
-  "method": "блок",
+  "method": "block",
   "params": {
     "finality": "final"
   }
@@ -12560,7 +12560,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
   "body": {
     "jsonrpc": "2.0",
     "id": "fastnear",
-    "method": "блок",
+    "method": "block",
     "params": {
       "finality": "optimistic"
     }
@@ -12605,7 +12605,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
       "schema": {
         "type": "string",
         "enum": [
-          "блок"
+          "block"
         ]
       }
     },
@@ -12615,11 +12615,11 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
       "schema": {
         "type": "object",
         "required": [
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -12688,7 +12688,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -12756,7 +12756,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
   "id": "fastnear",
   "method": "light_client_proof",
   "params": {
-    "type": "транзакция",
+    "type": "transaction",
     "transaction_hash": "34E7weKCDqXh3xPKdBgSWRqo44yTWjbka9deMK8JbAxx",
     "sender_id": "escrow.ai.near",
     "light_client_head": "9XN7MtDywZvfGx6TKy1MT2iCZkKuHikJXmNazxdZ4x6T"
@@ -12772,7 +12772,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
     "id": "fastnear",
     "method": "light_client_proof",
     "params": {
-      "type": "транзакция",
+      "type": "transaction",
       "transaction_hash": "34E7weKCDqXh3xPKdBgSWRqo44yTWjbka9deMK8JbAxx",
       "sender_id": "escrow.ai.near",
       "light_client_head": "9XN7MtDywZvfGx6TKy1MT2iCZkKuHikJXmNazxdZ4x6T"
@@ -12869,8 +12869,8 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
               "type": "string",
               "description": "Предмет доказательства — `transaction` подтверждает включение транзакции верхнего уровня, `receipt` подтверждает включение конкретной квитанции, сформированной в ходе исполнения.",
               "enum": [
-                "транзакция",
-                "квитанция"
+                "transaction",
+                "receipt"
               ]
             }
           },
@@ -12999,7 +12999,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             "schema": {
               "type": "object",
               "required": [
-                "доказательство",
+                "proof",
                 "block_hash",
                 "id",
                 "outcome"
@@ -13029,7 +13029,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
                   }
                 },
                 {
-                  "name": "доказательство",
+                  "name": "proof",
                   "required": true,
                   "schema": {
                     "type": "array",
@@ -13061,7 +13061,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -13290,7 +13290,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -13596,7 +13596,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -13952,7 +13952,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -14018,7 +14018,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
 {
   "jsonrpc": "2.0",
   "id": "fastnear",
-  "method": "статус",
+  "method": "status",
   "params": []
 }
 ```
@@ -14029,7 +14029,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
   "body": {
     "jsonrpc": "2.0",
     "id": "fastnear",
-    "method": "статус",
+    "method": "status",
     "params": []
   },
   "headers": {},
@@ -14072,7 +14072,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
       "schema": {
         "type": "string",
         "enum": [
-          "статус"
+          "status"
         ]
       }
     },
@@ -14135,7 +14135,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
           "chain_id",
           "protocol_version",
           "latest_protocol_version",
-          "валидаторы",
+          "validators",
           "sync_info",
           "node_public_key",
           "uptime_sec",
@@ -14396,7 +14396,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "валидаторы",
+            "name": "validators",
             "required": true,
             "schema": {
               "type": "array",
@@ -14460,7 +14460,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -14694,7 +14694,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -14938,7 +14938,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "квитанции",
+            "name": "receipts",
             "required": false,
             "schema": {
               "type": "array",
@@ -14960,7 +14960,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "статус",
+            "name": "status",
             "required": false,
             "schema": {
               "type": "object",
@@ -14968,7 +14968,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "транзакция",
+            "name": "transaction",
             "required": false,
             "schema": {
               "type": "object",
@@ -14993,7 +14993,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -15192,7 +15192,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
           "predecessor_id",
           "receiver_id",
           "receipt_id",
-          "квитанция"
+          "receipt"
         ],
         "properties": [
           {
@@ -15214,7 +15214,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
             }
           },
           {
-            "name": "квитанция",
+            "name": "receipt",
             "required": true,
             "schema": {
               "type": "object",
@@ -15247,7 +15247,7 @@ curl -s "https://tx.main.fastnear.com/v0/transactions" \
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -15507,7 +15507,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -15760,7 +15760,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "квитанции",
+            "name": "receipts",
             "required": false,
             "schema": {
               "type": "array",
@@ -15782,7 +15782,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "статус",
+            "name": "status",
             "required": false,
             "schema": {
               "type": "object",
@@ -15790,7 +15790,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "транзакция",
+            "name": "transaction",
             "required": false,
             "schema": {
               "type": "object",
@@ -15815,7 +15815,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -16061,7 +16061,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "квитанции",
+            "name": "receipts",
             "required": false,
             "schema": {
               "type": "array",
@@ -16083,7 +16083,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "статус",
+            "name": "status",
             "required": false,
             "schema": {
               "type": "object",
@@ -16091,7 +16091,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "транзакция",
+            "name": "transaction",
             "required": false,
             "schema": {
               "type": "object",
@@ -16116,7 +16116,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -16367,7 +16367,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "квитанции",
+            "name": "receipts",
             "required": false,
             "schema": {
               "type": "array",
@@ -16389,7 +16389,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "статус",
+            "name": "status",
             "required": false,
             "schema": {
               "type": "object",
@@ -16397,7 +16397,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "транзакция",
+            "name": "transaction",
             "required": false,
             "schema": {
               "type": "object",
@@ -16422,7 +16422,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -16673,7 +16673,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "квитанции",
+            "name": "receipts",
             "required": false,
             "schema": {
               "type": "array",
@@ -16695,7 +16695,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "статус",
+            "name": "status",
             "required": false,
             "schema": {
               "type": "object",
@@ -16703,7 +16703,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "транзакция",
+            "name": "transaction",
             "required": false,
             "schema": {
               "type": "object",
@@ -16728,7 +16728,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -16945,7 +16945,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -17011,7 +17011,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 {
   "jsonrpc": "2.0",
   "id": "fastnear",
-  "method": "валидаторы",
+  "method": "validators",
   "params": {
     "epoch_id": "4cPDvNDzf3zbKvAxPNWnNGGz8x2tty6xhowmsugAm3fo"
   }
@@ -17024,7 +17024,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
   "body": {
     "jsonrpc": "2.0",
     "id": "fastnear",
-    "method": "валидаторы",
+    "method": "validators",
     "params": {
       "epoch_id": "4cPDvNDzf3zbKvAxPNWnNGGz8x2tty6xhowmsugAm3fo"
     }
@@ -17071,7 +17071,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       "schema": {
         "type": "string",
         "enum": [
-          "валидаторы"
+          "validators"
         ]
       }
     },
@@ -17258,7 +17258,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -17324,7 +17324,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 {
   "jsonrpc": "2.0",
   "id": "fastnear",
-  "method": "валидаторы",
+  "method": "validators",
   "params": [
     null
   ]
@@ -17337,7 +17337,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
   "body": {
     "jsonrpc": "2.0",
     "id": "fastnear",
-    "method": "валидаторы",
+    "method": "validators",
     "params": [
       null
     ]
@@ -17382,7 +17382,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       "schema": {
         "type": "string",
         "enum": [
-          "валидаторы"
+          "validators"
         ]
       }
     },
@@ -17562,7 +17562,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"
@@ -17642,12 +17642,12 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 {
   "type": "object",
   "required": [
-    "статус"
+    "status"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "статус",
+      "name": "status",
       "required": true,
       "schema": {
         "type": "string"
@@ -18257,7 +18257,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
   "type": "object",
   "required": [
     "account_id",
-    "токены"
+    "tokens"
   ],
   "additionalProperties": false,
   "properties": [
@@ -18269,7 +18269,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       }
     },
     {
-      "name": "токены",
+      "name": "tokens",
       "required": true,
       "schema": {
         "type": "array",
@@ -18376,9 +18376,9 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
   "required": [
     "account_id",
     "pools",
-    "токены",
+    "tokens",
     "nfts",
-    "состояние"
+    "state"
   ],
   "additionalProperties": false,
   "properties": [
@@ -18456,14 +18456,14 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       }
     },
     {
-      "name": "состояние",
+      "name": "state",
       "required": true,
       "schema": {
         "type": "object"
       }
     },
     {
-      "name": "токены",
+      "name": "tokens",
       "required": true,
       "schema": {
         "type": "array",
@@ -18569,7 +18569,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
   "type": "object",
   "required": [
     "account_id",
-    "токены"
+    "tokens"
   ],
   "additionalProperties": false,
   "properties": [
@@ -18581,7 +18581,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       }
     },
     {
-      "name": "токены",
+      "name": "tokens",
       "required": true,
       "schema": {
         "type": "array",
@@ -18789,12 +18789,12 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
   "type": "object",
   "required": [
     "token_id",
-    "аккаунтов"
+    "accounts"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "аккаунтов",
+      "name": "accounts",
       "required": true,
       "schema": {
         "type": "array",
@@ -19134,7 +19134,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             "current_account_id",
             "block_height",
             "block_timestamp",
-            "ключ",
+            "key",
             "value"
           ],
           "additionalProperties": false,
@@ -19171,7 +19171,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
               }
             },
             {
-              "name": "ключ",
+              "name": "key",
               "required": true,
               "schema": {
                 "type": "string"
@@ -19259,7 +19259,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 ## Текущий запрос
 - Сеть: Mainnet
 - Метод: GET
-- URL: https://kv.main.fastnear.com/v0/history/social.near/james.near/%7Bkey%7D
+- URL: https://kv.main.fastnear.com/v0/history/social.near/james.near/graph%2Ffollow%2Fsleet.near
 - Активный пример: Mainnet
 ## Справка по запросу
 ### Активный пример
@@ -19278,12 +19278,12 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 ### Входные данные
 - `current_account_id` (путь, обязательный, string): Аккаунт контракта, для которого были записаны ключи FastData.
 - `predecessor_id` (путь, обязательный, string): Вызывающий аккаунт, который записал ключи FastData.
-- `ключ` (путь, обязательный, string): Точный ключ FastData, который нужно вернуть.
+- `key` (путь, обязательный, string): Точный ключ FastData, который нужно вернуть.
 ### Параметры пути
 
 - `current_account_id` (путь, обязательный, string): Аккаунт контракта, для которого были записаны ключи FastData.
 - `predecessor_id` (путь, обязательный, string): Вызывающий аккаунт, который записал ключи FastData.
-- `ключ` (путь, обязательный, string): Точный ключ FastData, который нужно вернуть.
+- `key` (путь, обязательный, string): Точный ключ FastData, который нужно вернуть.
 
 ## Справка по ответу
 - Статус: 200
@@ -19310,7 +19310,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             "current_account_id",
             "block_height",
             "block_timestamp",
-            "ключ",
+            "key",
             "value"
           ],
           "additionalProperties": false,
@@ -19347,7 +19347,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
               }
             },
             {
-              "name": "ключ",
+              "name": "key",
               "required": true,
               "schema": {
                 "type": "string"
@@ -19435,7 +19435,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 ## Текущий запрос
 - Сеть: Mainnet
 - Метод: GET
-- URL: https://kv.main.fastnear.com/v0/latest/social.near/james.near/%7Bkey%7D
+- URL: https://kv.main.fastnear.com/v0/latest/social.near/james.near/graph%2Ffollow%2Fsleet.near
 - Активный пример: Mainnet
 ## Справка по запросу
 ### Активный пример
@@ -19454,12 +19454,12 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 ### Входные данные
 - `current_account_id` (путь, обязательный, string): Аккаунт контракта, для которого были записаны ключи FastData.
 - `predecessor_id` (путь, обязательный, string): Вызывающий аккаунт, который записал ключи FastData.
-- `ключ` (путь, обязательный, string): Точный ключ FastData, который нужно вернуть.
+- `key` (путь, обязательный, string): Точный ключ FastData, который нужно вернуть.
 ### Параметры пути
 
 - `current_account_id` (путь, обязательный, string): Аккаунт контракта, для которого были записаны ключи FastData.
 - `predecessor_id` (путь, обязательный, string): Вызывающий аккаунт, который записал ключи FastData.
-- `ключ` (путь, обязательный, string): Точный ключ FastData, который нужно вернуть.
+- `key` (путь, обязательный, string): Точный ключ FastData, который нужно вернуть.
 
 ## Справка по ответу
 - Статус: 200
@@ -19486,7 +19486,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             "current_account_id",
             "block_height",
             "block_timestamp",
-            "ключ",
+            "key",
             "value"
           ],
           "additionalProperties": false,
@@ -19523,7 +19523,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
               }
             },
             {
-              "name": "ключ",
+              "name": "key",
               "required": true,
               "schema": {
                 "type": "string"
@@ -19643,7 +19643,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 - `current_account_id` (путь, обязательный, string): Аккаунт контракта, для которого были записаны ключи FastData.
 - `asc` (body, boolean): Сортировать результаты истории по возрастанию. По умолчанию сначала идут новые записи.
 - `include_metadata` (body, boolean): Добавить в каждую запись метаданные квитанции и подписанта.
-- `ключ` (body, string): Фильтр по точному ключу. Взаимно исключающий с `key_prefix`.
+- `key` (body, string): Точный фильтр по ключу. Нельзя использовать вместе с `key_prefix`.
 - `key_prefix` (body, string): Фильтр по префиксу для совпадения пространств имён ключей.
 - `limit` (body, integer): Maximum number of entries to return in one page (1–200, default 50).
 - `page_token` (body, string): Непрозрачный токен страницы из предыдущего ответа с тем же эндпоинтом и набором фильтров.
@@ -19672,7 +19672,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       }
     },
     {
-      "name": "ключ",
+      "name": "key",
       "required": false,
       "schema": {
         "type": "string",
@@ -19737,7 +19737,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             "current_account_id",
             "block_height",
             "block_timestamp",
-            "ключ",
+            "key",
             "value"
           ],
           "additionalProperties": false,
@@ -19774,7 +19774,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
               }
             },
             {
-              "name": "ключ",
+              "name": "key",
               "required": true,
               "schema": {
                 "type": "string"
@@ -19869,6 +19869,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 {
   "asc": true,
   "include_metadata": false,
+  "key": "graph/follow/sleet.near",
   "limit": 50
 }
 ```
@@ -19890,7 +19891,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 ### Входные данные
 - `asc` (body, boolean): Сортировать результаты истории по возрастанию. По умолчанию сначала идут новые записи.
 - `include_metadata` (body, boolean): Добавить в каждую запись метаданные квитанции и подписанта.
-- `ключ` (body, обязательный, string): Точное имя ключа для сопоставления по всем аккаунтам и предшественникам.
+- `key` (body, обязательный, string): Точное имя ключа для поиска по всем аккаунтам и вызывающим аккаунтам.
 - `limit` (body, integer): Maximum number of entries to return in one page (1–200, default 50).
 - `page_token` (body, string): Непрозрачный токен страницы из предыдущего ответа с тем же эндпоинтом и набором фильтров.
 ### Схема запроса
@@ -19898,7 +19899,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 {
   "type": "object",
   "required": [
-    "ключ"
+    "key"
   ],
   "additionalProperties": false,
   "properties": [
@@ -19921,7 +19922,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       }
     },
     {
-      "name": "ключ",
+      "name": "key",
       "required": true,
       "schema": {
         "type": "string",
@@ -19974,7 +19975,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             "current_account_id",
             "block_height",
             "block_timestamp",
-            "ключ",
+            "key",
             "value"
           ],
           "additionalProperties": false,
@@ -20011,7 +20012,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
               }
             },
             {
-              "name": "ключ",
+              "name": "key",
               "required": true,
               "schema": {
                 "type": "string"
@@ -20133,7 +20134,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 - `predecessor_id` (путь, обязательный, string): Вызывающий аккаунт, который записал ключи FastData.
 - `asc` (body, boolean): Сортировать результаты истории по возрастанию. По умолчанию сначала идут новые записи.
 - `include_metadata` (body, boolean): Добавить в каждую запись метаданные квитанции и подписанта.
-- `ключ` (body, string): Фильтр по точному ключу. Взаимно исключающий с `key_prefix`.
+- `key` (body, string): Точный фильтр по ключу. Нельзя использовать вместе с `key_prefix`.
 - `key_prefix` (body, string): Фильтр по префиксу для совпадения пространств имён ключей.
 - `limit` (body, integer): Maximum number of entries to return in one page (1–200, default 50).
 - `page_token` (body, string): Непрозрачный токен страницы из предыдущего ответа с тем же эндпоинтом и набором фильтров.
@@ -20162,7 +20163,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       }
     },
     {
-      "name": "ключ",
+      "name": "key",
       "required": false,
       "schema": {
         "type": "string",
@@ -20228,7 +20229,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             "current_account_id",
             "block_height",
             "block_timestamp",
-            "ключ",
+            "key",
             "value"
           ],
           "additionalProperties": false,
@@ -20265,7 +20266,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
               }
             },
             {
-              "name": "ключ",
+              "name": "key",
               "required": true,
               "schema": {
                 "type": "string"
@@ -20382,7 +20383,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 ### Входные данные
 - `current_account_id` (путь, обязательный, string): Аккаунт контракта, для которого были записаны ключи FastData.
 - `include_metadata` (body, boolean): Добавить в каждую запись метаданные квитанции и подписанта.
-- `ключ` (body, string): Фильтр по точному ключу. Взаимно исключающий с `key_prefix`.
+- `key` (body, string): Точный фильтр по ключу. Нельзя использовать вместе с `key_prefix`.
 - `key_prefix` (body, string): Фильтр по префиксу для совпадения пространств имён ключей.
 - `limit` (body, integer): Maximum number of entries to return in one page (1–200, default 50).
 - `page_token` (body, string): Непрозрачный токен страницы из предыдущего ответа с тем же эндпоинтом и набором фильтров.
@@ -20402,7 +20403,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       }
     },
     {
-      "name": "ключ",
+      "name": "key",
       "required": false,
       "schema": {
         "type": "string",
@@ -20467,7 +20468,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             "current_account_id",
             "block_height",
             "block_timestamp",
-            "ключ",
+            "key",
             "value"
           ],
           "additionalProperties": false,
@@ -20504,7 +20505,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
               }
             },
             {
-              "name": "ключ",
+              "name": "key",
               "required": true,
               "schema": {
                 "type": "string"
@@ -20623,7 +20624,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 - `current_account_id` (путь, обязательный, string): Аккаунт контракта, для которого были записаны ключи FastData.
 - `predecessor_id` (путь, обязательный, string): Вызывающий аккаунт, который записал ключи FastData.
 - `include_metadata` (body, boolean): Добавить в каждую запись метаданные квитанции и подписанта.
-- `ключ` (body, string): Фильтр по точному ключу. Взаимно исключающий с `key_prefix`.
+- `key` (body, string): Точный фильтр по ключу. Нельзя использовать вместе с `key_prefix`.
 - `key_prefix` (body, string): Фильтр по префиксу для совпадения пространств имён ключей.
 - `limit` (body, integer): Maximum number of entries to return in one page (1–200, default 50).
 - `page_token` (body, string): Непрозрачный токен страницы из предыдущего ответа с тем же эндпоинтом и набором фильтров.
@@ -20643,7 +20644,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       }
     },
     {
-      "name": "ключ",
+      "name": "key",
       "required": false,
       "schema": {
         "type": "string",
@@ -20709,7 +20710,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             "current_account_id",
             "block_height",
             "block_timestamp",
-            "ключ",
+            "key",
             "value"
           ],
           "additionalProperties": false,
@@ -20746,7 +20747,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
               }
             },
             {
-              "name": "ключ",
+              "name": "key",
               "required": true,
               "schema": {
                 "type": "string"
@@ -20839,7 +20840,11 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 ### Тело запроса
 ```json
 {
-  "include_metadata": true
+  "include_metadata": true,
+  "keys": [
+    "social.near/james.near/graph/follow/sleet.near",
+    "social.near/james.near/graph/follow/missing"
+  ]
 }
 ```
 ## Справка по запросу
@@ -20860,13 +20865,13 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 ```
 ### Входные данные
 - `include_metadata` (body, boolean): Добавить в каждую запись метаданные квитанции и подписанта.
-- `ключи` (body, обязательный, array): Полноквалифицированные ключи в форме current_account_id/predecessor_id/key.
+- `keys` (body, обязательный, array): Полностью квалифицированные ключи в форме `current_account_id/predecessor_id/key`.
 ### Схема запроса
 ```json
 {
   "type": "object",
   "required": [
-    "ключи"
+    "keys"
   ],
   "additionalProperties": false,
   "properties": [
@@ -20880,7 +20885,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       }
     },
     {
-      "name": "ключи",
+      "name": "keys",
       "required": true,
       "schema": {
         "type": "array",
@@ -20921,7 +20926,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                 "current_account_id",
                 "block_height",
                 "block_timestamp",
-                "ключ",
+                "key",
                 "value"
               ],
               "additionalProperties": false,
@@ -20958,7 +20963,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                   }
                 },
                 {
-                  "name": "ключ",
+                  "name": "key",
                   "required": true,
                   "schema": {
                     "type": "string"
@@ -21070,12 +21075,12 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 {
   "type": "object",
   "required": [
-    "статус"
+    "status"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "статус",
+      "name": "status",
       "required": true,
       "schema": {
         "type": "string"
@@ -21150,13 +21155,13 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
   "type": "object",
   "description": "Full block document as served by neardata, including the block envelope and per-shard payloads.",
   "required": [
-    "блок",
+    "block",
     "shards"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "блок",
+      "name": "block",
       "required": true,
       "schema": {
         "type": "object",
@@ -21385,8 +21390,8 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                 "required": [
                   "author",
                   "header",
-                  "квитанции",
-                  "транзакции"
+                  "receipts",
+                  "transactions"
                 ],
                 "additionalProperties": false,
                 "properties": [
@@ -21484,7 +21489,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "квитанции",
+                    "name": "receipts",
                     "required": true,
                     "schema": {
                       "type": "array",
@@ -21494,7 +21499,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                         "required": [
                           "predecessor_id",
                           "priority",
-                          "квитанция",
+                          "receipt",
                           "receipt_id",
                           "receiver_id"
                         ],
@@ -21516,7 +21521,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "квитанция",
+                            "name": "receipt",
                             "required": true,
                             "schema": {
                               "oneOf": [
@@ -21703,7 +21708,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "транзакции",
+                    "name": "transactions",
                     "required": true,
                     "schema": {
                       "type": "array",
@@ -21712,7 +21717,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                         "description": "Transaction entry returned inside a neardata chunk.",
                         "required": [
                           "outcome",
-                          "транзакция"
+                          "transaction"
                         ],
                         "additionalProperties": false,
                         "properties": [
@@ -21724,7 +21729,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                               "description": "Execution result paired with an optional receipt object.",
                               "required": [
                                 "execution_outcome",
-                                "квитанция"
+                                "receipt"
                               ],
                               "additionalProperties": false,
                               "properties": [
@@ -21737,7 +21742,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                       "block_hash",
                                       "id",
                                       "outcome",
-                                      "доказательство"
+                                      "proof"
                                     ],
                                     "additionalProperties": false,
                                     "properties": [
@@ -21766,7 +21771,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                             "logs",
                                             "metadata",
                                             "receipt_ids",
-                                            "статус",
+                                            "status",
                                             "tokens_burnt"
                                           ],
                                           "additionalProperties": false,
@@ -21815,7 +21820,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                               }
                                             },
                                             {
-                                              "name": "статус",
+                                              "name": "status",
                                               "required": true,
                                               "schema": {
                                                 "oneOf": [
@@ -21887,7 +21892,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                         }
                                       },
                                       {
-                                        "name": "доказательство",
+                                        "name": "proof",
                                         "required": true,
                                         "schema": {
                                           "type": "array",
@@ -21903,7 +21908,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                   }
                                 },
                                 {
-                                  "name": "квитанция",
+                                  "name": "receipt",
                                   "required": true,
                                   "schema": {
                                     "type": "object",
@@ -21915,7 +21920,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                         "required": [
                                           "predecessor_id",
                                           "priority",
-                                          "квитанция",
+                                          "receipt",
                                           "receipt_id",
                                           "receiver_id"
                                         ],
@@ -21937,7 +21942,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                             }
                                           },
                                           {
-                                            "name": "квитанция",
+                                            "name": "receipt",
                                             "required": true,
                                             "schema": {
                                               "oneOf": [
@@ -22141,7 +22146,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "транзакция",
+                            "name": "transaction",
                             "required": true,
                             "schema": {
                               "type": "object",
@@ -22243,7 +22248,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                   "description": "Execution result paired with an optional receipt object.",
                   "required": [
                     "execution_outcome",
-                    "квитанция"
+                    "receipt"
                   ],
                   "additionalProperties": false,
                   "properties": [
@@ -22256,7 +22261,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                           "block_hash",
                           "id",
                           "outcome",
-                          "доказательство"
+                          "proof"
                         ],
                         "additionalProperties": false,
                         "properties": [
@@ -22285,7 +22290,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                 "logs",
                                 "metadata",
                                 "receipt_ids",
-                                "статус",
+                                "status",
                                 "tokens_burnt"
                               ],
                               "additionalProperties": false,
@@ -22334,7 +22339,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                   }
                                 },
                                 {
-                                  "name": "статус",
+                                  "name": "status",
                                   "required": true,
                                   "schema": {
                                     "oneOf": [
@@ -22406,7 +22411,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "доказательство",
+                            "name": "proof",
                             "required": true,
                             "schema": {
                               "type": "array",
@@ -22422,7 +22427,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                       }
                     },
                     {
-                      "name": "квитанция",
+                      "name": "receipt",
                       "required": true,
                       "schema": {
                         "type": "object",
@@ -22434,7 +22439,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             "required": [
                               "predecessor_id",
                               "priority",
-                              "квитанция",
+                              "receipt",
                               "receipt_id",
                               "receiver_id"
                             ],
@@ -22456,7 +22461,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                 }
                               },
                               {
-                                "name": "квитанция",
+                                "name": "receipt",
                                 "required": true,
                                 "schema": {
                                   "oneOf": [
@@ -23018,8 +23023,8 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
   "required": [
     "author",
     "header",
-    "квитанции",
-    "транзакции"
+    "receipts",
+    "transactions"
   ],
   "additionalProperties": false,
   "properties": [
@@ -23117,7 +23122,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       }
     },
     {
-      "name": "квитанции",
+      "name": "receipts",
       "required": true,
       "schema": {
         "type": "array",
@@ -23127,7 +23132,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
           "required": [
             "predecessor_id",
             "priority",
-            "квитанция",
+            "receipt",
             "receipt_id",
             "receiver_id"
           ],
@@ -23149,7 +23154,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
               }
             },
             {
-              "name": "квитанция",
+              "name": "receipt",
               "required": true,
               "schema": {
                 "oneOf": [
@@ -23336,7 +23341,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       }
     },
     {
-      "name": "транзакции",
+      "name": "transactions",
       "required": true,
       "schema": {
         "type": "array",
@@ -23345,7 +23350,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
           "description": "Transaction entry returned inside a neardata chunk.",
           "required": [
             "outcome",
-            "транзакция"
+            "transaction"
           ],
           "additionalProperties": false,
           "properties": [
@@ -23357,7 +23362,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                 "description": "Execution result paired with an optional receipt object.",
                 "required": [
                   "execution_outcome",
-                  "квитанция"
+                  "receipt"
                 ],
                 "additionalProperties": false,
                 "properties": [
@@ -23370,7 +23375,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                         "block_hash",
                         "id",
                         "outcome",
-                        "доказательство"
+                        "proof"
                       ],
                       "additionalProperties": false,
                       "properties": [
@@ -23399,7 +23404,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                               "logs",
                               "metadata",
                               "receipt_ids",
-                              "статус",
+                              "status",
                               "tokens_burnt"
                             ],
                             "additionalProperties": false,
@@ -23448,7 +23453,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                 }
                               },
                               {
-                                "name": "статус",
+                                "name": "status",
                                 "required": true,
                                 "schema": {
                                   "oneOf": [
@@ -23520,7 +23525,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                           }
                         },
                         {
-                          "name": "доказательство",
+                          "name": "proof",
                           "required": true,
                           "schema": {
                             "type": "array",
@@ -23536,7 +23541,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "квитанция",
+                    "name": "receipt",
                     "required": true,
                     "schema": {
                       "type": "object",
@@ -23548,7 +23553,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                           "required": [
                             "predecessor_id",
                             "priority",
-                            "квитанция",
+                            "receipt",
                             "receipt_id",
                             "receiver_id"
                           ],
@@ -23570,7 +23575,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                               }
                             },
                             {
-                              "name": "квитанция",
+                              "name": "receipt",
                               "required": true,
                               "schema": {
                                 "oneOf": [
@@ -23774,7 +23779,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
               }
             },
             {
-              "name": "транзакция",
+              "name": "transaction",
               "required": true,
               "schema": {
                 "type": "object",
@@ -24194,13 +24199,13 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
   "type": "object",
   "description": "Full block document as served by neardata, including the block envelope and per-shard payloads.",
   "required": [
-    "блок",
+    "block",
     "shards"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "блок",
+      "name": "block",
       "required": true,
       "schema": {
         "type": "object",
@@ -24429,8 +24434,8 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                 "required": [
                   "author",
                   "header",
-                  "квитанции",
-                  "транзакции"
+                  "receipts",
+                  "transactions"
                 ],
                 "additionalProperties": false,
                 "properties": [
@@ -24528,7 +24533,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "квитанции",
+                    "name": "receipts",
                     "required": true,
                     "schema": {
                       "type": "array",
@@ -24538,7 +24543,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                         "required": [
                           "predecessor_id",
                           "priority",
-                          "квитанция",
+                          "receipt",
                           "receipt_id",
                           "receiver_id"
                         ],
@@ -24560,7 +24565,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "квитанция",
+                            "name": "receipt",
                             "required": true,
                             "schema": {
                               "oneOf": [
@@ -24747,7 +24752,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "транзакции",
+                    "name": "transactions",
                     "required": true,
                     "schema": {
                       "type": "array",
@@ -24756,7 +24761,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                         "description": "Transaction entry returned inside a neardata chunk.",
                         "required": [
                           "outcome",
-                          "транзакция"
+                          "transaction"
                         ],
                         "additionalProperties": false,
                         "properties": [
@@ -24768,7 +24773,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                               "description": "Execution result paired with an optional receipt object.",
                               "required": [
                                 "execution_outcome",
-                                "квитанция"
+                                "receipt"
                               ],
                               "additionalProperties": false,
                               "properties": [
@@ -24781,7 +24786,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                       "block_hash",
                                       "id",
                                       "outcome",
-                                      "доказательство"
+                                      "proof"
                                     ],
                                     "additionalProperties": false,
                                     "properties": [
@@ -24810,7 +24815,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                             "logs",
                                             "metadata",
                                             "receipt_ids",
-                                            "статус",
+                                            "status",
                                             "tokens_burnt"
                                           ],
                                           "additionalProperties": false,
@@ -24859,7 +24864,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                               }
                                             },
                                             {
-                                              "name": "статус",
+                                              "name": "status",
                                               "required": true,
                                               "schema": {
                                                 "oneOf": [
@@ -24931,7 +24936,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                         }
                                       },
                                       {
-                                        "name": "доказательство",
+                                        "name": "proof",
                                         "required": true,
                                         "schema": {
                                           "type": "array",
@@ -24947,7 +24952,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                   }
                                 },
                                 {
-                                  "name": "квитанция",
+                                  "name": "receipt",
                                   "required": true,
                                   "schema": {
                                     "type": "object",
@@ -24959,7 +24964,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                         "required": [
                                           "predecessor_id",
                                           "priority",
-                                          "квитанция",
+                                          "receipt",
                                           "receipt_id",
                                           "receiver_id"
                                         ],
@@ -24981,7 +24986,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                             }
                                           },
                                           {
-                                            "name": "квитанция",
+                                            "name": "receipt",
                                             "required": true,
                                             "schema": {
                                               "oneOf": [
@@ -25185,7 +25190,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "транзакция",
+                            "name": "transaction",
                             "required": true,
                             "schema": {
                               "type": "object",
@@ -25287,7 +25292,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                   "description": "Execution result paired with an optional receipt object.",
                   "required": [
                     "execution_outcome",
-                    "квитанция"
+                    "receipt"
                   ],
                   "additionalProperties": false,
                   "properties": [
@@ -25300,7 +25305,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                           "block_hash",
                           "id",
                           "outcome",
-                          "доказательство"
+                          "proof"
                         ],
                         "additionalProperties": false,
                         "properties": [
@@ -25329,7 +25334,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                 "logs",
                                 "metadata",
                                 "receipt_ids",
-                                "статус",
+                                "status",
                                 "tokens_burnt"
                               ],
                               "additionalProperties": false,
@@ -25378,7 +25383,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                   }
                                 },
                                 {
-                                  "name": "статус",
+                                  "name": "status",
                                   "required": true,
                                   "schema": {
                                     "oneOf": [
@@ -25450,7 +25455,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "доказательство",
+                            "name": "proof",
                             "required": true,
                             "schema": {
                               "type": "array",
@@ -25466,7 +25471,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                       }
                     },
                     {
-                      "name": "квитанция",
+                      "name": "receipt",
                       "required": true,
                       "schema": {
                         "type": "object",
@@ -25478,7 +25483,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             "required": [
                               "predecessor_id",
                               "priority",
-                              "квитанция",
+                              "receipt",
                               "receipt_id",
                               "receiver_id"
                             ],
@@ -25500,7 +25505,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                 }
                               },
                               {
-                                "name": "квитанция",
+                                "name": "receipt",
                                 "required": true,
                                 "schema": {
                                   "oneOf": [
@@ -26076,8 +26081,8 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
         "required": [
           "author",
           "header",
-          "квитанции",
-          "транзакции"
+          "receipts",
+          "transactions"
         ],
         "additionalProperties": false,
         "properties": [
@@ -26175,7 +26180,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "квитанции",
+            "name": "receipts",
             "required": true,
             "schema": {
               "type": "array",
@@ -26185,7 +26190,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                 "required": [
                   "predecessor_id",
                   "priority",
-                  "квитанция",
+                  "receipt",
                   "receipt_id",
                   "receiver_id"
                 ],
@@ -26207,7 +26212,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "квитанция",
+                    "name": "receipt",
                     "required": true,
                     "schema": {
                       "oneOf": [
@@ -26394,7 +26399,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
             }
           },
           {
-            "name": "транзакции",
+            "name": "transactions",
             "required": true,
             "schema": {
               "type": "array",
@@ -26403,7 +26408,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                 "description": "Transaction entry returned inside a neardata chunk.",
                 "required": [
                   "outcome",
-                  "транзакция"
+                  "transaction"
                 ],
                 "additionalProperties": false,
                 "properties": [
@@ -26415,7 +26420,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                       "description": "Execution result paired with an optional receipt object.",
                       "required": [
                         "execution_outcome",
-                        "квитанция"
+                        "receipt"
                       ],
                       "additionalProperties": false,
                       "properties": [
@@ -26428,7 +26433,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                               "block_hash",
                               "id",
                               "outcome",
-                              "доказательство"
+                              "proof"
                             ],
                             "additionalProperties": false,
                             "properties": [
@@ -26457,7 +26462,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                     "logs",
                                     "metadata",
                                     "receipt_ids",
-                                    "статус",
+                                    "status",
                                     "tokens_burnt"
                                   ],
                                   "additionalProperties": false,
@@ -26506,7 +26511,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                       }
                                     },
                                     {
-                                      "name": "статус",
+                                      "name": "status",
                                       "required": true,
                                       "schema": {
                                         "oneOf": [
@@ -26578,7 +26583,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                 }
                               },
                               {
-                                "name": "доказательство",
+                                "name": "proof",
                                 "required": true,
                                 "schema": {
                                   "type": "array",
@@ -26594,7 +26599,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                           }
                         },
                         {
-                          "name": "квитанция",
+                          "name": "receipt",
                           "required": true,
                           "schema": {
                             "type": "object",
@@ -26606,7 +26611,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                 "required": [
                                   "predecessor_id",
                                   "priority",
-                                  "квитанция",
+                                  "receipt",
                                   "receipt_id",
                                   "receiver_id"
                                 ],
@@ -26628,7 +26633,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                     }
                                   },
                                   {
-                                    "name": "квитанция",
+                                    "name": "receipt",
                                     "required": true,
                                     "schema": {
                                       "oneOf": [
@@ -26832,7 +26837,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "транзакция",
+                    "name": "transaction",
                     "required": true,
                     "schema": {
                       "type": "object",
@@ -26934,7 +26939,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
           "description": "Execution result paired with an optional receipt object.",
           "required": [
             "execution_outcome",
-            "квитанция"
+            "receipt"
           ],
           "additionalProperties": false,
           "properties": [
@@ -26947,7 +26952,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                   "block_hash",
                   "id",
                   "outcome",
-                  "доказательство"
+                  "proof"
                 ],
                 "additionalProperties": false,
                 "properties": [
@@ -26976,7 +26981,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                         "logs",
                         "metadata",
                         "receipt_ids",
-                        "статус",
+                        "status",
                         "tokens_burnt"
                       ],
                       "additionalProperties": false,
@@ -27025,7 +27030,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                           }
                         },
                         {
-                          "name": "статус",
+                          "name": "status",
                           "required": true,
                           "schema": {
                             "oneOf": [
@@ -27097,7 +27102,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "доказательство",
+                    "name": "proof",
                     "required": true,
                     "schema": {
                       "type": "array",
@@ -27113,7 +27118,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
               }
             },
             {
-              "name": "квитанция",
+              "name": "receipt",
               "required": true,
               "schema": {
                 "type": "object",
@@ -27125,7 +27130,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     "required": [
                       "predecessor_id",
                       "priority",
-                      "квитанция",
+                      "receipt",
                       "receipt_id",
                       "receiver_id"
                     ],
@@ -27147,7 +27152,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                         }
                       },
                       {
-                        "name": "квитанция",
+                        "name": "receipt",
                         "required": true,
                         "schema": {
                           "oneOf": [
@@ -27691,13 +27696,13 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
   "type": "object",
   "description": "Full block document as served by neardata, including the block envelope and per-shard payloads.",
   "required": [
-    "блок",
+    "block",
     "shards"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "блок",
+      "name": "block",
       "required": true,
       "schema": {
         "type": "object",
@@ -27926,8 +27931,8 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                 "required": [
                   "author",
                   "header",
-                  "квитанции",
-                  "транзакции"
+                  "receipts",
+                  "transactions"
                 ],
                 "additionalProperties": false,
                 "properties": [
@@ -28025,7 +28030,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "квитанции",
+                    "name": "receipts",
                     "required": true,
                     "schema": {
                       "type": "array",
@@ -28035,7 +28040,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                         "required": [
                           "predecessor_id",
                           "priority",
-                          "квитанция",
+                          "receipt",
                           "receipt_id",
                           "receiver_id"
                         ],
@@ -28057,7 +28062,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "квитанция",
+                            "name": "receipt",
                             "required": true,
                             "schema": {
                               "oneOf": [
@@ -28244,7 +28249,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "транзакции",
+                    "name": "transactions",
                     "required": true,
                     "schema": {
                       "type": "array",
@@ -28253,7 +28258,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                         "description": "Transaction entry returned inside a neardata chunk.",
                         "required": [
                           "outcome",
-                          "транзакция"
+                          "transaction"
                         ],
                         "additionalProperties": false,
                         "properties": [
@@ -28265,7 +28270,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                               "description": "Execution result paired with an optional receipt object.",
                               "required": [
                                 "execution_outcome",
-                                "квитанция"
+                                "receipt"
                               ],
                               "additionalProperties": false,
                               "properties": [
@@ -28278,7 +28283,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                       "block_hash",
                                       "id",
                                       "outcome",
-                                      "доказательство"
+                                      "proof"
                                     ],
                                     "additionalProperties": false,
                                     "properties": [
@@ -28307,7 +28312,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                             "logs",
                                             "metadata",
                                             "receipt_ids",
-                                            "статус",
+                                            "status",
                                             "tokens_burnt"
                                           ],
                                           "additionalProperties": false,
@@ -28356,7 +28361,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                               }
                                             },
                                             {
-                                              "name": "статус",
+                                              "name": "status",
                                               "required": true,
                                               "schema": {
                                                 "oneOf": [
@@ -28428,7 +28433,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                         }
                                       },
                                       {
-                                        "name": "доказательство",
+                                        "name": "proof",
                                         "required": true,
                                         "schema": {
                                           "type": "array",
@@ -28444,7 +28449,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                   }
                                 },
                                 {
-                                  "name": "квитанция",
+                                  "name": "receipt",
                                   "required": true,
                                   "schema": {
                                     "type": "object",
@@ -28456,7 +28461,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                         "required": [
                                           "predecessor_id",
                                           "priority",
-                                          "квитанция",
+                                          "receipt",
                                           "receipt_id",
                                           "receiver_id"
                                         ],
@@ -28478,7 +28483,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                             }
                                           },
                                           {
-                                            "name": "квитанция",
+                                            "name": "receipt",
                                             "required": true,
                                             "schema": {
                                               "oneOf": [
@@ -28682,7 +28687,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "транзакция",
+                            "name": "transaction",
                             "required": true,
                             "schema": {
                               "type": "object",
@@ -28784,7 +28789,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                   "description": "Execution result paired with an optional receipt object.",
                   "required": [
                     "execution_outcome",
-                    "квитанция"
+                    "receipt"
                   ],
                   "additionalProperties": false,
                   "properties": [
@@ -28797,7 +28802,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                           "block_hash",
                           "id",
                           "outcome",
-                          "доказательство"
+                          "proof"
                         ],
                         "additionalProperties": false,
                         "properties": [
@@ -28826,7 +28831,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                 "logs",
                                 "metadata",
                                 "receipt_ids",
-                                "статус",
+                                "status",
                                 "tokens_burnt"
                               ],
                               "additionalProperties": false,
@@ -28875,7 +28880,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                   }
                                 },
                                 {
-                                  "name": "статус",
+                                  "name": "status",
                                   "required": true,
                                   "schema": {
                                     "oneOf": [
@@ -28947,7 +28952,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "доказательство",
+                            "name": "proof",
                             "required": true,
                             "schema": {
                               "type": "array",
@@ -28963,7 +28968,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                       }
                     },
                     {
-                      "name": "квитанция",
+                      "name": "receipt",
                       "required": true,
                       "schema": {
                         "type": "object",
@@ -28975,7 +28980,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             "required": [
                               "predecessor_id",
                               "priority",
-                              "квитанция",
+                              "receipt",
                               "receipt_id",
                               "receiver_id"
                             ],
@@ -28997,7 +29002,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                 }
                               },
                               {
-                                "name": "квитанция",
+                                "name": "receipt",
                                 "required": true,
                                 "schema": {
                                   "oneOf": [
@@ -29546,13 +29551,13 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
   "type": "object",
   "description": "Full block document as served by neardata, including the block envelope and per-shard payloads.",
   "required": [
-    "блок",
+    "block",
     "shards"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "блок",
+      "name": "block",
       "required": true,
       "schema": {
         "type": "object",
@@ -29781,8 +29786,8 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                 "required": [
                   "author",
                   "header",
-                  "квитанции",
-                  "транзакции"
+                  "receipts",
+                  "transactions"
                 ],
                 "additionalProperties": false,
                 "properties": [
@@ -29880,7 +29885,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "квитанции",
+                    "name": "receipts",
                     "required": true,
                     "schema": {
                       "type": "array",
@@ -29890,7 +29895,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                         "required": [
                           "predecessor_id",
                           "priority",
-                          "квитанция",
+                          "receipt",
                           "receipt_id",
                           "receiver_id"
                         ],
@@ -29912,7 +29917,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "квитанция",
+                            "name": "receipt",
                             "required": true,
                             "schema": {
                               "oneOf": [
@@ -30099,7 +30104,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "транзакции",
+                    "name": "transactions",
                     "required": true,
                     "schema": {
                       "type": "array",
@@ -30108,7 +30113,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                         "description": "Transaction entry returned inside a neardata chunk.",
                         "required": [
                           "outcome",
-                          "транзакция"
+                          "transaction"
                         ],
                         "additionalProperties": false,
                         "properties": [
@@ -30120,7 +30125,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                               "description": "Execution result paired with an optional receipt object.",
                               "required": [
                                 "execution_outcome",
-                                "квитанция"
+                                "receipt"
                               ],
                               "additionalProperties": false,
                               "properties": [
@@ -30133,7 +30138,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                       "block_hash",
                                       "id",
                                       "outcome",
-                                      "доказательство"
+                                      "proof"
                                     ],
                                     "additionalProperties": false,
                                     "properties": [
@@ -30162,7 +30167,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                             "logs",
                                             "metadata",
                                             "receipt_ids",
-                                            "статус",
+                                            "status",
                                             "tokens_burnt"
                                           ],
                                           "additionalProperties": false,
@@ -30211,7 +30216,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                               }
                                             },
                                             {
-                                              "name": "статус",
+                                              "name": "status",
                                               "required": true,
                                               "schema": {
                                                 "oneOf": [
@@ -30283,7 +30288,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                         }
                                       },
                                       {
-                                        "name": "доказательство",
+                                        "name": "proof",
                                         "required": true,
                                         "schema": {
                                           "type": "array",
@@ -30299,7 +30304,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                   }
                                 },
                                 {
-                                  "name": "квитанция",
+                                  "name": "receipt",
                                   "required": true,
                                   "schema": {
                                     "type": "object",
@@ -30311,7 +30316,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                         "required": [
                                           "predecessor_id",
                                           "priority",
-                                          "квитанция",
+                                          "receipt",
                                           "receipt_id",
                                           "receiver_id"
                                         ],
@@ -30333,7 +30338,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                             }
                                           },
                                           {
-                                            "name": "квитанция",
+                                            "name": "receipt",
                                             "required": true,
                                             "schema": {
                                               "oneOf": [
@@ -30537,7 +30542,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "транзакция",
+                            "name": "transaction",
                             "required": true,
                             "schema": {
                               "type": "object",
@@ -30639,7 +30644,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                   "description": "Execution result paired with an optional receipt object.",
                   "required": [
                     "execution_outcome",
-                    "квитанция"
+                    "receipt"
                   ],
                   "additionalProperties": false,
                   "properties": [
@@ -30652,7 +30657,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                           "block_hash",
                           "id",
                           "outcome",
-                          "доказательство"
+                          "proof"
                         ],
                         "additionalProperties": false,
                         "properties": [
@@ -30681,7 +30686,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                 "logs",
                                 "metadata",
                                 "receipt_ids",
-                                "статус",
+                                "status",
                                 "tokens_burnt"
                               ],
                               "additionalProperties": false,
@@ -30730,7 +30735,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                   }
                                 },
                                 {
-                                  "name": "статус",
+                                  "name": "status",
                                   "required": true,
                                   "schema": {
                                     "oneOf": [
@@ -30802,7 +30807,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "доказательство",
+                            "name": "proof",
                             "required": true,
                             "schema": {
                               "type": "array",
@@ -30818,7 +30823,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                       }
                     },
                     {
-                      "name": "квитанция",
+                      "name": "receipt",
                       "required": true,
                       "schema": {
                         "type": "object",
@@ -30830,7 +30835,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             "required": [
                               "predecessor_id",
                               "priority",
-                              "квитанция",
+                              "receipt",
                               "receipt_id",
                               "receiver_id"
                             ],
@@ -30852,7 +30857,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                 }
                               },
                               {
-                                "name": "квитанция",
+                                "name": "receipt",
                                 "required": true,
                                 "schema": {
                                   "oneOf": [
@@ -31401,13 +31406,13 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
   "type": "object",
   "description": "Full block document as served by neardata, including the block envelope and per-shard payloads.",
   "required": [
-    "блок",
+    "block",
     "shards"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "блок",
+      "name": "block",
       "required": true,
       "schema": {
         "type": "object",
@@ -31636,8 +31641,8 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                 "required": [
                   "author",
                   "header",
-                  "квитанции",
-                  "транзакции"
+                  "receipts",
+                  "transactions"
                 ],
                 "additionalProperties": false,
                 "properties": [
@@ -31735,7 +31740,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "квитанции",
+                    "name": "receipts",
                     "required": true,
                     "schema": {
                       "type": "array",
@@ -31745,7 +31750,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                         "required": [
                           "predecessor_id",
                           "priority",
-                          "квитанция",
+                          "receipt",
                           "receipt_id",
                           "receiver_id"
                         ],
@@ -31767,7 +31772,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "квитанция",
+                            "name": "receipt",
                             "required": true,
                             "schema": {
                               "oneOf": [
@@ -31954,7 +31959,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                     }
                   },
                   {
-                    "name": "транзакции",
+                    "name": "transactions",
                     "required": true,
                     "schema": {
                       "type": "array",
@@ -31963,7 +31968,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                         "description": "Transaction entry returned inside a neardata chunk.",
                         "required": [
                           "outcome",
-                          "транзакция"
+                          "transaction"
                         ],
                         "additionalProperties": false,
                         "properties": [
@@ -31975,7 +31980,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                               "description": "Execution result paired with an optional receipt object.",
                               "required": [
                                 "execution_outcome",
-                                "квитанция"
+                                "receipt"
                               ],
                               "additionalProperties": false,
                               "properties": [
@@ -31988,7 +31993,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                       "block_hash",
                                       "id",
                                       "outcome",
-                                      "доказательство"
+                                      "proof"
                                     ],
                                     "additionalProperties": false,
                                     "properties": [
@@ -32017,7 +32022,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                             "logs",
                                             "metadata",
                                             "receipt_ids",
-                                            "статус",
+                                            "status",
                                             "tokens_burnt"
                                           ],
                                           "additionalProperties": false,
@@ -32066,7 +32071,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                               }
                                             },
                                             {
-                                              "name": "статус",
+                                              "name": "status",
                                               "required": true,
                                               "schema": {
                                                 "oneOf": [
@@ -32138,7 +32143,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                         }
                                       },
                                       {
-                                        "name": "доказательство",
+                                        "name": "proof",
                                         "required": true,
                                         "schema": {
                                           "type": "array",
@@ -32154,7 +32159,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                   }
                                 },
                                 {
-                                  "name": "квитанция",
+                                  "name": "receipt",
                                   "required": true,
                                   "schema": {
                                     "type": "object",
@@ -32166,7 +32171,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                         "required": [
                                           "predecessor_id",
                                           "priority",
-                                          "квитанция",
+                                          "receipt",
                                           "receipt_id",
                                           "receiver_id"
                                         ],
@@ -32188,7 +32193,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                             }
                                           },
                                           {
-                                            "name": "квитанция",
+                                            "name": "receipt",
                                             "required": true,
                                             "schema": {
                                               "oneOf": [
@@ -32392,7 +32397,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "транзакция",
+                            "name": "transaction",
                             "required": true,
                             "schema": {
                               "type": "object",
@@ -32494,7 +32499,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                   "description": "Execution result paired with an optional receipt object.",
                   "required": [
                     "execution_outcome",
-                    "квитанция"
+                    "receipt"
                   ],
                   "additionalProperties": false,
                   "properties": [
@@ -32507,7 +32512,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                           "block_hash",
                           "id",
                           "outcome",
-                          "доказательство"
+                          "proof"
                         ],
                         "additionalProperties": false,
                         "properties": [
@@ -32536,7 +32541,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                 "logs",
                                 "metadata",
                                 "receipt_ids",
-                                "статус",
+                                "status",
                                 "tokens_burnt"
                               ],
                               "additionalProperties": false,
@@ -32585,7 +32590,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                   }
                                 },
                                 {
-                                  "name": "статус",
+                                  "name": "status",
                                   "required": true,
                                   "schema": {
                                     "oneOf": [
@@ -32657,7 +32662,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             }
                           },
                           {
-                            "name": "доказательство",
+                            "name": "proof",
                             "required": true,
                             "schema": {
                               "type": "array",
@@ -32673,7 +32678,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                       }
                     },
                     {
-                      "name": "квитанция",
+                      "name": "receipt",
                       "required": true,
                       "schema": {
                         "type": "object",
@@ -32685,7 +32690,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                             "required": [
                               "predecessor_id",
                               "priority",
-                              "квитанция",
+                              "receipt",
                               "receipt_id",
                               "receiver_id"
                             ],
@@ -32707,7 +32712,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
                                 }
                               },
                               {
-                                "name": "квитанция",
+                                "name": "receipt",
                                 "required": true,
                                 "schema": {
                                   "oneOf": [
@@ -33736,14 +33741,14 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 {
   "type": "object",
   "required": [
-    "блок",
+    "block",
     "block_txs",
     "block_receipts"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "блок",
+      "name": "block",
       "required": true,
       "schema": {
         "type": "object",
@@ -34341,12 +34346,12 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 {
   "type": "object",
   "required": [
-    "блоки"
+    "blocks"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "блоки",
+      "name": "blocks",
       "required": true,
       "schema": {
         "type": "array",
@@ -34588,13 +34593,13 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 {
   "type": "object",
   "required": [
-    "квитанция",
-    "транзакция"
+    "receipt",
+    "transaction"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "квитанция",
+      "name": "receipt",
       "required": true,
       "schema": {
         "type": "object",
@@ -34742,7 +34747,7 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
       }
     },
     {
-      "name": "транзакция",
+      "name": "transaction",
       "required": true,
       "schema": {
         "type": "object",
@@ -34844,12 +34849,12 @@ Resolve a receipt ID to the transaction hash and signer that produced it. Requir
 {
   "type": "object",
   "required": [
-    "транзакции"
+    "transactions"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "транзакции",
+      "name": "transactions",
       "required": true,
       "schema": {
         "type": "array",

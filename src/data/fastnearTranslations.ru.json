@@ -3829,7 +3829,7 @@
             "label": "Включить метаданные"
           },
           "keys": {
-            "description": "Полностью квалифицированные ключи в форме current_account_id/predecessor_id/ключ.",
+            "description": "Полностью квалифицированные ключи в форме `current_account_id/predecessor_id/key`.",
             "label": "Ключи"
           }
         },

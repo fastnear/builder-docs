@@ -106,12 +106,12 @@
 {
   "type": "object",
   "required": [
-    "блоки"
+    "blocks"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "блоки",
+      "name": "blocks",
       "required": true,
       "schema": {
         "type": "array",
