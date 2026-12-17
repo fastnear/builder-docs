@@ -513,7 +513,7 @@ yarn algolia:crawler:start
 5. Wait for the crawler task:
 
 ```bash
-yarn algolia:crawler:wait --task <taskId>
+yarn algolia:crawler:wait --task <taskId> --since <requestedAt>
 ```
 
 6. Verify relevance:
@@ -709,7 +709,7 @@ yarn algolia:crawler:sync
 yarn algolia:crawler:start
 
 # Wait for a crawler task
-yarn algolia:crawler:wait --task <taskId>
+yarn algolia:crawler:wait --task <taskId> --since <requestedAt>
 
 # Check live query quality
 yarn audit:algolia-relevance

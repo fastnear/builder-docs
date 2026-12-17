@@ -128,7 +128,7 @@ For live crawler/index maintenance after repo changes:
 yarn algolia:status
 yarn algolia:sync
 yarn algolia:crawler:start
-yarn algolia:crawler:wait --task <taskId>
+yarn algolia:crawler:wait --task <taskId> --since <requestedAt>
 yarn audit:algolia-relevance
 ```
 

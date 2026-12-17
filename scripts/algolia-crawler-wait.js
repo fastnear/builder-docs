@@ -5,9 +5,9 @@ const {
   waitForCrawlerTaskByArgs,
 } = require("./lib/algolia-crawler-control");
 
-function parseTaskId(argv) {
+function parseFlag(argv, flag) {
   for (let index = 0; index < argv.length; index += 1) {
-    if (argv[index] === "--task") {
+    if (argv[index] === flag) {
       return argv[index + 1] || "";
     }
   }
@@ -16,12 +16,15 @@ function parseTaskId(argv) {
 }
 
 async function run() {
-  const taskId = parseTaskId(process.argv.slice(2));
+  const argv = process.argv.slice(2);
+  const taskId = parseFlag(argv, "--task");
   if (!taskId) {
-    throw new Error("Missing required argument: --task <taskId>");
+    throw new Error("Missing required argument: --task <taskId> [--since <requestedAt>]");
   }
 
-  const waitResult = await waitForCrawlerTaskByArgs(taskId);
+  // `--since` is the "Requested at" time crawler:start prints.
+  const since = parseFlag(argv, "--since") || undefined;
+  const waitResult = await waitForCrawlerTaskByArgs(taskId, { since });
   printCrawlerWait(waitResult);
 }
 

@@ -55,7 +55,7 @@ yarn ci:locale-quality
 yarn algolia:status
 yarn algolia:sync
 yarn algolia:crawler:start
-yarn algolia:crawler:wait --task <taskId>
+yarn algolia:crawler:wait --task <taskId> --since <requestedAt>
 yarn algolia:inspect --query "view_account"
 yarn audit:indexing
 yarn audit:algolia-highlights
