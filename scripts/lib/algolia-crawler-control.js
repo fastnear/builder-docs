@@ -254,18 +254,40 @@ function isCrawlerRunPending(run) {
   return ["pending", "running", "started", "created"].includes(status);
 }
 
+// A crawl starts within seconds of `crawler:start` and can finish in about a
+// minute, often before `crawler:wait` launches. The wait used to accept only a
+// run that started after the wait itself, so it never saw such a run and sat
+// until its 45-minute timeout. It now anchors on when the crawl was requested
+// (`--since`, which crawler:start prints), less an allowance for skew between
+// this clock and Algolia's. Without --since it looks back a fixed window, so a
+// different crawl finished inside that window would be reported instead.
+const CRAWL_CLOCK_SKEW_MS = 2 * 60 * 1000;
+const CRAWL_DEFAULT_LOOKBACK_MS = 15 * 60 * 1000;
+
+function resolveCrawlStartedAfterMs({ since, nowMs = Date.now() } = {}) {
+  if (since) {
+    const sinceMs = Date.parse(since);
+    if (Number.isNaN(sinceMs)) {
+      throw new Error(`Invalid --since timestamp: ${since}`);
+    }
+    return sinceMs - CRAWL_CLOCK_SKEW_MS;
+  }
+
+  return nowMs - CRAWL_DEFAULT_LOOKBACK_MS;
+}
+
+function crawlRunStartedAfter(run, startedAfterMs) {
+  const runStartedAt = run?.crawlStartedAt ? new Date(run.crawlStartedAt).getTime() : 0;
+  return runStartedAt >= (startedAfterMs || 0);
+}
+
 async function waitForCrawlerReindexCompletion(env, crawlerId, { startedAfterMs, intervalMs = 5000, timeoutMs = 45 * 60 * 1000 } = {}) {
   const deadline = Date.now() + timeoutMs;
   let sawMatchingRun = false;
 
   while (Date.now() < deadline) {
     const state = await getCrawlerState();
-    const latestRunStartedAt = state.latestRun?.crawlStartedAt
-      ? new Date(state.latestRun.crawlStartedAt).getTime()
-      : 0;
-    const latestRunMatches = latestRunStartedAt >= (startedAfterMs || 0);
-
-    if (latestRunMatches) {
+    if (crawlRunStartedAfter(state.latestRun, startedAfterMs)) {
       sawMatchingRun = true;
     }
 
@@ -329,6 +351,7 @@ async function startCrawler() {
     throw new Error(`Crawler ${state.crawlerId} is already reindexing`);
   }
 
+  const requestedAt = new Date().toISOString();
   const response = await crawlerApiRequest(state.env, `/crawlers/${state.crawlerId}/reindex`, {
     method: "POST",
   });
@@ -339,14 +362,15 @@ async function startCrawler() {
 
   return {
     crawlerId: state.crawlerId,
+    requestedAt,
     taskId,
   };
 }
 
-async function waitForCrawlerTaskByArgs(taskId) {
+async function waitForCrawlerTaskByArgs(taskId, { since } = {}) {
+  const startedAfterMs = resolveCrawlStartedAfterMs({ since });
   const env = getCrawlerEnv();
   const crawlerId = await resolveCrawlerId(env);
-  const startedAfterMs = Date.now();
   await waitForCrawlerTask(env, crawlerId, taskId);
   const completedRun = await waitForCrawlerReindexCompletion(env, crawlerId, {
     startedAfterMs,
@@ -363,6 +387,10 @@ function printCrawlerStart(startResult) {
   logSection("Started Algolia Crawl");
   console.log(`- Crawler ID: ${startResult.crawlerId}`);
   console.log(`- Task ID: ${startResult.taskId}`);
+  console.log(`- Requested at: ${startResult.requestedAt}`);
+  console.log(
+    `- Wait with: yarn algolia:crawler:wait --task ${startResult.taskId} --since ${startResult.requestedAt}`
+  );
 }
 
 function printCrawlerWait(waitResult) {
@@ -377,11 +405,13 @@ function printCrawlerWait(waitResult) {
 }
 
 module.exports = {
+  crawlRunStartedAfter,
   getCrawlerState,
   printCrawlerStart,
   printCrawlerState,
   printCrawlerSync,
   printCrawlerWait,
+  resolveCrawlStartedAfterMs,
   startCrawler,
   syncCrawlerConfig,
   waitForCrawlerTaskByArgs,

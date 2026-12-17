@@ -179,7 +179,7 @@ yarn submit:indexnow:dry-run
 
 `yarn algolia:sync` applies the repo-owned crawler configuration, including `index-settings.json` via `initialIndexSettings`, without starting a crawl.
 
-`yarn algolia:crawler:start` starts a crawl and prints the returned crawler task ID. Follow it with `yarn algolia:crawler:wait --task <taskId>` to wait for completion and print the latest crawl summary.
+`yarn algolia:crawler:start` starts a crawl and prints the returned crawler task ID, the time it was requested, and the matching wait command: `yarn algolia:crawler:wait --task <taskId> --since <requestedAt>` waits for completion and prints the latest crawl summary. A crawl can finish in about a minute, before the wait launches; `--since` is what lets the wait recognize it. Without it, the wait accepts any crawl from the last 15 minutes.
 
 `yarn algolia:inspect --query "view_account"` prints grouped live hits and the retrievable metadata fields so you can inspect candidates like `surface`, `family`, `page_type`, `transport`, `operation_id`, and `canonical_target`.
 

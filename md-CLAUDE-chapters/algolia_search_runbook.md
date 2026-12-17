@@ -154,7 +154,7 @@ Started Algolia Crawl
 Run:
 
 ```bash
-yarn algolia:crawler:wait --task <taskId>
+yarn algolia:crawler:wait --task <taskId> --since <requestedAt>
 ```
 
 Expected result:
@@ -196,7 +196,7 @@ yarn audit:indexing
 yarn algolia:sync
 yarn algolia:crawler:sync
 yarn algolia:crawler:start
-yarn algolia:crawler:wait --task <taskId>
+yarn algolia:crawler:wait --task <taskId> --since <requestedAt>
 ```
 
 ### When to use which command
@@ -562,7 +562,7 @@ If the results still lag, give the index a minute and rerun the audit.
 yarn audit:indexing
 yarn algolia:crawler:sync
 yarn algolia:crawler:start
-yarn algolia:crawler:wait --task <taskId>
+yarn algolia:crawler:wait --task <taskId> --since <requestedAt>
 yarn audit:algolia-relevance
 ```
 
@@ -614,7 +614,7 @@ yarn audit:indexing
 yarn algolia:status
 yarn algolia:sync
 yarn algolia:crawler:start
-yarn algolia:crawler:wait --task <taskId>
+yarn algolia:crawler:wait --task <taskId> --since <requestedAt>
 yarn audit:algolia-relevance
 ```
 
