@@ -59,10 +59,7 @@
                     ]
                   },
                   "params": {
-                    "type": [
-                      "object",
-                      "null"
-                    ],
+                    "type": "object",
                     "properties": {
                       "block_id": {
                         "oneOf": [

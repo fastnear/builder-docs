@@ -345,6 +345,26 @@
             }
           },
           {
+            "name": "ecc_pool_size_share",
+            "required": false,
+            "schema": {
+              "type": "array",
+              "description": "The share of the size limit of the transaction pool that ECCs may fill. Zero keeps ECCs out\nof the pool.",
+              "items": {
+                "type": "integer",
+                "format": "int32"
+              }
+            }
+          },
+          {
+            "name": "ecc_time_share",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "description": "The share of `produce_chunk_add_transactions_time_limit` that ECCs may take when a chunk is\nproduced. Signed transactions go first, and ECCs get what they leave of the limit, but no\nmore than this share of it. If there is no time limit, the share is of the default one.\nZero keeps ECCs out of chunks."
+            }
+          },
+          {
             "name": "enable_early_prepare_transactions",
             "required": false,
             "schema": {
@@ -923,18 +943,6 @@
               "nullable": true,
               "description": "Верхняя граница размера состояния контракта в байтах, при котором оно ещё доступно для просмотра. None — без ограничения",
               "format": "uint64"
-            }
-          },
-          {
-            "name": "ttl_account_id_router",
-            "required": false,
-            "schema": {
-              "type": "array",
-              "description": "Time to persist Accounts Id in the router without removing them.",
-              "items": {
-                "type": "integer",
-                "format": "uint64"
-              }
             }
           },
           {

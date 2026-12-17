@@ -167,6 +167,7 @@
             "schema": {
               "type": "object",
               "nullable": true,
+              "description": "Information about last blocks, network, epoch and chain & chunk info.",
               "required": [
                 "network_info",
                 "sync_status",

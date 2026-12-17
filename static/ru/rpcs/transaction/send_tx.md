@@ -55,7 +55,8 @@
 }
 ```
 ### Входные данные
-- `signed_tx_base64` (body, обязательный, string): Подписанная транзакция в кодировке Base64. Сгенерируйте новый подписанный пакет данных для подписывающего аккаунта непосредственно перед отправкой или запросом статуса.
+- `external_call_base64` (body, string): Внешний вызов контракта (ECC) в кодировке Base64; передаётся вместо `signed_tx_base64`.
+- `signed_tx_base64` (body, string): Подписанная транзакция в кодировке Base64. Сгенерируйте новый подписанный пакет данных для подписывающего аккаунта непосредственно перед отправкой или запросом статуса. Передайте ровно одно из двух полей: это или `external_call_base64`.
 - `wait_until` (body, string): Желаемый уровень гарантии статуса исполнения.
 ### Схема запроса
 ```json
@@ -101,16 +102,25 @@
       "required": true,
       "schema": {
         "type": "object",
-        "required": [
-          "signed_tx_base64"
-        ],
+        "description": "В запросе подписанная транзакция передаётся в `signed_tx_base64`, а ECC — в `external_call_base64`, поэтому запросы с подписанной транзакцией выглядят так же, как до появления ECC.",
         "properties": [
           {
-            "name": "signed_tx_base64",
-            "required": true,
+            "name": "external_call_base64",
+            "required": false,
             "schema": {
               "type": "string",
-              "description": "Подписанная транзакция в кодировке Base64"
+              "nullable": true,
+              "description": "Внешний вызов контракта (ECC) в кодировке Base64; передаётся вместо `signed_tx_base64`.",
+              "format": "byte"
+            }
+          },
+          {
+            "name": "signed_tx_base64",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "nullable": true,
+              "description": "Подписанная транзакция в кодировке Base64. Передайте ровно одно из двух полей: это или `external_call_base64`."
             }
           },
           {
@@ -233,7 +243,7 @@
             "required": false,
             "schema": {
               "type": "object",
-              "description": "Подписанная транзакция"
+              "description": "Транзакция: подписанная или внешний вызов контракта."
             }
           },
           {
@@ -241,7 +251,7 @@
             "required": false,
             "schema": {
               "type": "object",
-              "description": "Результат исполнения подписанной транзакции."
+              "description": "Результат исполнения транзакции."
             }
           }
         ]

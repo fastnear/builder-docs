@@ -102,7 +102,6 @@
       "required": true,
       "schema": {
         "type": "object",
-        "nullable": true,
         "required": [
           "block_id",
           "shard_id"

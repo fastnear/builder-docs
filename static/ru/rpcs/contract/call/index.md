@@ -64,6 +64,7 @@
 - `account_id` (body, обязательный, string): ID аккаунта NEAR.
 - `args_base64` (body, обязательный, string): Сырые аргументы метода в кодировке Base64. Контракты, работающие с JSON, обычно ожидают UTF-8-байты JSON-полезной нагрузки; пример `e30=` соответствует `{}`.
 - `method_name` (body, обязательный, string): Имя view-метода контракта.
+- `state_init` (body, object | object): Вызов выполняется так, будто это начальное состояние уже установлено, если у аккаунта ещё нет своего состояния.
 ### Схема запроса
 ```json
 {
@@ -147,6 +148,74 @@
               "type": "string",
               "enum": [
                 "call_function"
+              ]
+            }
+          },
+          {
+            "name": "state_init",
+            "required": false,
+            "schema": {
+              "description": "Вызов выполняется так, будто это начальное состояние уже установлено, если у аккаунта ещё нет своего состояния.",
+              "oneOf": [
+                {
+                  "type": "object",
+                  "required": [
+                    "deterministic"
+                  ],
+                  "properties": [
+                    {
+                      "name": "deterministic",
+                      "required": true,
+                      "schema": {
+                        "type": "object",
+                        "required": [
+                          "код",
+                          "data"
+                        ],
+                        "properties": [
+                          {
+                            "name": "код",
+                            "required": true,
+                            "schema": {
+                              "type": "object",
+                              "description": "Код глобального контракта: `{ \"hash\": \"<base58 code hash>\" }` или `{ \"account_id\": \"<account>\" }`."
+                            }
+                          },
+                          {
+                            "name": "data",
+                            "required": true,
+                            "schema": {
+                              "type": "object",
+                              "description": "Начальные записи хранилища: ключи и значения в кодировке Base64.",
+                              "additionalProperties": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "object",
+                  "required": [
+                    "universal"
+                  ],
+                  "properties": [
+                    {
+                      "name": "universal",
+                      "required": true,
+                      "schema": {
+                        "type": "string",
+                        "description": "Универсальное начальное состояние, сериализованное в Borsh, в кодировке Base64."
+                      }
+                    }
+                  ]
+                },
+                {
+                  "nullable": true
+                }
               ]
             }
           },

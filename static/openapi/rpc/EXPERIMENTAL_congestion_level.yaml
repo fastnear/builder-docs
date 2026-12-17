@@ -42,9 +42,7 @@ paths:
                   enum:
                     - EXPERIMENTAL_congestion_level
                 params:
-                  type:
-                    - object
-                    - "null"
+                  type: object
                   properties:
                     block_id:
                       oneOf:

@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "NEAR Protocol RPC: Send transaction asynchronously",
-    "description": "Broadcast a base64-encoded `SignedTransaction`; returns the transaction hash without awaiting inclusion or execution. Example payloads are placeholders and cannot be replayed.",
+    "description": "Broadcast a base64-encoded `SignedTransaction`; returns the transaction hash (`null` for an external contract call) without awaiting inclusion or execution. Example payloads are placeholders and cannot be replayed.",
     "version": "1.0.0"
   },
   "servers": [
@@ -28,7 +28,7 @@
       "post": {
         "operationId": "broadcast_tx_async",
         "summary": "Send transaction asynchronously",
-        "description": "Broadcast a base64-encoded `SignedTransaction`; returns the transaction hash without awaiting inclusion or execution. Example payloads are placeholders and cannot be replayed.",
+        "description": "Broadcast a base64-encoded `SignedTransaction`; returns the transaction hash (`null` for an external contract call) without awaiting inclusion or execution. Example payloads are placeholders and cannot be replayed.",
         "requestBody": {
           "required": true,
           "content": {
@@ -60,10 +60,22 @@
                   },
                   "params": {
                     "type": "object",
+                    "description": "On the wire, a signed transaction goes in `signed_tx_base64` and an ECC in\n`external_call_base64`, so requests with a signed transaction look as they did before ECCs.",
                     "properties": {
+                      "external_call_base64": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "format": "byte",
+                        "description": "Base64-encoded external contract call (ECC), sent instead of `signed_tx_base64`."
+                      },
                       "signed_tx_base64": {
-                        "type": "string",
-                        "description": "Base64-encoded signed transaction"
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Base64-encoded signed transaction. Send exactly one of this and `external_call_base64`."
                       },
                       "wait_until": {
                         "type": "string",
@@ -78,10 +90,7 @@
                         "description": "Desired level of execution status guarantee",
                         "default": "EXECUTED_OPTIMISTIC"
                       }
-                    },
-                    "required": [
-                      "signed_tx_base64"
-                    ]
+                    }
                   }
                 }
               },
@@ -186,7 +195,10 @@
             ]
           },
           "result": {
-            "type": "string",
+            "type": [
+              "string",
+              "null"
+            ],
             "description": "Base58-encoded hash"
           },
           "error": {

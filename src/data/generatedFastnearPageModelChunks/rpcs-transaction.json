@@ -1047,7 +1047,7 @@
                     "required": false,
                     "schema": {
                       "type": "object",
-                      "description": "Signed Transaction"
+                      "description": "The transaction, signed or an external call."
                     }
                   },
                   {
@@ -1055,7 +1055,7 @@
                     "required": false,
                     "schema": {
                       "type": "object",
-                      "description": "The execution outcome of the signed transaction."
+                      "description": "The execution outcome of the transaction."
                     }
                   }
                 ]
@@ -1135,7 +1135,7 @@
   {
     "canonicalPath": "/rpcs/transaction/broadcast_tx_async",
     "info": {
-      "description": "Broadcast a base64-encoded `SignedTransaction`; returns the transaction hash without awaiting inclusion or execution. Example payloads are placeholders and cannot be replayed.",
+      "description": "Broadcast a base64-encoded `SignedTransaction`; returns the transaction hash (`null` for an external contract call) without awaiting inclusion or execution. Example payloads are placeholders and cannot be replayed.",
       "operationId": "broadcast_tx_async",
       "summary": "Send transaction asynchronously",
       "title": "NEAR Protocol RPC: Send transaction asynchronously",
@@ -1146,14 +1146,28 @@
       "defaultId": "fastnear",
       "fields": [
         {
-          "description": "Base64-encoded signed transaction",
+          "description": "Base64-encoded external contract call (ECC), sent instead of `signed_tx_base64`.",
+          "label": "External Call Base64",
+          "location": "body",
+          "name": "external_call_base64",
+          "required": false,
+          "schema": {
+            "type": "string",
+            "nullable": true,
+            "description": "Base64-encoded external contract call (ECC), sent instead of `signed_tx_base64`.",
+            "format": "byte"
+          }
+        },
+        {
+          "description": "Base64-encoded signed transaction. Send exactly one of this and `external_call_base64`.",
           "label": "Signed Tx Base64",
           "location": "body",
           "name": "signed_tx_base64",
-          "required": true,
+          "required": false,
           "schema": {
             "type": "string",
-            "description": "Base64-encoded signed transaction"
+            "nullable": true,
+            "description": "Base64-encoded signed transaction. Send exactly one of this and `external_call_base64`."
           }
         },
         {
@@ -1253,16 +1267,25 @@
             "required": true,
             "schema": {
               "type": "object",
-              "required": [
-                "signed_tx_base64"
-              ],
+              "description": "On the wire, a signed transaction goes in `signed_tx_base64` and an ECC in\n`external_call_base64`, so requests with a signed transaction look as they did before ECCs.",
               "properties": [
                 {
-                  "name": "signed_tx_base64",
-                  "required": true,
+                  "name": "external_call_base64",
+                  "required": false,
                   "schema": {
                     "type": "string",
-                    "description": "Base64-encoded signed transaction"
+                    "nullable": true,
+                    "description": "Base64-encoded external contract call (ECC), sent instead of `signed_tx_base64`.",
+                    "format": "byte"
+                  }
+                },
+                {
+                  "name": "signed_tx_base64",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true,
+                    "description": "Base64-encoded signed transaction. Send exactly one of this and `external_call_base64`."
                   }
                 },
                 {
@@ -1373,6 +1396,7 @@
               "required": false,
               "schema": {
                 "type": "string",
+                "nullable": true,
                 "description": "Base58-encoded hash"
               }
             },
@@ -1461,14 +1485,28 @@
       "defaultId": "fastnear",
       "fields": [
         {
-          "description": "Base64-encoded signed transaction",
+          "description": "Base64-encoded external contract call (ECC), sent instead of `signed_tx_base64`.",
+          "label": "External Call Base64",
+          "location": "body",
+          "name": "external_call_base64",
+          "required": false,
+          "schema": {
+            "type": "string",
+            "nullable": true,
+            "description": "Base64-encoded external contract call (ECC), sent instead of `signed_tx_base64`.",
+            "format": "byte"
+          }
+        },
+        {
+          "description": "Base64-encoded signed transaction. Send exactly one of this and `external_call_base64`.",
           "label": "Signed Tx Base64",
           "location": "body",
           "name": "signed_tx_base64",
-          "required": true,
+          "required": false,
           "schema": {
             "type": "string",
-            "description": "Base64-encoded signed transaction"
+            "nullable": true,
+            "description": "Base64-encoded signed transaction. Send exactly one of this and `external_call_base64`."
           }
         },
         {
@@ -1568,16 +1606,25 @@
             "required": true,
             "schema": {
               "type": "object",
-              "required": [
-                "signed_tx_base64"
-              ],
+              "description": "On the wire, a signed transaction goes in `signed_tx_base64` and an ECC in\n`external_call_base64`, so requests with a signed transaction look as they did before ECCs.",
               "properties": [
                 {
-                  "name": "signed_tx_base64",
-                  "required": true,
+                  "name": "external_call_base64",
+                  "required": false,
                   "schema": {
                     "type": "string",
-                    "description": "Base64-encoded signed transaction"
+                    "nullable": true,
+                    "description": "Base64-encoded external contract call (ECC), sent instead of `signed_tx_base64`.",
+                    "format": "byte"
+                  }
+                },
+                {
+                  "name": "signed_tx_base64",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true,
+                    "description": "Base64-encoded signed transaction. Send exactly one of this and `external_call_base64`."
                   }
                 },
                 {
@@ -1743,7 +1790,7 @@
                     "required": false,
                     "schema": {
                       "type": "object",
-                      "description": "Signed Transaction"
+                      "description": "The transaction, signed or an external call."
                     }
                   },
                   {
@@ -1751,7 +1798,7 @@
                     "required": false,
                     "schema": {
                       "type": "object",
-                      "description": "The execution outcome of the signed transaction."
+                      "description": "The execution outcome of the transaction."
                     }
                   }
                 ]
@@ -1842,14 +1889,28 @@
       "defaultId": "fastnear",
       "fields": [
         {
-          "description": "Base64-encoded signed transaction",
+          "description": "Base64-encoded external contract call (ECC), sent instead of `signed_tx_base64`.",
+          "label": "External Call Base64",
+          "location": "body",
+          "name": "external_call_base64",
+          "required": false,
+          "schema": {
+            "type": "string",
+            "nullable": true,
+            "description": "Base64-encoded external contract call (ECC), sent instead of `signed_tx_base64`.",
+            "format": "byte"
+          }
+        },
+        {
+          "description": "Base64-encoded signed transaction. Send exactly one of this and `external_call_base64`.",
           "label": "Signed Tx Base64",
           "location": "body",
           "name": "signed_tx_base64",
-          "required": true,
+          "required": false,
           "schema": {
             "type": "string",
-            "description": "Base64-encoded signed transaction"
+            "nullable": true,
+            "description": "Base64-encoded signed transaction. Send exactly one of this and `external_call_base64`."
           }
         },
         {
@@ -1951,16 +2012,25 @@
             "required": true,
             "schema": {
               "type": "object",
-              "required": [
-                "signed_tx_base64"
-              ],
+              "description": "On the wire, a signed transaction goes in `signed_tx_base64` and an ECC in\n`external_call_base64`, so requests with a signed transaction look as they did before ECCs.",
               "properties": [
                 {
-                  "name": "signed_tx_base64",
-                  "required": true,
+                  "name": "external_call_base64",
+                  "required": false,
                   "schema": {
                     "type": "string",
-                    "description": "Base64-encoded signed transaction"
+                    "nullable": true,
+                    "description": "Base64-encoded external contract call (ECC), sent instead of `signed_tx_base64`.",
+                    "format": "byte"
+                  }
+                },
+                {
+                  "name": "signed_tx_base64",
+                  "required": false,
+                  "schema": {
+                    "type": "string",
+                    "nullable": true,
+                    "description": "Base64-encoded signed transaction. Send exactly one of this and `external_call_base64`."
                   }
                 },
                 {
@@ -2128,7 +2198,7 @@
                     "required": false,
                     "schema": {
                       "type": "object",
-                      "description": "Signed Transaction"
+                      "description": "The transaction, signed or an external call."
                     }
                   },
                   {
@@ -2136,7 +2206,7 @@
                     "required": false,
                     "schema": {
                       "type": "object",
-                      "description": "The execution outcome of the signed transaction."
+                      "description": "The execution outcome of the transaction."
                     }
                   }
                 ]
@@ -2552,7 +2622,7 @@
                     "required": false,
                     "schema": {
                       "type": "object",
-                      "description": "Signed Transaction"
+                      "description": "The transaction, signed or an external call."
                     }
                   },
                   {
@@ -2560,7 +2630,7 @@
                     "required": false,
                     "schema": {
                       "type": "object",
-                      "description": "The execution outcome of the signed transaction."
+                      "description": "The execution outcome of the transaction."
                     }
                   }
                 ]
@@ -2976,7 +3046,7 @@
                     "required": false,
                     "schema": {
                       "type": "object",
-                      "description": "Signed Transaction"
+                      "description": "The transaction, signed or an external call."
                     }
                   },
                   {
@@ -2984,7 +3054,7 @@
                     "required": false,
                     "schema": {
                       "type": "object",
-                      "description": "The execution outcome of the signed transaction."
+                      "description": "The execution outcome of the transaction."
                     }
                   }
                 ]

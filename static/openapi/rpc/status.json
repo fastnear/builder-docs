@@ -208,7 +208,8 @@
                   "current_head_status",
                   "current_header_head_status",
                   "block_production_delay_millis"
-                ]
+                ],
+                "description": "Information about last blocks, network, epoch and chain & chunk info."
               },
               "genesis_hash": {
                 "type": "string",

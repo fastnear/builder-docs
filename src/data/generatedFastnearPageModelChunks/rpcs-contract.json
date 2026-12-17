@@ -44,6 +44,77 @@
             "type": "string",
             "description": "Name of the contract view method to invoke."
           }
+        },
+        {
+          "description": "Runs the call as if this were installed, unless the account already has its state.",
+          "label": "State Init",
+          "location": "body",
+          "name": "state_init",
+          "required": false,
+          "schema": {
+            "description": "Runs the call as if this were installed, unless the account already has its state.",
+            "oneOf": [
+              {
+                "type": "object",
+                "required": [
+                  "deterministic"
+                ],
+                "properties": [
+                  {
+                    "name": "deterministic",
+                    "required": true,
+                    "schema": {
+                      "type": "object",
+                      "required": [
+                        "code",
+                        "data"
+                      ],
+                      "properties": [
+                        {
+                          "name": "code",
+                          "required": true,
+                          "schema": {
+                            "type": "object",
+                            "description": "Global contract code, by `{ \"hash\": \"<base58 code hash>\" }` or `{ \"account_id\": \"<account>\" }`."
+                          }
+                        },
+                        {
+                          "name": "data",
+                          "required": true,
+                          "schema": {
+                            "type": "object",
+                            "description": "Initial storage entries: base64 key to base64 value.",
+                            "additionalProperties": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "object",
+                "required": [
+                  "universal"
+                ],
+                "properties": [
+                  {
+                    "name": "universal",
+                    "required": true,
+                    "schema": {
+                      "type": "string",
+                      "description": "Base64 of the borsh-serialized universal state init."
+                    }
+                  }
+                ]
+              },
+              {
+                "nullable": true
+              }
+            ]
+          }
         }
       ],
       "kind": "rpc-call-function",
@@ -166,6 +237,74 @@
                     "type": "string",
                     "enum": [
                       "call_function"
+                    ]
+                  }
+                },
+                {
+                  "name": "state_init",
+                  "required": false,
+                  "schema": {
+                    "description": "Runs the call as if this were installed, unless the account already has its state.",
+                    "oneOf": [
+                      {
+                        "type": "object",
+                        "required": [
+                          "deterministic"
+                        ],
+                        "properties": [
+                          {
+                            "name": "deterministic",
+                            "required": true,
+                            "schema": {
+                              "type": "object",
+                              "required": [
+                                "code",
+                                "data"
+                              ],
+                              "properties": [
+                                {
+                                  "name": "code",
+                                  "required": true,
+                                  "schema": {
+                                    "type": "object",
+                                    "description": "Global contract code, by `{ \"hash\": \"<base58 code hash>\" }` or `{ \"account_id\": \"<account>\" }`."
+                                  }
+                                },
+                                {
+                                  "name": "data",
+                                  "required": true,
+                                  "schema": {
+                                    "type": "object",
+                                    "description": "Initial storage entries: base64 key to base64 value.",
+                                    "additionalProperties": {
+                                      "type": "string"
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "required": [
+                          "universal"
+                        ],
+                        "properties": [
+                          {
+                            "name": "universal",
+                            "required": true,
+                            "schema": {
+                              "type": "string",
+                              "description": "Base64 of the borsh-serialized universal state init."
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "nullable": true
+                      }
                     ]
                   }
                 },
