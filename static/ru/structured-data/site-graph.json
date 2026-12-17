@@ -3595,7 +3595,7 @@
     {
       "authSummary": "Bearer token via Authorization header; API key via query apiKey",
       "canonicalPath": "/ru/rpcs/transaction/broadcast_tx_async",
-      "description": "Отправьте свежеподписанную транзакцию и сразу получите её хеш, без ожидания исполнения. Примеры по умолчанию служат только для иллюстрации и не являются повторно используемыми подписанными пакетами данных.",
+      "description": "Отправьте свежеподписанную транзакцию и сразу получите её хеш (для внешнего вызова контракта — `null`), без ожидания исполнения. Примеры по умолчанию служат только для иллюстрации и не являются повторно используемыми подписанными пакетами данных.",
       "docsPath": "/ru/rpc/transaction/broadcast-tx-async",
       "familyId": "rpc-transaction",
       "headline": "NEAR Protocol RPC: Send transaction asynchronously",

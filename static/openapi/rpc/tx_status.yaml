@@ -155,10 +155,10 @@ components:
               description: One of multiple possible types
             transaction:
               type: object
-              description: Signed Transaction
+              description: The transaction, signed or an external call.
             transaction_outcome:
               type: object
-              description: The execution outcome of the signed transaction.
+              description: The execution outcome of the transaction.
           required:
             - final_execution_status
         error:

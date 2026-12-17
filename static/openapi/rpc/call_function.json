@@ -79,6 +79,54 @@
                           "call_function"
                         ]
                       },
+                      "state_init": {
+                        "oneOf": [
+                          {
+                            "type": "object",
+                            "required": [
+                              "deterministic"
+                            ],
+                            "properties": {
+                              "deterministic": {
+                                "type": "object",
+                                "required": [
+                                  "code",
+                                  "data"
+                                ],
+                                "properties": {
+                                  "code": {
+                                    "type": "object",
+                                    "description": "Global contract code, by `{ \"hash\": \"<base58 code hash>\" }` or `{ \"account_id\": \"<account>\" }`."
+                                  },
+                                  "data": {
+                                    "type": "object",
+                                    "additionalProperties": {
+                                      "type": "string"
+                                    },
+                                    "description": "Initial storage entries: base64 key to base64 value."
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "type": "object",
+                            "required": [
+                              "universal"
+                            ],
+                            "properties": {
+                              "universal": {
+                                "type": "string",
+                                "description": "Base64 of the borsh-serialized universal state init."
+                              }
+                            }
+                          },
+                          {
+                            "type": "null"
+                          }
+                        ],
+                        "description": "Runs the call as if this were installed, unless the account already has its state."
+                      },
                       "finality": {
                         "type": "string",
                         "enum": [

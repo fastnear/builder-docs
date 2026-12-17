@@ -60,10 +60,22 @@
                   },
                   "params": {
                     "type": "object",
+                    "description": "On the wire, a signed transaction goes in `signed_tx_base64` and an ECC in\n`external_call_base64`, so requests with a signed transaction look as they did before ECCs.",
                     "properties": {
+                      "external_call_base64": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "format": "byte",
+                        "description": "Base64-encoded external contract call (ECC), sent instead of `signed_tx_base64`."
+                      },
                       "signed_tx_base64": {
-                        "type": "string",
-                        "description": "Base64-encoded signed transaction"
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "description": "Base64-encoded signed transaction. Send exactly one of this and `external_call_base64`."
                       },
                       "wait_until": {
                         "type": "string",
@@ -78,10 +90,7 @@
                         "description": "Desired level of execution status guarantee",
                         "default": "EXECUTED_OPTIMISTIC"
                       }
-                    },
-                    "required": [
-                      "signed_tx_base64"
-                    ]
+                    }
                   }
                 }
               },
@@ -222,11 +231,11 @@
               },
               "transaction": {
                 "type": "object",
-                "description": "Signed Transaction"
+                "description": "The transaction, signed or an external call."
               },
               "transaction_outcome": {
                 "type": "object",
-                "description": "The execution outcome of the signed transaction."
+                "description": "The execution outcome of the transaction."
               }
             },
             "required": [

@@ -1258,14 +1258,14 @@
   "metadata": {
     "nearcoreSource": {
       "branch": "HEAD",
-      "commitSha": "0ad2bdb2630e85bbacecab2a3b77072c78b46bc6",
+      "commitSha": "0ab5f38eaba841d355dcba4d4878ed5492eb894f",
       "dirty": false,
-      "generatedAt": "2026-11-12T23:14:24.244Z",
-      "releaseUrl": "https://github.com/near/nearcore/releases/tag/2.14.1",
-      "repoRoot": "../nearcore-2.14.1",
+      "generatedAt": "2026-12-17T20:14:08.687Z",
+      "releaseUrl": "https://github.com/near/nearcore/releases/tag/2.15.1",
+      "repoRoot": "../nearcore-2.15.1",
       "repoUrl": "https://github.com/near/nearcore",
-      "specPath": "../nearcore-2.14.1/chain/jsonrpc/openapi/openapi.json",
-      "tag": "2.14.1",
+      "specPath": "../nearcore-2.15.1/chain/jsonrpc/openapi/openapi.json",
+      "tag": "2.15.1",
       "tagSource": "exact"
     }
   },
@@ -3304,7 +3304,7 @@
     {
       "authSummary": "Bearer token via Authorization header; API key via query apiKey",
       "canonicalPath": "/rpcs/transaction/broadcast_tx_async",
-      "description": "Broadcast a base64-encoded `SignedTransaction`; returns the transaction hash without awaiting inclusion or execution. Example payloads are placeholders and cannot be replayed.",
+      "description": "Broadcast a base64-encoded `SignedTransaction`; returns the transaction hash (`null` for an external contract call) without awaiting inclusion or execution. Example payloads are placeholders and cannot be replayed.",
       "docsPath": "/rpc/transaction/broadcast-tx-async",
       "familyId": "rpc-transaction",
       "headline": "NEAR Protocol RPC: Send transaction asynchronously",

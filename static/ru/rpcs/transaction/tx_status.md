@@ -248,7 +248,7 @@
             "required": false,
             "schema": {
               "type": "object",
-              "description": "Подписанная транзакция"
+              "description": "Транзакция: подписанная или внешний вызов контракта."
             }
           },
           {
@@ -256,7 +256,7 @@
             "required": false,
             "schema": {
               "type": "object",
-              "description": "Результат исполнения подписанной транзакции."
+              "description": "Результат исполнения транзакции."
             }
           }
         ]

@@ -426,6 +426,31 @@
                   }
                 },
                 {
+                  "name": "external_calls_config",
+                  "required": false,
+                  "schema": {
+                    "type": "object",
+                    "description": "Limits on external contract calls, per call and per chunk.",
+                    "default": {
+                      "chunk_compute_share": [
+                        0,
+                        1
+                      ],
+                      "chunk_storage_proof_share": [
+                        0,
+                        1
+                      ],
+                      "chunk_transactions_size_share": [
+                        0,
+                        1
+                      ],
+                      "max_call_recorded_size": 0,
+                      "max_call_size": 0,
+                      "max_calls_per_chunk": 0
+                    }
+                  }
+                },
+                {
                   "name": "min_gas_purchase_price",
                   "required": false,
                   "schema": {

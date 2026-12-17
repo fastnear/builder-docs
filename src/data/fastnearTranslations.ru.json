@@ -410,6 +410,10 @@
           "method_name": {
             "description": "Имя view-метода контракта.",
             "label": "Имя метода"
+          },
+          "state_init": {
+            "description": "Вызов выполняется так, будто это начальное состояние уже установлено, если у аккаунта ещё нет своего состояния.",
+            "label": "Начальное состояние"
           }
         },
         "networks": {
@@ -1862,14 +1866,18 @@
         }
       },
       "info": {
-        "description": "Отправьте свежеподписанную транзакцию и сразу получите её хеш, без ожидания исполнения. Примеры по умолчанию служат только для иллюстрации и не являются повторно используемыми подписанными пакетами данных.",
+        "description": "Отправьте свежеподписанную транзакцию и сразу получите её хеш (для внешнего вызова контракта — `null`), без ожидания исполнения. Примеры по умолчанию служат только для иллюстрации и не являются повторно используемыми подписанными пакетами данных.",
         "summary": "Отправить транзакцию асинхронно",
         "title": "RPC протокола NEAR: Отправка транзакции (асинхронно)"
       },
       "interaction": {
         "fields": {
+          "external_call_base64": {
+            "description": "Внешний вызов контракта (ECC) в кодировке Base64; передаётся вместо `signed_tx_base64`.",
+            "label": "Внешний вызов (Base64)"
+          },
           "signed_tx_base64": {
-            "description": "Подписанная транзакция в кодировке Base64. Сгенерируйте новый подписанный пакет данных для подписывающего аккаунта непосредственно перед отправкой или запросом статуса.",
+            "description": "Подписанная транзакция в кодировке Base64. Сгенерируйте новый подписанный пакет данных для подписывающего аккаунта непосредственно перед отправкой или запросом статуса. Передайте ровно одно из двух полей: это или `external_call_base64`.",
             "label": "Подписанная транзакция (Base64)"
           },
           "wait_until": {
@@ -1926,8 +1934,12 @@
       },
       "interaction": {
         "fields": {
+          "external_call_base64": {
+            "description": "Внешний вызов контракта (ECC) в кодировке Base64; передаётся вместо `signed_tx_base64`.",
+            "label": "Внешний вызов (Base64)"
+          },
           "signed_tx_base64": {
-            "description": "Подписанная транзакция в кодировке Base64. Сгенерируйте новый подписанный пакет данных для подписывающего аккаунта непосредственно перед отправкой или запросом статуса.",
+            "description": "Подписанная транзакция в кодировке Base64. Сгенерируйте новый подписанный пакет данных для подписывающего аккаунта непосредственно перед отправкой или запросом статуса. Передайте ровно одно из двух полей: это или `external_call_base64`.",
             "label": "Подписанная транзакция (Base64)"
           },
           "wait_until": {
@@ -1984,8 +1996,12 @@
       },
       "interaction": {
         "fields": {
+          "external_call_base64": {
+            "description": "Внешний вызов контракта (ECC) в кодировке Base64; передаётся вместо `signed_tx_base64`.",
+            "label": "Внешний вызов (Base64)"
+          },
           "signed_tx_base64": {
-            "description": "Подписанная транзакция в кодировке Base64. Сгенерируйте новый подписанный пакет данных для подписывающего аккаунта непосредственно перед отправкой или запросом статуса.",
+            "description": "Подписанная транзакция в кодировке Base64. Сгенерируйте новый подписанный пакет данных для подписывающего аккаунта непосредственно перед отправкой или запросом статуса. Передайте ровно одно из двух полей: это или `external_call_base64`.",
             "label": "Подписанная транзакция (Base64)"
           },
           "wait_until": {
@@ -5189,7 +5205,6 @@
     "Get detailed transaction status": "Получить подробный статус транзакции",
     "NEAR Protocol RPC: Get detailed transaction status": "NEAR Protocol RPC: подробный статус транзакции",
     "Desired level of execution status guarantee": "Желаемый уровень гарантии статуса исполнения",
-    "Base64-encoded signed transaction": "Подписанная транзакция в кодировке Base64",
     "Base64-encoded signed transaction. Generate a fresh signed payload for the signing account immediately before submission or status lookup.": "Подписанная транзакция в кодировке Base64. Сгенерируйте новый подписанный пакет данных для подписывающего аккаунта непосредственно перед отправкой или запросом статуса.",
     "Sender Account Id": "Идентификатор аккаунта отправителя",
     "Get detailed transaction status (Mainnet)": "Получить подробный статус транзакции (Mainnet)",
@@ -5198,8 +5213,6 @@
     "The execution outcome of receipts.": "Результаты исполнения квитанций.",
     "status": "статус",
     "transaction": "транзакция",
-    "Signed Transaction": "Подписанная транзакция",
-    "The execution outcome of the signed transaction.": "Результат исполнения подписанной транзакции.",
     "Submits a transaction to the network without waiting for its execution. Requires a freshly signed transaction; the default example is illustrative and is not part of the live audit.": "Отправляет транзакцию в сеть, не дожидаясь её исполнения. Требует свежеподписанную транзакцию; пример по умолчанию — иллюстративный и не участвует в аудите живых вызовов.",
     "Submit a freshly signed transaction and immediately get its hash — no wait for execution. Default examples are illustrative only and are not reusable signed payloads.": "Отправляет свежеподписанную транзакцию и сразу возвращает её хеш, без ожидания исполнения. Примеры по умолчанию служат только для иллюстрации и не являются повторно используемыми подписанными пакетами данных.",
     "Send transaction asynchronously": "Отправить транзакцию асинхронно",
@@ -5438,6 +5451,17 @@
     "FastNEAR API key as an `Authorization: Bearer` header. Preferred for backends, workers, and proxies because it keeps the key out of URLs and logs.": "API-ключ FastNEAR в заголовке `Authorization: Bearer`. Предпочтительный вариант для бэкендов, фоновых сервисов и прокси: ключ не попадает в URL и логи.",
     "FastNEAR API key as the `apiKey` query parameter. Handy for curl or clients that cannot set headers, but the key can end up in URLs, logs, and shell history.": "API-ключ FastNEAR в параметре запроса `apiKey`. Удобно для curl и клиентов, которые не могут задавать заголовки, но ключ может попасть в URL, логи и историю команд оболочки.",
     "Public key with its type prefix: ed25519:, secp256k1:, or the full ml-dsa-65: key (never the ml-dsa-65-hash: handle).": "Публичный ключ с префиксом типа: `ed25519:`, `secp256k1:` или полный ключ `ml-dsa-65:` (но не хеш-идентификатор `ml-dsa-65-hash:`).",
-    "The supplied API key was not recognized.": "Переданный API-ключ не распознан."
+    "The supplied API key was not recognized.": "Переданный API-ключ не распознан.",
+    "The transaction, signed or an external call.": "Транзакция: подписанная или внешний вызов контракта.",
+    "The execution outcome of the transaction.": "Результат исполнения транзакции.",
+    "Base64-encoded signed transaction. Send exactly one of this and `external_call_base64`.": "Подписанная транзакция в кодировке Base64. Передайте ровно одно из двух полей: это или `external_call_base64`.",
+    "Base64-encoded external contract call (ECC), sent instead of `signed_tx_base64`.": "Внешний вызов контракта (ECC) в кодировке Base64; передаётся вместо `signed_tx_base64`.",
+    "External Call Base64": "Внешний вызов (Base64)",
+    "State Init": "Начальное состояние",
+    "Runs the call as if this were installed, unless the account already has its state.": "Вызов выполняется так, будто это начальное состояние уже установлено, если у аккаунта ещё нет своего состояния.",
+    "Global contract code, by `{ \"hash\": \"<base58 code hash>\" }` or `{ \"account_id\": \"<account>\" }`.": "Код глобального контракта: `{ \"hash\": \"<base58 code hash>\" }` или `{ \"account_id\": \"<account>\" }`.",
+    "Initial storage entries: base64 key to base64 value.": "Начальные записи хранилища: ключи и значения в кодировке Base64.",
+    "Base64 of the borsh-serialized universal state init.": "Универсальное начальное состояние, сериализованное в Borsh, в кодировке Base64.",
+    "On the wire, a signed transaction goes in `signed_tx_base64` and an ECC in\n`external_call_base64`, so requests with a signed transaction look as they did before ECCs.": "В запросе подписанная транзакция передаётся в `signed_tx_base64`, а ECC — в `external_call_base64`, поэтому запросы с подписанной транзакцией выглядят так же, как до появления ECC."
   }
 }
