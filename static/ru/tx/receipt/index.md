@@ -73,13 +73,13 @@
 {
   "type": "object",
   "required": [
-    "квитанция",
-    "транзакция"
+    "receipt",
+    "transaction"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "квитанция",
+      "name": "receipt",
       "required": true,
       "schema": {
         "type": "object",
@@ -227,7 +227,7 @@
       }
     },
     {
-      "name": "транзакция",
+      "name": "transaction",
       "required": true,
       "schema": {
         "type": "object",

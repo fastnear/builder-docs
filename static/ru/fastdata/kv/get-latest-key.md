@@ -21,7 +21,7 @@
 ## Текущий запрос
 - Сеть: Mainnet
 - Метод: GET
-- URL: https://kv.main.fastnear.com/v0/latest/social.near/james.near/%7Bkey%7D
+- URL: https://kv.main.fastnear.com/v0/latest/social.near/james.near/graph%2Ffollow%2Fsleet.near
 - Активный пример: Mainnet
 ## Справка по запросу
 ### Активный пример
@@ -40,12 +40,12 @@
 ### Входные данные
 - `current_account_id` (путь, обязательный, string): Аккаунт контракта, для которого были записаны ключи FastData.
 - `predecessor_id` (путь, обязательный, string): Вызывающий аккаунт, который записал ключи FastData.
-- `ключ` (путь, обязательный, string): Точный ключ FastData, который нужно вернуть.
+- `key` (путь, обязательный, string): Точный ключ FastData, который нужно вернуть.
 ### Параметры пути
 
 - `current_account_id` (путь, обязательный, string): Аккаунт контракта, для которого были записаны ключи FastData.
 - `predecessor_id` (путь, обязательный, string): Вызывающий аккаунт, который записал ключи FastData.
-- `ключ` (путь, обязательный, string): Точный ключ FastData, который нужно вернуть.
+- `key` (путь, обязательный, string): Точный ключ FastData, который нужно вернуть.
 
 ## Справка по ответу
 - Статус: 200
@@ -72,7 +72,7 @@
             "current_account_id",
             "block_height",
             "block_timestamp",
-            "ключ",
+            "key",
             "value"
           ],
           "additionalProperties": false,
@@ -109,7 +109,7 @@
               }
             },
             {
-              "name": "ключ",
+              "name": "key",
               "required": true,
               "schema": {
                 "type": "string"

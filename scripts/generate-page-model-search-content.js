@@ -14,20 +14,24 @@ function cloneJsonValue(value) {
   return value === undefined ? value : JSON.parse(JSON.stringify(value));
 }
 
-function translateStringsRecursive(value, stringsMap) {
+// Only prose is translated; `name`, `required`, `enum`, methods and example
+// bodies are identifiers (see translateRecursive in scripts/lib/fastnear-localization.js).
+const PROSE_KEYS = new Set(["abstract", "description", "headline", "label", "summary", "title"]);
+
+function translateStringsRecursive(value, stringsMap, key = null) {
   if (Array.isArray(value)) {
-    return value.map((entry) => translateStringsRecursive(entry, stringsMap));
+    return value.map((entry) => translateStringsRecursive(entry, stringsMap, key));
   }
 
   if (value && typeof value === "object") {
     const result = {};
-    for (const [key, entry] of Object.entries(value)) {
-      result[key] = translateStringsRecursive(entry, stringsMap);
+    for (const [entryKey, entry] of Object.entries(value)) {
+      result[entryKey] = translateStringsRecursive(entry, stringsMap, entryKey);
     }
     return result;
   }
 
-  if (typeof value === "string" && stringsMap[value]) {
+  if (typeof value === "string" && PROSE_KEYS.has(key) && stringsMap[value]) {
     return stringsMap[value];
   }
 

@@ -46,12 +46,12 @@
 {
   "type": "object",
   "required": [
-    "статус"
+    "status"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "статус",
+      "name": "status",
       "required": true,
       "schema": {
         "type": "string"

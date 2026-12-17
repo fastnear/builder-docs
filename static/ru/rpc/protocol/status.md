@@ -30,7 +30,7 @@
 {
   "jsonrpc": "2.0",
   "id": "fastnear",
-  "method": "статус",
+  "method": "status",
   "params": []
 }
 ```
@@ -41,7 +41,7 @@
   "body": {
     "jsonrpc": "2.0",
     "id": "fastnear",
-    "method": "статус",
+    "method": "status",
     "params": []
   },
   "headers": {},
@@ -84,7 +84,7 @@
       "schema": {
         "type": "string",
         "enum": [
-          "статус"
+          "status"
         ]
       }
     },
@@ -147,7 +147,7 @@
           "chain_id",
           "protocol_version",
           "latest_protocol_version",
-          "валидаторы",
+          "validators",
           "sync_info",
           "node_public_key",
           "uptime_sec",
@@ -408,7 +408,7 @@
             }
           },
           {
-            "name": "валидаторы",
+            "name": "validators",
             "required": true,
             "schema": {
               "type": "array",
@@ -472,7 +472,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

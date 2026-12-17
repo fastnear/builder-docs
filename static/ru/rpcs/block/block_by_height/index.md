@@ -29,7 +29,7 @@
 {
   "jsonrpc": "2.0",
   "id": "fastnear",
-  "method": "блок",
+  "method": "block",
   "params": {
     "block_id": 9820210
   }
@@ -42,7 +42,7 @@
   "body": {
     "jsonrpc": "2.0",
     "id": "fastnear",
-    "method": "блок",
+    "method": "block",
     "params": {
       "block_id": 9820210
     }
@@ -89,7 +89,7 @@
       "schema": {
         "type": "string",
         "enum": [
-          "блок"
+          "block"
         ]
       }
     },
@@ -558,7 +558,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

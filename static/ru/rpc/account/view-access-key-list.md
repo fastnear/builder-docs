@@ -108,7 +108,7 @@
         "required": [
           "request_type",
           "account_id",
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
@@ -149,7 +149,7 @@
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -211,11 +211,11 @@
         "type": "object",
         "description": "Список ключей доступа",
         "required": [
-          "ключи"
+          "keys"
         ],
         "properties": [
           {
-            "name": "ключи",
+            "name": "keys",
             "required": true,
             "schema": {
               "type": "array",
@@ -244,7 +244,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

@@ -102,14 +102,14 @@
 {
   "type": "object",
   "required": [
-    "блок",
+    "block",
     "block_txs",
     "block_receipts"
   ],
   "additionalProperties": false,
   "properties": [
     {
-      "name": "блок",
+      "name": "block",
       "required": true,
       "schema": {
         "type": "object",

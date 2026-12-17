@@ -50,7 +50,7 @@
 ### Входные данные
 - `current_account_id` (путь, обязательный, string): Аккаунт контракта, для которого были записаны ключи FastData.
 - `include_metadata` (body, boolean): Добавить в каждую запись метаданные квитанции и подписанта.
-- `ключ` (body, string): Фильтр по точному ключу. Взаимно исключающий с `key_prefix`.
+- `key` (body, string): Точный фильтр по ключу. Нельзя использовать вместе с `key_prefix`.
 - `key_prefix` (body, string): Фильтр по префиксу для совпадения пространств имён ключей.
 - `limit` (body, integer): Maximum number of entries to return in one page (1–200, default 50).
 - `page_token` (body, string): Непрозрачный токен страницы из предыдущего ответа с тем же эндпоинтом и набором фильтров.
@@ -70,7 +70,7 @@
       }
     },
     {
-      "name": "ключ",
+      "name": "key",
       "required": false,
       "schema": {
         "type": "string",
@@ -135,7 +135,7 @@
             "current_account_id",
             "block_height",
             "block_timestamp",
-            "ключ",
+            "key",
             "value"
           ],
           "additionalProperties": false,
@@ -172,7 +172,7 @@
               }
             },
             {
-              "name": "ключ",
+              "name": "key",
               "required": true,
               "schema": {
                 "type": "string"

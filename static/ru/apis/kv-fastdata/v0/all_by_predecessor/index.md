@@ -114,7 +114,7 @@
             "current_account_id",
             "block_height",
             "block_timestamp",
-            "ключ",
+            "key",
             "value"
           ],
           "additionalProperties": false,
@@ -151,7 +151,7 @@
               }
             },
             {
-              "name": "ключ",
+              "name": "key",
               "required": true,
               "schema": {
                 "type": "string"

@@ -54,9 +54,9 @@
   "required": [
     "account_id",
     "pools",
-    "токены",
+    "tokens",
     "nfts",
-    "состояние"
+    "state"
   ],
   "additionalProperties": false,
   "properties": [
@@ -134,14 +134,14 @@
       }
     },
     {
-      "name": "состояние",
+      "name": "state",
       "required": true,
       "schema": {
         "type": "object"
       }
     },
     {
-      "name": "токены",
+      "name": "tokens",
       "required": true,
       "schema": {
         "type": "array",

@@ -113,7 +113,7 @@
           "request_type",
           "account_id",
           "prefix_base64",
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
@@ -170,7 +170,7 @@
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -245,7 +245,7 @@
             }
           },
           {
-            "name": "доказательство",
+            "name": "proof",
             "required": false,
             "schema": {
               "type": "array",
@@ -275,7 +275,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

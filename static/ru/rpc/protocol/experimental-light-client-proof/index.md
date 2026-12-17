@@ -35,7 +35,7 @@
     "light_client_head": "9XN7MtDywZvfGx6TKy1MT2iCZkKuHikJXmNazxdZ4x6T",
     "sender_id": "escrow.ai.near",
     "transaction_hash": "34E7weKCDqXh3xPKdBgSWRqo44yTWjbka9deMK8JbAxx",
-    "type": "транзакция"
+    "type": "transaction"
   }
 }
 ```
@@ -51,7 +51,7 @@
       "light_client_head": "9XN7MtDywZvfGx6TKy1MT2iCZkKuHikJXmNazxdZ4x6T",
       "sender_id": "escrow.ai.near",
       "transaction_hash": "34E7weKCDqXh3xPKdBgSWRqo44yTWjbka9deMK8JbAxx",
-      "type": "транзакция"
+      "type": "transaction"
     }
   },
   "headers": {},
@@ -145,8 +145,8 @@
               "type": "string",
               "description": "Предмет доказательства — `transaction` подтверждает включение транзакции верхнего уровня, `receipt` подтверждает включение конкретной квитанции, сформированной в ходе исполнения.",
               "enum": [
-                "транзакция",
-                "квитанция"
+                "transaction",
+                "receipt"
               ]
             }
           },
@@ -275,7 +275,7 @@
             "schema": {
               "type": "object",
               "required": [
-                "доказательство",
+                "proof",
                 "block_hash",
                 "id",
                 "outcome"
@@ -305,7 +305,7 @@
                   }
                 },
                 {
-                  "name": "доказательство",
+                  "name": "proof",
                   "required": true,
                   "schema": {
                     "type": "array",
@@ -337,7 +337,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

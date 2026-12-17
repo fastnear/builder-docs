@@ -29,7 +29,7 @@
 {
   "jsonrpc": "2.0",
   "id": "fastnear",
-  "method": "валидаторы",
+  "method": "validators",
   "params": {
     "epoch_id": "4cPDvNDzf3zbKvAxPNWnNGGz8x2tty6xhowmsugAm3fo"
   }
@@ -42,7 +42,7 @@
   "body": {
     "jsonrpc": "2.0",
     "id": "fastnear",
-    "method": "валидаторы",
+    "method": "validators",
     "params": {
       "epoch_id": "4cPDvNDzf3zbKvAxPNWnNGGz8x2tty6xhowmsugAm3fo"
     }
@@ -89,7 +89,7 @@
       "schema": {
         "type": "string",
         "enum": [
-          "валидаторы"
+          "validators"
         ]
       }
     },
@@ -276,7 +276,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

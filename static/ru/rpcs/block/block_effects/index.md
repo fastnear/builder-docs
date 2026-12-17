@@ -117,7 +117,7 @@
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": false,
             "schema": {
               "type": "string",
@@ -211,7 +211,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

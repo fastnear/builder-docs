@@ -29,7 +29,7 @@
 {
   "jsonrpc": "2.0",
   "id": "fastnear",
-  "method": "валидаторы",
+  "method": "validators",
   "params": [
     null
   ]
@@ -42,7 +42,7 @@
   "body": {
     "jsonrpc": "2.0",
     "id": "fastnear",
-    "method": "валидаторы",
+    "method": "validators",
     "params": [
       null
     ]
@@ -87,7 +87,7 @@
       "schema": {
         "type": "string",
         "enum": [
-          "валидаторы"
+          "validators"
         ]
       }
     },
@@ -267,7 +267,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

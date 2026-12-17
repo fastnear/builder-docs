@@ -29,6 +29,13 @@ const TRANSLATABLE_VALUE_KEYS = new Set([
   "title",
 ]);
 
+// In a page model `name` is always an identifier (field, parameter, schema
+// property), so seeding it put entries like "code" -> "код" in the catalog.
+// Only structured families and operations have a display `name`.
+const PAGE_MODEL_VALUE_KEYS = new Set(
+  [...TRANSLATABLE_VALUE_KEYS].filter((key) => key !== "name")
+);
+
 const TRANSLATION_JSON_PATHS = [
   "code.json",
   "docusaurus-plugin-content-docs/current.json",
@@ -293,17 +300,23 @@ function buildTranslatedDocFile(rawContent, translatePlainText) {
   return `---\n${translatedFrontmatter}\n---\n${translatedContent}`;
 }
 
-function collectTranslatedStrings(value, output, translatePlainText, keyPath = []) {
+function collectTranslatedStrings(
+  value,
+  output,
+  translatePlainText,
+  keyPath = [],
+  valueKeys = TRANSLATABLE_VALUE_KEYS
+) {
   if (Array.isArray(value)) {
     value.forEach((entry, index) =>
-      collectTranslatedStrings(entry, output, translatePlainText, [...keyPath, index])
+      collectTranslatedStrings(entry, output, translatePlainText, [...keyPath, index], valueKeys)
     );
     return;
   }
 
   if (value && typeof value === "object") {
     Object.entries(value).forEach(([key, entryValue]) => {
-      collectTranslatedStrings(entryValue, output, translatePlainText, [...keyPath, key]);
+      collectTranslatedStrings(entryValue, output, translatePlainText, [...keyPath, key], valueKeys);
     });
     return;
   }
@@ -313,7 +326,7 @@ function collectTranslatedStrings(value, output, translatePlainText, keyPath = [
   }
 
   const key = keyPath[keyPath.length - 1];
-  if (!TRANSLATABLE_VALUE_KEYS.has(key)) {
+  if (!valueKeys.has(key)) {
     return;
   }
 
@@ -407,7 +420,7 @@ function buildFastnearTranslations(localeContext, translatePlainText) {
     });
 
     catalog.pageModels[pageModel.pageModelId] = pageEntry;
-    collectTranslatedStrings(pageModel, catalog.strings, translatePlainText);
+    collectTranslatedStrings(pageModel, catalog.strings, translatePlainText, [], PAGE_MODEL_VALUE_KEYS);
   });
 
   structuredGraph.operations.forEach((operation) => {

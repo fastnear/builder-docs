@@ -171,7 +171,7 @@
         "description": "Вызывающий аккаунт, который записал ключи FastData."
       },
       {
-        "name": "ключ",
+        "name": "key",
         "description": "Точный ключ FastData, который нужно вернуть."
       }
     ],
@@ -199,7 +199,7 @@
         "description": "Вызывающий аккаунт, который записал ключи FastData."
       },
       {
-        "name": "ключ",
+        "name": "key",
         "description": "Точный ключ FastData, который нужно вернуть."
       }
     ],
@@ -231,8 +231,8 @@
         "description": "Добавить в каждую запись метаданные квитанции и подписанта."
       },
       {
-        "name": "ключ",
-        "description": "Фильтр по точному ключу. Взаимно исключающий с `key_prefix`."
+        "name": "key",
+        "description": "Точный фильтр по ключу. Нельзя использовать вместе с `key_prefix`."
       },
       {
         "name": "key_prefix",
@@ -271,8 +271,8 @@
         "description": "Добавить в каждую запись метаданные квитанции и подписанта."
       },
       {
-        "name": "ключ",
-        "description": "Точное имя ключа для сопоставления по всем аккаунтам и предшественникам."
+        "name": "key",
+        "description": "Точное имя ключа для поиска по всем аккаунтам и вызывающим аккаунтам."
       },
       {
         "name": "limit",
@@ -315,8 +315,8 @@
         "description": "Добавить в каждую запись метаданные квитанции и подписанта."
       },
       {
-        "name": "ключ",
-        "description": "Фильтр по точному ключу. Взаимно исключающий с `key_prefix`."
+        "name": "key",
+        "description": "Точный фильтр по ключу. Нельзя использовать вместе с `key_prefix`."
       },
       {
         "name": "key_prefix",
@@ -355,8 +355,8 @@
         "description": "Добавить в каждую запись метаданные квитанции и подписанта."
       },
       {
-        "name": "ключ",
-        "description": "Фильтр по точному ключу. Взаимно исключающий с `key_prefix`."
+        "name": "key",
+        "description": "Точный фильтр по ключу. Нельзя использовать вместе с `key_prefix`."
       },
       {
         "name": "key_prefix",
@@ -399,8 +399,8 @@
         "description": "Добавить в каждую запись метаданные квитанции и подписанта."
       },
       {
-        "name": "ключ",
-        "description": "Фильтр по точному ключу. Взаимно исключающий с `key_prefix`."
+        "name": "key",
+        "description": "Точный фильтр по ключу. Нельзя использовать вместе с `key_prefix`."
       },
       {
         "name": "key_prefix",
@@ -435,8 +435,8 @@
         "description": "Добавить в каждую запись метаданные квитанции и подписанта."
       },
       {
-        "name": "ключи",
-        "description": "Полноквалифицированные ключи в форме current_account_id/predecessor_id/key."
+        "name": "keys",
+        "description": "Полностью квалифицированные ключи в форме `current_account_id/predecessor_id/key`."
       }
     ],
     "response": "Последние строки для запрошенных ключей Некорректный фильтр ключа или токен страницы Ошибка запроса Scylla",
@@ -476,7 +476,7 @@
         "description": "Full block document as served by neardata, including the block envelope and per-shard payloads."
       },
       {
-        "name": "блок",
+        "name": "block",
         "description": "Block-level payload returned by neardata."
       },
       {
@@ -536,7 +536,7 @@
         "description": "Execution result paired with an optional receipt object."
       },
       {
-        "name": "квитанция",
+        "name": "receipt",
         "description": "Receipt payload when neardata includes it for this entry."
       },
       {
@@ -596,7 +596,7 @@
         "description": "Execution result paired with an optional receipt object."
       },
       {
-        "name": "квитанция",
+        "name": "receipt",
         "description": "Receipt payload when neardata includes it for this entry."
       }
     ]
@@ -656,7 +656,7 @@
         "description": "Full block document as served by neardata, including the block envelope and per-shard payloads."
       },
       {
-        "name": "блок",
+        "name": "block",
         "description": "Block-level payload returned by neardata."
       },
       {
@@ -716,7 +716,7 @@
         "description": "Execution result paired with an optional receipt object."
       },
       {
-        "name": "квитанция",
+        "name": "receipt",
         "description": "Receipt payload when neardata includes it for this entry."
       },
       {
@@ -784,7 +784,7 @@
         "description": "Execution result paired with an optional receipt object."
       },
       {
-        "name": "квитанция",
+        "name": "receipt",
         "description": "Receipt payload when neardata includes it for this entry."
       },
       {
@@ -808,7 +808,7 @@
         "description": "Full block document as served by neardata, including the block envelope and per-shard payloads."
       },
       {
-        "name": "блок",
+        "name": "block",
         "description": "Block-level payload returned by neardata."
       },
       {
@@ -868,7 +868,7 @@
         "description": "Execution result paired with an optional receipt object."
       },
       {
-        "name": "квитанция",
+        "name": "receipt",
         "description": "Receipt payload when neardata includes it for this entry."
       },
       {
@@ -892,7 +892,7 @@
         "description": "Full block document as served by neardata, including the block envelope and per-shard payloads."
       },
       {
-        "name": "блок",
+        "name": "block",
         "description": "Block-level payload returned by neardata."
       },
       {
@@ -952,7 +952,7 @@
         "description": "Execution result paired with an optional receipt object."
       },
       {
-        "name": "квитанция",
+        "name": "receipt",
         "description": "Receipt payload when neardata includes it for this entry."
       },
       {
@@ -976,7 +976,7 @@
         "description": "Full block document as served by neardata, including the block envelope and per-shard payloads."
       },
       {
-        "name": "блок",
+        "name": "block",
         "description": "Block-level payload returned by neardata."
       },
       {
@@ -1036,7 +1036,7 @@
         "description": "Execution result paired with an optional receipt object."
       },
       {
-        "name": "квитанция",
+        "name": "receipt",
         "description": "Receipt payload when neardata includes it for this entry."
       },
       {
@@ -1348,7 +1348,7 @@
         "description": "Желаемый уровень гарантии статуса исполнения"
       },
       {
-        "name": "квитанции",
+        "name": "receipts",
         "description": "Квитанции, порождённые транзакцией"
       },
       {
@@ -1356,11 +1356,11 @@
         "description": "Результаты исполнения квитанций."
       },
       {
-        "name": "статус",
+        "name": "status",
         "description": "One of multiple possible types"
       },
       {
-        "name": "транзакция",
+        "name": "transaction",
         "description": "Транзакция: подписанная или внешний вызов контракта."
       },
       {
@@ -2236,7 +2236,7 @@
         "description": "Deprecated, retained for backward compatibility."
       },
       {
-        "name": "квитанция",
+        "name": "receipt",
         "description": "One of multiple possible types"
       },
       {
@@ -2318,7 +2318,7 @@
         "description": "Желаемый уровень гарантии статуса исполнения"
       },
       {
-        "name": "квитанции",
+        "name": "receipts",
         "description": "Квитанции, порождённые транзакцией"
       },
       {
@@ -2326,11 +2326,11 @@
         "description": "Результаты исполнения квитанций."
       },
       {
-        "name": "статус",
+        "name": "status",
         "description": "One of multiple possible types"
       },
       {
-        "name": "транзакция",
+        "name": "transaction",
         "description": "Транзакция: подписанная или внешний вызов контракта."
       },
       {
@@ -2516,7 +2516,7 @@
         "description": "Используется только для тестов. Мы жёстко задаём часть конфигурации для mainnet и testnet в AllEpochConfig, и нам нужен способ протестировать этот путь в коде. Для этого и служит этот флаг. Если установить `true`, узел будет использовать тот же путь переопределения конфигурации, что и mainnet и testnet."
       },
       {
-        "name": "валидаторы",
+        "name": "validators",
         "description": "Список начальных валидаторов."
       },
       {
@@ -2710,7 +2710,7 @@
         "description": "Желаемый уровень гарантии статуса исполнения"
       },
       {
-        "name": "квитанции",
+        "name": "receipts",
         "description": "Квитанции, порождённые транзакцией"
       },
       {
@@ -2718,11 +2718,11 @@
         "description": "Результаты исполнения квитанций."
       },
       {
-        "name": "статус",
+        "name": "status",
         "description": "One of multiple possible types"
       },
       {
-        "name": "транзакция",
+        "name": "transaction",
         "description": "Транзакция: подписанная или внешний вызов контракта."
       },
       {
@@ -2808,7 +2808,7 @@
         "description": "Публичный ключ с префиксом типа: `ed25519:`, `secp256k1:` или полный ключ `ml-dsa-65:` (но не хеш-идентификатор `ml-dsa-65-hash:`)."
       },
       {
-        "name": "валидаторы",
+        "name": "validators",
         "description": "Валидаторы текущей эпохи."
       },
       {
@@ -2844,7 +2844,7 @@
         "description": "Желаемый уровень гарантии статуса исполнения"
       },
       {
-        "name": "квитанции",
+        "name": "receipts",
         "description": "Only `tx_status` returns this list; the legacy `tx` method omits it."
       },
       {
@@ -2852,11 +2852,11 @@
         "description": "Результаты исполнения квитанций."
       },
       {
-        "name": "статус",
+        "name": "status",
         "description": "One of multiple possible types"
       },
       {
-        "name": "транзакция",
+        "name": "transaction",
         "description": "Транзакция: подписанная или внешний вызов контракта."
       },
       {
@@ -2892,7 +2892,7 @@
         "description": "Желаемый уровень гарантии статуса исполнения"
       },
       {
-        "name": "квитанции",
+        "name": "receipts",
         "description": "Квитанции, порождённые транзакцией"
       },
       {
@@ -2900,11 +2900,11 @@
         "description": "Результаты исполнения квитанций."
       },
       {
-        "name": "статус",
+        "name": "status",
         "description": "One of multiple possible types"
       },
       {
-        "name": "транзакция",
+        "name": "transaction",
         "description": "Транзакция: подписанная или внешний вызов контракта."
       },
       {
@@ -3106,7 +3106,7 @@
         "description": "Amount in yoctoNEAR"
       },
       {
-        "name": "состояние",
+        "name": "state",
         "description": "Whether an account's state has been installed. Only universal accounts can be uninitialized: they come into existence when a transfer funds a `0u` id whose state init has not been applied yet. A deterministic `0s` account waiting for its state init is an ordinary V1 account with no contract, not this."
       },
       {

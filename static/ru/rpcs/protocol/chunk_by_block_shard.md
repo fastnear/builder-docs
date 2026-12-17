@@ -182,8 +182,8 @@
         "required": [
           "author",
           "header",
-          "транзакции",
-          "квитанции"
+          "transactions",
+          "receipts"
         ],
         "properties": [
           {
@@ -398,7 +398,7 @@
             }
           },
           {
-            "name": "квитанции",
+            "name": "receipts",
             "required": true,
             "schema": {
               "type": "array",
@@ -408,7 +408,7 @@
             }
           },
           {
-            "name": "транзакции",
+            "name": "transactions",
             "required": true,
             "schema": {
               "type": "array",
@@ -427,7 +427,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

@@ -115,7 +115,7 @@
           "account_id",
           "method_name",
           "args_base64",
-          "финальность"
+          "finality"
         ],
         "properties": [
           {
@@ -170,12 +170,12 @@
                       "schema": {
                         "type": "object",
                         "required": [
-                          "код",
+                          "code",
                           "data"
                         ],
                         "properties": [
                           {
-                            "name": "код",
+                            "name": "code",
                             "required": true,
                             "schema": {
                               "type": "object",
@@ -221,7 +221,7 @@
             }
           },
           {
-            "name": "финальность",
+            "name": "finality",
             "required": true,
             "schema": {
               "type": "string",
@@ -318,7 +318,7 @@
         "type": "object",
         "properties": [
           {
-            "name": "код",
+            "name": "code",
             "required": false,
             "schema": {
               "type": "integer"

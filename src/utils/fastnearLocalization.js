@@ -33,18 +33,32 @@ function translateExactString(value, locale) {
   return catalog.strings?.[value] || value;
 }
 
-function translateRecursive(value, locale) {
+// The `strings` catalog maps English prose to its translation by exact match,
+// so it may only reach prose. Applied to every string value it also rewrote
+// identifiers that happen to be English words: the JSON-RPC method in example
+// bodies ('status' became 'статус', which the RPC rejects), param values,
+// schema property names, `required` and `enum` lists, operationIds. Only
+// values under these keys are prose.
+const PROSE_KEYS = new Set(['abstract', 'description', 'headline', 'label', 'summary', 'title']);
+// Structured families and operations also carry a display `name`. Everywhere
+// in a page model `name` is a field, parameter or property identifier.
+const STRUCTURED_PROSE_KEYS = new Set([...PROSE_KEYS, 'name']);
+
+function translateRecursive(value, locale, proseKeys = PROSE_KEYS, key = null) {
   if (Array.isArray(value)) {
-    return value.map((entry) => translateRecursive(entry, locale));
+    return value.map((entry) => translateRecursive(entry, locale, proseKeys, key));
   }
 
   if (value && typeof value === 'object') {
     return Object.fromEntries(
-      Object.entries(value).map(([key, entryValue]) => [key, translateRecursive(entryValue, locale)])
+      Object.entries(value).map(([entryKey, entryValue]) => [
+        entryKey,
+        translateRecursive(entryValue, locale, proseKeys, entryKey),
+      ])
     );
   }
 
-  return translateExactString(value, locale);
+  return proseKeys.has(key) ? translateExactString(value, locale) : value;
 }
 
 function applyStringFields(target, translations, keys) {
@@ -198,7 +212,7 @@ export function localizeStructuredFamily(family, locale = 'en') {
     return family;
   }
 
-  const localizedFamily = translateRecursive(cloneJsonValue(family), locale);
+  const localizedFamily = translateRecursive(cloneJsonValue(family), locale, STRUCTURED_PROSE_KEYS);
   applyStringFields(localizedFamily, catalog.families?.[family.id], ['name', 'description']);
   return localizedFamily;
 }
@@ -209,7 +223,7 @@ export function localizeStructuredOperation(operation, locale = 'en') {
     return operation;
   }
 
-  const localizedOperation = translateRecursive(cloneJsonValue(operation), locale);
+  const localizedOperation = translateRecursive(cloneJsonValue(operation), locale, STRUCTURED_PROSE_KEYS);
   const pageModelTranslations = catalog.pageModels?.[operation.pageModelId];
   if (pageModelTranslations?.info) {
     applyStringFields(localizedOperation, pageModelTranslations.info, [
